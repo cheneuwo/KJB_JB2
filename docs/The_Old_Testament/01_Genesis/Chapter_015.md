@@ -16,7 +16,7 @@ A Son Promised to Abram
 1. And he said unto him, I *am* the {span .divine-name}`LORD` that brought thee out of [Ur](wiki:Ur) of the [Chaldees](wiki:Chaldea), to give thee this land to inherit it.
 1. And he said, Lord {span .divine-name}`God`, whereby shall I know that I shall inherit it?
 1. And he said unto him, Take me a heifer of three years old, and a she goat of three years old, and a ram of three years old, and a turtledove, and a young pigeon.
-1.
+1. And he took unto him all these, and divided them in the midst, and laid each piece one against another: bu the birds divided he not.
 1.
 1.
 1.
