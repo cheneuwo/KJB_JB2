@@ -8,14 +8,14 @@ A Son Promised to Abram
 
 1. After these things the word of the {span .divine-name}`LORD` came unto {ref}`Abram<WHO_Abram>` in a vision, saying, Fear not, {ref}`Abram<WHO_Abram>`: I *am* thy shield, *and* thy exceeding great reward.
 (GENESIS_15_2)=
-2. And {ref}`Abram<WHO_Abram>` said, {span .divine-name}`LORD` {span .divine-name}`God`, what wilt thou give me, seeing I go childless, and the steward of my house *is* this {ref}`Eli-e'zer<WHO_Eliezer>` of [Damascus](wiki:Damascus)?
+2. And {ref}`Abram<WHO_Abram>` said, Lord {span .divine-name}`God`, what wilt thou give me, seeing I go childless, and the steward of my house *is* this {ref}`Eli-e'zer<WHO_Eliezer>` of [Damascus](wiki:Damascus)?
 1. And {ref}`Abram<WHO_Abram>` said, Behold, to me thou hast given no seed: and, lo, one born in my house is mine heir.
 1. And, behold, the word of the {span .divine-name}`LORD` *came* unto him, saying, This shall not be thine heir; but he that shall come forth out of thine own bowels shall be thine heir.
 1. And he brought him forth abroad, and said, Look now toward heaven, and tell the stars, if thou be able to number them: and he said unto him, So shall thy seed be.
 1. And he believed in the {span .divine-name}`LORD`; and he counted it to him for righteousness.
 1. And he said unto him, I *am* the {span .divine-name}`LORD` that brought thee out of [Ur](wiki:Ur) of the [Chaldees](wiki:Chaldea), to give thee this land to inherit it.
-1.
-1.
+1. And he said, Lord {span .divine-name}`God`, whereby shall I know that I shall inherit it?
+1. And he said unto him, Take me a heifer of three years old, and a she goat of three years old, and a ram of three years old, and a turtledove, and a young pigeon.
 1.
 1.
 1.
