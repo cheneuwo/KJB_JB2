@@ -3,6 +3,7 @@
 
 - {ref}`Eber<WHO_Eber>`
 - {ref}`Elam<WHO_Elam>`
+- {ref}`Eli-e'zer<WHO_Eliezer>`
 - {ref}`Eliphaz<WHO_Eliphaz>`
 - {ref}`Elishah<WHO_Elishah>`
 - {ref}`Enoch, son of Cain<WHO_Enoch>`

@@ -550,6 +550,7 @@ project:
           children:
             - file: docs/Who_is_Who_in_Bible/E/Eber.md
             - file: docs/Who_is_Who_in_Bible/E/Elam.md
+            - file: docs/Who_is_Who_in_Bible/E/Eliezer.md
             - file: docs/Who_is_Who_in_Bible/E/Eliphaz.md
             - file: docs/Who_is_Who_in_Bible/E/Elishah.md
             - file: docs/Who_is_Who_in_Bible/E/Enoch.md
