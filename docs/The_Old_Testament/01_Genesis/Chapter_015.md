@@ -13,7 +13,7 @@ A Son Promised to Abram
 1. And, behold, the word of the {span .divine-name}`LORD` *came* unto him, saying, This shall not be thine heir; but he that shall come forth out of thine own bowels shall be thine heir.
 1. And he brought him forth abroad, and said, Look now toward heaven, and tell the stars, if thou be able to number them: and he said unto him, So shall thy seed be.
 1. And he believed in the {span .divine-name}`LORD`; and he counted it to him for righteousness.
-1.
+1. And he said unto him, I *am* the {span .divine-name}`LORD` that brought thee out of [Ur](wiki:Ur) of the [Chaldees](wiki:Chaldea), to give thee this land to inherit it.
 1.
 1.
 1.
