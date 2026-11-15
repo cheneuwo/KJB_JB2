@@ -9,7 +9,7 @@ A Son Promised to Abram
 1. After these things the word of the {span .divine-name}`LORD` came unto {ref}`Abram<WHO_Abram>` in a vision, saying, Fear not, {ref}`Abram<WHO_Abram>`: I *am* thy shield, *and* thy exceeding great reward.
 (GENESIS_15_2)=
 2. And {ref}`Abram<WHO_Abram>` said, {span .divine-name}`LORD` {span .divine-name}`God`, what wilt thou give me, seeing I go childless, and the steward of my house *is this {ref}`Eli-e'zer<WHO_Eliezer>` of [Damascus](wiki:Damascus)?
-1.
+1. And {ref}`Abram<WHO_Abram>` said, Behold, to me thou hast given no seed: and, lo, one born in my house is mine heir.
 1.
 1.
 1.
