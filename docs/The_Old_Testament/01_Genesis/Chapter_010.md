@@ -7,7 +7,7 @@ THE DESCENDENTS OF THE SONS OF NOAH
 :::
 
 (GENESIS_10_1)=
-1. Nnow these *are* the generations of the sons of {ref}`Noah<WHO_Noah>`; {ref}`Shem<WHO_Shem>`, {ref}`Ham<WHO_Ham>`, and {ref}`Japheth<WHO_Japheth>`: and unto them were sons born after the flood.
+1. Now these *are* the generations of the sons of {ref}`Noah<WHO_Noah>`; {ref}`Shem<WHO_Shem>`, {ref}`Ham<WHO_Ham>`, and {ref}`Japheth<WHO_Japheth>`: and unto them were sons born after the flood.
 (GENESIS_10_2)=
 2. The sons of {ref}`Japheth<WHO_Japheth>`; {ref}`Gomer<WHO_Gomer>`, and {ref}`Magog<WHO_Magog>`, and {ref}`Ma'dai<WHO_Madai>`, and {ref}`Javan<WHO_Javan>`, and {ref}`Tubal<WHO_Tubal>`, and {ref}`Meshech<WHO_Meshech>`, and {ref}`Tiras<WHO_Tiras>`.
 (GENESIS_10_3)=
@@ -15,7 +15,7 @@ THE DESCENDENTS OF THE SONS OF NOAH
 (GENESIS_10_4)=
 4. And the sons of {ref}`Javan<WHO_Javan>`; {ref}`Eli'shah<WHO_Elishah>`, and {ref}`Tarshish<WHO_Tarshish>`, {ref}`Kittim<WHO_Kittim>`, and {ref}`Do'danim<WHO_Dodanim>`.
 (GENESIS_10_5)=
-5. By these were the isles of the [Gentiles](https://en.wikipedia.org/wiki/Gentile) divided in their lands; every one after his tongues, after their families, in their nations.
+5. By these were the isles of the [Gentiles](https://en.wikipedia.org/wiki/Gentile) divided in their lands; every one after his tongue, after their families, in their nations.
 (GENESIS_10_6)=
 6. And the sons of {ref}`Ham<WHO_Ham>`; {ref}`Cush<WHO_Cush>`, and {ref}`Miz'raim<WHO_Mizraim>`, and {ref}`Phut<WHO_Phut>`, and {ref}`Canaan<WHO_Canaan>`.
 (GENESIS_10_7)=
@@ -46,9 +46,9 @@ THE DESCENDENTS OF THE SONS OF NOAH
 (GENESIS_10_21)=
 21. Unto {ref}`Shem<WHO_Shem>` also, the father of all the children of {ref}`Eber<WHO_Eber>`, the brother of {ref}`Japheth<WHO_Japheth>` the elder, even to him were *children* born.
 (GENESIS_10_22)=
-22. The childref of {ref}`Shem<WHO_Shem>`; {ref}`Elam<WHO_Elam>`, and {ref}`Asshur<WHO_Asshur>`, and {ref}`Arphax'ad<WHO_Arphaxad>`, and {ref}`Lud<WHO_Lud>`, and {ref}`Aram<WHO_Aram>`.
+22. The children of {ref}`Shem<WHO_Shem>`; {ref}`Elam<WHO_Elam>`, and {ref}`Asshur<WHO_Asshur>`, and {ref}`Arphax'ad<WHO_Arphaxad>`, and {ref}`Lud<WHO_Lud>`, and {ref}`Aram<WHO_Aram>`.
 (GENESIS_10_23)=
-23. And the childref of {ref}`Aram<WHO_Aram>`; {ref}`Uz<WHO_Uz>`, and {ref}`Hul<WHO_Hul>`, and {ref}`Gether<WHO_Gether>`, and {ref}`Mash<WHO_Mash>`.
+23. And the children of {ref}`Aram<WHO_Aram>`; {ref}`Uz<WHO_Uz>`, and {ref}`Hul<WHO_Hul>`, and {ref}`Gether<WHO_Gether>`, and {ref}`Mash<WHO_Mash>`.
 (GENESIS_10_24)=
 24. And {ref}`Arphax'ad<WHO_Arphaxad>` begat {ref}`Salah<WHO_Salah>`; and {ref}`Salah<WHO_Salah>` begat {ref}`Eber<WHO_Eber>`.
 (GENESIS_10_25)=
@@ -63,7 +63,7 @@ THE DESCENDENTS OF THE SONS OF NOAH
 29. and {ref}`Ophir<WHO_Ophir>`, and {ref}`Hav'ilah<WHO_Havilah_son_of_Joktan>`, and {ref}`Jobab<WHO_Jobab>`: all these *were* the sons of {ref}`Joktan<WHO_Joktan>`.
 1. And their dwelling was from Mesha, as thou goest unto Sephar, a mount of the east.
 (GENESIS_10_31)=
-31. These *are* the sons of {ref}`Shem<WHO_Shem>`, after their families, after their gongues, in their lands, after their nations.
+31. These *are* the sons of {ref}`Shem<WHO_Shem>`, after their families, after their tongues, in their lands, after their nations.
 (GENESIS_10_32)=
 32. These *are* the families of the sons of {ref}`Noah<WHO_Noah>`, after their generations, in their nations: and by these were the nations divided in the earth after the flood.
 
@@ -107,7 +107,7 @@ Thus it appears that the sons of {ref}`Japheth<WHO_Japheth>` dwelt principally i
 ---
 name: Painting_Tomb_of_Seti
 ---
-The four son of {ref}`Ham<WHO_Ham>` mentioned in {ref}`Genesis<GENESIS>` may have had the names of the four territories that made up the vast Egyptian empire: Mizraim (Egypt); Cush-Nubia, to the south; Phut - Libya, to the west; and Canaan to the east.  Ancient art emphasized the special characteristics of every people: texture of hair, shape of nose, manner and colour of dress. This style was carried to a logical extreme by the Egyptians, who also used a different colour for the skin of each. This wall paining from the tomb of Seti, about 1300 B.C., shows, (bottom) the Egyptians, red-skinned; the Asians, or Canaanites, dark brown, (top) the Nubians, black; and the Libyans, white. (Karl Richard Lepsius, Illustrator: Ernst Weidenbach, Public Domain, [Image courtesy](https://commons.wikimedia.org/wiki/File:From_Richard_Lepsius_-_Ethnic_groups_%22Table_Nations%22_portrayed_in_the_Book_of_Gates,_4th_Division,_5th_Hour,_Tomb_of_Seti_I.jpg), Accessed on November 2, 2025.)
+The four sons of {ref}`Ham<WHO_Ham>` mentioned in {ref}`Genesis<GENESIS>` may have had the names of the four territories that made up the vast Egyptian empire: Mizraim (Egypt); Cush-Nubia, to the south; Phut - Libya, to the west; and Canaan to the east.  Ancient art emphasized the special characteristics of every people: texture of hair, shape of nose, manner and colour of dress. This style was carried to a logical extreme by the Egyptians, who also used a different colour for the skin of each. This wall painting from the tomb of Seti, about 1300 B.C., shows, (bottom) the Egyptians, red-skinned; the Asians, or Canaanites, dark brown, (top) the Nubians, black; and the Libyans, white. (Karl Richard Lepsius, Illustrator: Ernst Weidenbach, Public Domain, [Image courtesy](https://commons.wikimedia.org/wiki/File:From_Richard_Lepsius_-_Ethnic_groups_%22Table_Nations%22_portrayed_in_the_Book_of_Gates,_4th_Division,_5th_Hour,_Tomb_of_Seti_I.jpg), Accessed on November 2, 2025.)
 ```
 
 {ref}`The sons of Japheth; Gomer, and Magog, and Ma'dai, and Javan, and Tubal, and Meshech, and Tiras<GENESIS_10_2>` {ref}`... And the sons of Javan ...<GENESIS_10_4>` -- {ref}`GENESIS<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`2<GENESIS_10_2>`,{ref}`4<GENESIS_10_4>`
@@ -120,13 +120,13 @@ name: Nimrod
 ---
 {ref}`Nimrod<WHO_Nimrod>`, the son of {ref}`Cush<WHO_Cush>`, performed such marvels of valor in hunting wild beasts that his name became renowned. On a basalt stele (unearthed at [Erek](wiki:Uruk)) dating from before 3000 B.C. is a bearded hunter. In the upper part of his sculptured slab of stone, he spears an attacking lion; in the lower, he has wounded two more with bow and arrows. [Image courtesy](https://www.researchgate.net/publication/352700429/figure/fig12/AS:11431281375351777@1744633908715/Lion-hunt-scene-IrMus-inv-no-IM-23477-basalt-relief-Uruk-Southern-Mesopotamia.tif). Accessed on August 28, 2026.
 ```
-{ref}`He was a mighty hunger before the LORD ...<GENESIS_10_9>` -- {ref}`GENESIS<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`9<GENESIS_10_9>`
+{ref}`He was a mighty hunter before the LORD ...<GENESIS_10_9>` -- {ref}`GENESIS<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`9<GENESIS_10_9>`
 
 ```{figure} ./../../../imgs/Old/01_Genesis/Chapter_010/genesis_ancient_world.jpg
 ---
 name: Maps_Genesis_10
 ---
-Chapter 10 through 12 of Genesis list the descendants of {ref}`Noah<WHO_Noah>` and certain of the territories in which they settled -- a Biblical "table of nations". Plotted on this map are the areas that the descendants of {ref}`Japheth<WHO_Japheth>`, {ref}`Ham<WHO_Ham>`, and {ref}`Shem<WHO_Shem>` -- the sons of {ref}`Noah<WHO_Noah>` -- probably inhabited, as indicated by archaelogical evidence. (See also the sillustration) The map plots all the peoples mentioned in the bible verses, except the following, whose lands either have not been revealed at all by archaelogy or have been located with too little certainty: {ref}`Anamin<WHO_Anamin>`, {ref}`Arpachshad<WHO_Arphaxad>`, {ref}`Salah<WHO_Salah>`, {ref}`Eber<WHO_Eber>`, {ref}`Peleg<WHO_Peleg>`, {ref}`Magog<WHO_Magog>`, {ref}`Tiras<WHO_Tiras>`, {ref}`Ludim<WHO_Ludim>`, {ref}`Naphtuhim<WHO_Naphtuhim>`, {ref}`Casluhim<WHO_Casluhim>`, and {ref}`Philistim<WHO_Philistim>`. [Image courtesy](https://bible-history.com/images/common/genesis_ancient_world.jpg). Accessed on August 28, 2026.
+Chapter 10 through 12 of Genesis list the descendants of {ref}`Noah<WHO_Noah>` and certain of the territories in which they settled -- a Biblical "table of nations". Plotted on this map are the areas that the descendants of {ref}`Japheth<WHO_Japheth>`, {ref}`Ham<WHO_Ham>`, and {ref}`Shem<WHO_Shem>` -- the sons of {ref}`Noah<WHO_Noah>` -- probably inhabited, as indicated by archaelogical evidence. (See also the illustration) The map plots all the peoples mentioned in the bible verses, except the following, whose lands either have not been revealed at all by archaelogy or have been located with too little certainty: {ref}`Anamin<WHO_Anamin>`, {ref}`Arpachshad<WHO_Arphaxad>`, {ref}`Salah<WHO_Salah>`, {ref}`Eber<WHO_Eber>`, {ref}`Peleg<WHO_Peleg>`, {ref}`Magog<WHO_Magog>`, {ref}`Tiras<WHO_Tiras>`, {ref}`Ludim<WHO_Ludim>`, {ref}`Naphtuhim<WHO_Naphtuhim>`, {ref}`Casluhim<WHO_Casluhim>`, and {ref}`Philistim<WHO_Philistim>`. [Image courtesy](https://bible-history.com/images/common/genesis_ancient_world.jpg). Accessed on August 28, 2026.
 ```
 {ref}`By these were the isles of the Gentiles divided in their lands; every one after his tongue, after their families, in their nations<GENESIS_10_5>` -- {ref}`GENESIS<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`5<GENESIS_10_5>`
 
@@ -136,7 +136,7 @@ Chapter 10 through 12 of Genesis list the descendants of {ref}`Noah<WHO_Noah>` a
 ---
 name: Persian_warriors
 ---
-{ref}`Shem<WHO_Shem>`, "{ref}`the fater of all the children of Eber<GENESIS_10_21>`", was the ancestor of the Hebrews (see {ref}`Eber<WHO_Eber>`, and below). Here we see how he and some of his descendants may have looked: the lands they lived in are indicated on the {ref}`map<Maps_GENESIS_10>`. {ref}`Elam<WHO_Elam>` -- a people that lived to the east of [Babylonia](Wiki:Babylonia). This picture shows an Elamite soldier from the [Frieze of the Archers](https://louvrebible.org.uk/oeuvre/125/louvre_departement_antiquites_orientales#carousel_listes) (link accessed on 2026-08-30) in the [palace of Susa](wiki:Palace_of_Darius_in_Susa) (5th century B.C.).
+{ref}`Shem<WHO_Shem>`, "{ref}`the father of all the children of Eber<GENESIS_10_21>`", was the ancestor of the Hebrews (see {ref}`Eber<WHO_Eber>`, and below). Here we see how he and some of his descendants may have looked: the lands they lived in are indicated on the {ref}`map<Maps_GENESIS_10>`. {ref}`Elam<WHO_Elam>` -- a people that lived to the east of [Babylonia](Wiki:Babylonia). This picture shows an Elamite soldier from the [Frieze of the Archers](https://louvrebible.org.uk/oeuvre/125/louvre_departement_antiquites_orientales#carousel_listes) (link accessed on 2026-08-30) in the [palace of Susa](wiki:Palace_of_Darius_in_Susa) (5th century B.C.).
 ```
 
 ```{figure} ./../../../imgs/Old/01_Genesis/Chapter_010/D._020001_A173_009_Left_3Qtr.1920x1200.jpg
@@ -167,7 +167,7 @@ name: King_Barrakib
 ---
 name: A_Mede_King_relief_in_Louvre
 ---
-{ref}`Asshur<WHO_Asshur>` -- one of the great peoples of [Mesopotamia](wiki:Mesopotamia), which reached its apogee in the 8th and 7th centries B.C. This picture shows the head of an Assyrian on a relief of this period. [Image courtesy](https://commons.wikimedia.org/wiki/File:A_Mede_King_relief_in_Louvre_Museum,_Paris.jpg), Paris Louvre Müzesi, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons. Accessed on August 30, 2026.
+{ref}`Asshur<WHO_Asshur>` -- one of the great peoples of [Mesopotamia](wiki:Mesopotamia), which reached its apogee in the 8th and 7th centuries B.C. This picture shows the head of an Assyrian on a relief of this period. [Image courtesy](https://commons.wikimedia.org/wiki/File:A_Mede_King_relief_in_Louvre_Museum,_Paris.jpg), Paris Louvre Müzesi, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons. Accessed on August 30, 2026.
 ```
 
 ```{figure} ./../../../imgs/Old/01_Genesis/Chapter_010/wsimg.jpg
