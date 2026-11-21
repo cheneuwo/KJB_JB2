@@ -26,5 +26,5 @@ A Son Promised to Abram
 1. And it came to pass, that, when the sun went down, and it was dark, behold a smoking furnace, and a burning lamp that passed between those pieces.
 1. In that same day the {span .divine-name}`Lord` made a covenant with {ref}`Abram<WHO_Abram>`, saying, Unto thy seed have I given this land, from the river of [Egypt](wiki:Biblical_Egypt) unto the great river, the river [Euphra'tes](wiki:Euphrates):
 1. the [Kenites](wiki:Kenites), and the [Ken'izzites](wiki:Kenizzite), and the [Kad'monites](wiki:Kadmonites),
-1.
+1. and the [Hittites](wiki:Hittites), and the [Per'izzites](Perizzites), and the [Reph'a-im](wiki:Rephaite),
 1.
