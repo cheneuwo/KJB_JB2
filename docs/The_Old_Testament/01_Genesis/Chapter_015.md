@@ -24,7 +24,7 @@ A Son Promised to Abram
 1. And thou shalt go to thy fathers in peace; thou shalt be buried in a good old age.
 1. But in the fourth generation they shall come hither again: for the iniquity of the [Amorites](wiki:Amorites) *is* not yet full.
 1. And it came to pass, that, when the sun went down, and it was dark, behold a smoking furnace, and a burning lamp that passed between those pieces.
-1.
+1. In that same day the {span .divine-name}`Lord` made a covenant with {ref}`Abram<WHO_Abram>`, saying, Unto thy seed have I given this land, from the river of [Egypt](wiki:Biblical_Egypt) unto the great river, the river [Euphra'tes](wiki:Euphrates):
 1.
 1.
 1.
