@@ -21,8 +21,8 @@ A Son Promised to Abram
 1. And when the sun was going down, a deep sleep fell upon {ref}`Abram<WHO_Abram>`; and, lo, a horror of great darkness fell upon him.
 1. And he said onto {ref}`Abram<WHO_Abram>`, Know of a surety that thy seed shall be a stranger in a land *that is* not theirs, and shall serve them; and they shall afflict them four hundred years;
 1. and also that nation, whom they shall serve, will I judge: and afterward shall they come out with great substance.
-1. And thou shalt go to thy fathers in peace, thou shalt be buried in a good old age.
-1.
+1. And thou shalt go to thy fathers in peace; thou shalt be buried in a good old age.
+1. But in the forth generation they shall come hither again: for the iniquity of the [Amorites](wiki:Amorites) *is* not yet full.
 1.
 1.
 1.
