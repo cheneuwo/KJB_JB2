@@ -1,7 +1,6 @@
 (GENESIS_16)=
 # CHAPTER 16
 
-
 :::{div}
 :class: paragraph-title
 Hagar and Ishmael 
