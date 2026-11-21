@@ -10,19 +10,19 @@ CAIN AND ABEL
 1. And {ref}`Adam<WHO_Adam>` knew {ref}`Eve<WHO_Eve>` his wife; and she conceived, and bare {ref}`Cain<WHO_Cain>`, and said, I have gotten a man from the {span .divine-name}`LORD`.
 (GENESIS_4_2)=
 2. And she again bare his brother {ref}`Abel<WHO_Abel>`. And {ref}`Abel<WHO_Abel>` was a keeper of sheep, but {ref}`Cain<WHO_Cain>` was a tiller of the ground.
-1. And in process of time it come to pass, that {ref}`Cain<WHO_Cain>` brought of the fruit of the ground an offering unto the {span .divine-name}`LORD`.
+1. And in process of time it came to pass, that {ref}`Cain<WHO_Cain>` brought of the fruit of the ground an offering unto the {span .divine-name}`LORD`.
 1. And {ref}`Abel<WHO_Abel>`, he also brought of the firstlings of his flock and of the fat thereof. And the {span .divine-name}`LORD` had respect unto {ref}`Abel<WHO_Abel>` and to his offering:
 1. but unto {ref}`Cain<WHO_Cain>` and to his offering he had not respect. And {ref}`Cain<WHO_Cain>` was very wroth, and his countenance fell.
 1. And the {span .divine-name}`LORD` said unto {ref}`Cain<WHO_Cain>`, Why art thou wroth? and why is thy countenance fallen?
 1. If thou doest well, shalt thou not be accepted? and if thou doest not well, sin lieth at the door: and unto thee *shall* be his desire, and thou shalt rule over him.
 (GENESIS_4_8)=
-8. And {ref}`Cain<WHO_Cain>` talked with {ref}`Abel<WHO_Abel>` his brother: and it come to pass, when they were in the field, that {ref}`Cain<WHO_Cain>` rose up against {ref}`Abel<WHO_Abel>` his brother, and slew him.
+8. And {ref}`Cain<WHO_Cain>` talked with {ref}`Abel<WHO_Abel>` his brother: and it came to pass, when they were in the field, that {ref}`Cain<WHO_Cain>` rose up against {ref}`Abel<WHO_Abel>` his brother, and slew him.
 (GENESIS_4_9)=
 9. And the {span .divine-name}`LORD` said unto {ref}`Cain<WHO_Cain>`, where *is* {ref}`Abel<WHO_Abel>` thy brother? and he said, I know not: *Am* I my brother's keeper?
 (GENESIS_4_10)=
 10. And he said, What hast thou done? the voice of thy brother's blood crieth unto me from the ground.
 1. And now *art* thou cursed from the earth, which hath opened her mouth to receive thy brother's blood from thy hand.
-1. When thou tillest the ground, it shall not henceforth yield unto thee her strength; a fugitive and a vagabond shalt thou be in the earlth.
+1. When thou tillest the ground, it shall not henceforth yield unto thee her strength; a fugitive and a vagabond shalt thou be in the earth.
 (GENESIS_4_13)=
 13. And {ref}`Cain<WHO_Cain>` said unto the {span .divine-name}`LORD`, My punishment *is* greater than I can bear.
 1. Behold, thou hast driven me out this day from the face of the earth; and from thy face shall I be hid; and I shall be a fugitive and a vagabond in the earth; and it shall come to pass, *that* every one that findeth me shall slay me.
