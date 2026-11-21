@@ -16,7 +16,7 @@
 1. But the dove found no rest for the sole of her foot, and she returned unto him into the ark; for the waters *were* on the face of the whole earth. Then he put forth his hand, and took her, and pulled her in unto him into the ark.
 1. And he stayed yet other seven days; and again he sent forth the dove out of the ark.
 1. And the dove came in to him in the evening, and, lo, in her mouth *was* an olive leaf plucked off: so {ref}`Noah<WHO_Noah>` knew that the waters were abated from off the earth.
-1. And he sayed yet other seven days, and sent forth the dove, which returned not again unto him anymore.
+1. And he stayed yet other seven days, and sent forth the dove, which returned not again unto him anymore.
 (GENESIS_8_13)=
 13. And it came to pass in the six hundredth and first year, in the first *month*, the first *day* of the month, the waters were dried up from off the earth: and {ref}`Noah<WHO_Noah>` removed the covering of the ark, and looked, and, behold, the face of the ground was dry.
 1. And in the second month, on the seven and twentieth day of the month, was the earth dried.
