@@ -16,10 +16,10 @@
 THE DESCENDANTS OF SHEM
 :::
 
-10. There *are* the generations of {ref}`Shem<WHO_Shem>`: {ref}`Shem<WHO_Shem>` *was* a hundred years old, and begat {ref}`Arphax'ad<WHO_Arphaxad>` two years after the flood:
-1. and {ref}`Shem<WHO_Shem>` lived after he begat {ref}`Arphax'ed<WHO_Arphaxad>` five hundred years, and begat sons and daughters.
-1. And {ref}`Arphax'ed<WHO_Arphaxad>` lived five and thirty years, and begat {ref}`Salah<WHO_Salah>`:
-1. and {ref}`Arphax'ed<WHO_Arphaxad>` lived after he begat {ref}`Salah<WHO_Salah>` four hundred and three years, and begat sons and daughters.
+10. These *are* the generations of {ref}`Shem<WHO_Shem>`: {ref}`Shem<WHO_Shem>` *was* a hundred years old, and begat {ref}`Arphax'ad<WHO_Arphaxad>` two years after the flood:
+1. and {ref}`Shem<WHO_Shem>` lived after he begat {ref}`Arphax'ad<WHO_Arphaxad>` five hundred years, and begat sons and daughters.
+1. And {ref}`Arphax'ad<WHO_Arphaxad>` lived five and thirty years, and begat {ref}`Salah<WHO_Salah>`:
+1. and {ref}`Arphax'ad<WHO_Arphaxad>` lived after he begat {ref}`Salah<WHO_Salah>` four hundred and three years, and begat sons and daughters.
 1. And {ref}`Salah<WHO_Salah>` lived thirty years, and begat {ref}`Eber<WHO_Eber>`:
 1. and {ref}`Salah<WHO_Salah>` lived after he begat {ref}`Eber<WHO_Eber>` four hundred and three years, and begat sons and daughters.
 1. And {ref}`Eber<WHO_Eber>` lived four and thirty years, and begat {ref}`Peleg<WHO_Peleg>`:
@@ -29,7 +29,7 @@ THE DESCENDANTS OF SHEM
 1. and {ref}`Peleg<WHO_Peleg>` lived after he begat {ref}`Re'u<WHO_Reu>` two hundred and nine years, and begat sons and daughters.
 (GENESIS_11_20)=
 20. And {ref}`Re'u<WHO_Reu>` lived two and thirty years, and begat {ref}`Serug<WHO_Serug>`:
-1. and {ref}`Re'u<WHO_Reu>` lived after he gebat {ref}`Serug<WHO_Serug>` two hundred and seven years, and begat sons and daughters.
+1. and {ref}`Re'u<WHO_Reu>` lived after he begat {ref}`Serug<WHO_Serug>` two hundred and seven years, and begat sons and daughters.
 (GENESIS_11_22)=
 22. And {ref}`Serug<WHO_Serug>` lived thirty years, and begat {ref}`Nahor<WHO_Nahor>`:
 1. and {ref}`Serug<WHO_Serug>` lived after he begat {ref}`Nahor<WHO_Nahor>` two hundred years, and begat sons and daughters.
@@ -52,7 +52,7 @@ THE DESCENDANTS OF TERAH
 29. And {ref}`Abram<WHO_Abram>` and {ref}`Nahor<WHO_Nahor2>` took them wives: the name of {ref}`Abram<WHO_Abram>`'s wife *was* {ref}`Sarai<WHO_Sarai>`; and the name of {ref}`Nahor<WHO_Nahor>`'s wife, {ref}`Milcah<WHO_Milcah>`, the daughter of {ref}`Haran<WHO_Haran>`, the father of {ref}`Milcah<WHO_Milcah>`, and the father of {ref}`Iscah<WHO_Iscah>`.
 1. But {ref}`Sarai<WHO_Sarai>` was barren; she *had* no child.
 (GENESIS_11_31)=
-31. And {ref}`Terah<WHO_Terah>` took {ref}`Abram<WHO_Abram>` his son, and {ref}`Lot<WHO_Lot>` the son of {ref}`Haran<Who_Haran>` his son's son, and {ref}`Sarai<WHO_Sarai>` his daughter-in-law, his son {ref}`Abram<WHO_Abram>`'s wife, and they went forth with them from [Ur](wiki:Ur) of the [Chaldees](wiki:Chaldea), to go into the [land of Canaan](wiki:Canaan); and they came unto [Haran](wiki:Harran_(biblical_place)), and dwelt there.
+31. And {ref}`Terah<WHO_Terah>` took {ref}`Abram<WHO_Abram>` his son, and {ref}`Lot<WHO_Lot>` the son of {ref}`Haran<WHO_Haran>` his son's son, and {ref}`Sarai<WHO_Sarai>` his daughter-in-law, his son {ref}`Abram<WHO_Abram>`'s wife, and they went forth with them from [Ur](wiki:Ur) of the [Chaldees](wiki:Chaldea), to go into the [land of Canaan](wiki:Canaan); and they came unto [Haran](wiki:Harran_(biblical_place)), and dwelt there.
 1. And the days of {ref}`Terah<WHO_Terah>` were two hundred and five years: and {ref}`Terah<WHO_Terah>` died in [Haran](wiki:Harran_(biblical_place)).
 
 {ref}`And Haran died before his father Terah in the land of his nativity, in Ur of the Chaldees.<GENESIS_11_28>` -- {ref}`GENESIS<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`28<GENESIS_11_28>`
@@ -61,5 +61,5 @@ THE DESCENDANTS OF TERAH
 ---
 name: fig:GENESIS_11_Standard_of_Ur_war_panel
 ---
-[Ur](wiki:Ur), a leading city of the [Sumerian civilization](wiki:Sumer), is the source of one of the most important objects ever found: the [Standard of Ur](wiki:Standard_of_Ur) war panel (about 2500 B.C.), which unfolds a panorama of the Sumerian army. The upper register shows the king (centre, holding scepter) receiving a file of bound captives; he is followed by the royal guard and his four-wheeled war chariot drawn by horses. In the middle register, a phalanx of soldiers, armed with spears and wearing metal helmets and studded capes, charges the enermy. The lower register is filled with a battle charge of chariots (some authorities interpret the scene as the same chariot in successive stages of motion). The designs are made with shell, lapid lazuli, and red limestone. The panel is an incomparable picture of the military might that gave the Sumerians dominance over Mesopotamia for hundreds of years. ([Image courtesy](https://commons.wikimedia.org/wiki/File:Standard_of_Ur_-_War.jpg), Public domain, via Wikimedia Commons. Accessed on October 24, 2026.)
+[Ur](wiki:Ur), a leading city of the [Sumerian civilization](wiki:Sumer), is the source of one of the most important objects ever found: the [Standard of Ur](wiki:Standard_of_Ur) war panel (about 2500 B.C.), which unfolds a panorama of the Sumerian army. The upper register shows the king (centre, holding scepter) receiving a file of bound captives; he is followed by the royal guard and his four-wheeled war chariot drawn by horses. In the middle register, a phalanx of soldiers, armed with spears and wearing metal helmets and studded capes, charges the enemy. The lower register is filled with a battle charge of chariots (some authorities interpret the scene as the same chariot in successive stages of motion). The designs are made with shell, lapis lazuli, and red limestone. The panel is an incomparable picture of the military might that gave the Sumerians dominance over Mesopotamia for hundreds of years. ([Image courtesy](https://commons.wikimedia.org/wiki/File:Standard_of_Ur_-_War.jpg), Public domain, via Wikimedia Commons. Accessed on October 24, 2026.)
 ```
