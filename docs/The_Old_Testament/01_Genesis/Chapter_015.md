@@ -19,7 +19,7 @@ A Son Promised to Abram
 1. And he took unto him all these, and divided them in the midst, and laid each piece one against another: but the birds divided he not.
 1. And when the fowls came down upon the carcasses, {ref}`Abram<WHO_Abram>` drove them away.
 1. And when the sun was going down, a deep sleep fell upon {ref}`Abram<WHO_Abram>`; and, lo, a horror of great darkness fell upon him.
-1.
+1. And he said onto {ref}`Abram<WHO_Abram>`, Know of a surety that thy seed shall be a stranger in a land *that* is not theirs, and shall serve them; and they shall afflict them four hundred years;
 1.
 1.
 1.
