@@ -9,7 +9,7 @@
 (GENESIS_5_3)=
 3. And {ref}`Adam<WHO_Adam>` lived a hundred and thirty years, and begat *a son* in his own likeness, after his image; and called his name {ref}`Seth<WHO_Seth>`:
 (GENESIS_5_4)=
-4. and the days of {ref}`Adam<WHO_Adam>` after he begotten {ref}`Seth<WHO_Seth>` were eight hundred years: and he begat sons and daughters:
+4. and the days of {ref}`Adam<WHO_Adam>` after he had begotten {ref}`Seth<WHO_Seth>` were eight hundred years: and he begat sons and daughters:
 (GENESIS_5_5)=
 5. and all the days that {ref}`Adam<WHO_Adam>` lived were nine hundred and thirty years: and he died.
 (GENESIS_5_6)=
@@ -23,13 +23,13 @@
 (GENESIS_5_10)=
 10. and {ref}`Enos<WHO_Enos>` lived after he begat {ref}`Ca-i'nan<WHO_Cainan>` eight hundred and fifteen years, and begat sons and daughters:
 (GENESIS_5_11)=
-11. and all the days of Enos where nine hundred and five years: and he died.
+11. and all the days of Enos were nine hundred and five years: and he died.
 (GENESIS_5_12)=
 12. And {ref}`Ca-i'nan<WHO_Cainan>` lived seventy years, and begat {ref}`Mahal'aleel<WHO_Mahalaleel>`:
 (GENESIS_5_13)=
 13. and {ref}`Ca-i'nan<WHO_Cainan>` lived after he begat {ref}`Mahal'aleel<WHO_Mahalaleel>` eight hundred and forty years, and begat sons and daughters:
 (GENESIS_5_14)=
-14. and all the days of {ref}`Ca-i'nan<WHO_Cainan>` were night hundred and ten years: and he died.
+14. and all the days of {ref}`Ca-i'nan<WHO_Cainan>` were nine hundred and ten years: and he died.
 (GENESIS_5_15)=
 15. And {ref}`Mahal'aleel<WHO_Mahalaleel>` lived sixty and five years, and begat {ref}`Jared<WHO_Jared>`:
 (GENESIS_5_16)=
@@ -55,11 +55,11 @@
 (GENESIS_5_26)=
 26. and {ref}`Methu'selah<WHO_Methuselah>` lived after he begat {ref}`Lamech<WHO_Lamech_son_of_Methuselah>` seven hundred eighty and two years, and begat sons and daughters:
 (GENESIS_5_27)=
-27. and and all the days of {ref}`Methu'selah<WHO_Methuselah>` were nine hundred sixty and nine years: and he dies.
+27. and all the days of {ref}`Methu'selah<WHO_Methuselah>` were nine hundred sixty and nine years: and he died.
 (GENESIS_5_28)=
 28. And {ref}`Lamech<WHO_Lamech_son_of_Methuselah>` lived an hundred eighty and two years, and begat a son:
 (GENESIS_5_29)=
-29. and he called his name {ref}`Noah<Who_Noah>`, saying, This *same* shall comfort us concerning our work and toil of our hands, because of the ground which the {span .divine-name}`LORD` hath cursed.
+29. and he called his name {ref}`Noah<WHO_Noah>`, saying, This *same* shall comfort us concerning our work and toil of our hands, because of the ground which the {span .divine-name}`LORD` hath cursed.
 (GENESIS_5_30)=
 30. And {ref}`Lamech<WHO_Lamech_son_of_Methuselah>` lived after he begat {ref}`Noah<WHO_Noah>` five hundred ninety and five years, and begat sons and daughters:
 (GENESIS_5_31)=
