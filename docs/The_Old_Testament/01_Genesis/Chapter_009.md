@@ -14,7 +14,7 @@ GOD'S COVENANT WITH NOAH
 1. But flesh with the life thereof, *which is* the blood thereof, shall ye not eat.
 1. And surely your blood of your lives will I require: at the hand of every beast will I require it, and at the hand of man; at the hand of every man's brother will I require the life of man.
 1. Whoso sheddeth man's blood, by man shall his blood be shed: for in the image of God made he man.
-1. And you, be ye fruitful, and multiply; bring borth abundantly in the earth, and multiply therein.
+1. And you, be ye fruitful, and multiply; forth abundantly in the earth, and multiply therein.
 1. And God spake unto {ref}`Noah<WHO_Noah>`, and to his sons with him, saying,
 1. And I, behold, I establish my covenant with you, and with your seed after you;
 1. and with every living creature that *is* with you, of the fowl, of the cattle, and of every beast of the earth with you; from all that go out of the ark, to every beast of the earth.
@@ -46,9 +46,9 @@ GOD'S COVENANT WITH NOAH
 
 ```{figure} ./../../../imgs/Old/01_Genesis/Chapter_009/IvrizRelief.jpg
 ---
-name: Irviz_Relief
+name: fig:Irviz_Relief
 ---
-Modern scientific investigation indicated that [ancient Anatolia](https://en.wikipedia.org/wiki/Prehistory_of_Anatolia), which is close to [Ararat](https://en.wikipedia.org/wiki/Mount_Ararat), was a center of vine-growing. In an 8th century B.C. relief hewn in mountain rock in southern [Asia Minor](https://en.wikipedia.org/wiki/Anatolia), [King Warpalawa](https://www.hittitemonuments.com/ivriz/) of Tubal, a land with the same as a grandson of Noah (Gen. 10:2), prays to [Tarhund](https://en.wikipedia.org/wiki/Tar%E1%B8%ABunz), the god of fertility. The god is girded with vine clusters and holds wheat stalks and a bunch of grapes as symbols of plenty. (Klaus-Peter Simon, [CC by 3.0](https://creativecommons.org/licenses/by/3.0), [Image courtesy](https://commons.wikimedia.org/wiki/File:IvrizRelief.JPG), via Wikimedia Commons. Accessed on October 30, 2025.)
+Modern scientific investigation indicated that [ancient Anatolia](https://en.wikipedia.org/wiki/Prehistory_of_Anatolia), which is close to [Ararat](https://en.wikipedia.org/wiki/Mount_Ararat), was a center of vine-growing. In an 8th century B.C. relief hewn in mountain rock in southern [Asia Minor](https://en.wikipedia.org/wiki/Anatolia), [King Warpalawa](https://www.hittitemonuments.com/ivriz/) of Tubal, a land with the same name as a grandson of Noah (Gen. 10:2), prays to [Tarhund](https://en.wikipedia.org/wiki/Tar%E1%B8%ABunz), the god of fertility. The god is girded with vine clusters and holds wheat stalks and a bunch of grapes as symbols of plenty. (Klaus-Peter Simon, [CC by 3.0](https://creativecommons.org/licenses/by/3.0), [Image courtesy](https://commons.wikimedia.org/wiki/File:IvrizRelief.JPG), via Wikimedia Commons. Accessed on October 30, 2025.)
 ```
 
-{ref}`And Noah began to be a husbandman, and he planted a vineyard.<GENESIS_9_20>` -- {ref}`GENESIS<GENESIS>` {ref}`8<GENESIS_9>`:{ref}`4<GENESIS_9_20>`
+{ref}`And Noah began to be a husbandman, and he planted a vineyard.<GENESIS_9_20>` -- {ref}`GENESIS<GENESIS>` {ref}`9<GENESIS_9>`:{ref}`20<GENESIS_9_20>`
