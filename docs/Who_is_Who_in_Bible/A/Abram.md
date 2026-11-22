@@ -83,6 +83,8 @@ flowchart TB
   click Sarai href "../sarai" "about Sarai" _self
   click Hagar href "../hagar" "about Hagar" _self
 
+  click Ishmael href "../ishmael" "about Ishmael" _self
+
   classDef male fill:#DCE8F2,stroke:#4D6F8A,stroke-width:2px,color:#1F2933;
   classDef female fill:#F2E1DF,stroke:#98615D,stroke-width:2px,color:#1F2933;
   classDef union fill:none,stroke:none;
@@ -90,7 +92,7 @@ flowchart TB
 
   class Noah,Shem,Ham,Japheth,Asshur,Elam,Lud,Aram,Arphaxad,Salah,Eber,Peleg,Joktan,Reu,Serug,Nahor,Terah,Nahor2,Haran,Ishmael male;
   class Sarai,Hagar female;
-  class union1 union;
+  class union1,union2 union;
   class Abram focus;
 ```
-Based on {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`32<GENESIS_5_32>`, {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`22<GENESIS_10_22>`,{ref}`23<GENESIS_10_23>`,{ref}`24<GENESIS_10_24>`,{ref}`25<GENESIS_10_25>` and {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`18<GENESIS_11_18>`,{ref}`20<GENESIS_11_20>`,{ref}`22<GENESIS_11_22>`,{ref}`24<GENESIS_11_24>`,{ref}`26<GENESIS_11_26>`,{ref}`29<GENESIS_11_29>`.
+Based on {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`32<GENESIS_5_32>`, {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`22<GENESIS_10_22>`,{ref}`23<GENESIS_10_23>`,{ref}`24<GENESIS_10_24>`,{ref}`25<GENESIS_10_25>`, {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`18<GENESIS_11_18>`,{ref}`20<GENESIS_11_20>`,{ref}`22<GENESIS_11_22>`,{ref}`24<GENESIS_11_24>`,{ref}`26<GENESIS_11_26>`,{ref}`29<GENESIS_11_29>` and {ref}`Genesis<GENESIS>` {ref}`16<GENESIS_16>`:{ref}`1<GENESIS_16_1>`,{ref}`11<GENESIS_16_11>`.

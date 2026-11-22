@@ -5,3 +5,4 @@
 - {ref}`Isaac<WHO_Isaac>`
 - {ref}`Isaiah<WHO_Isaiah>`
 - {ref}`Iscah<WHO_Iscah>`
+- {ref}`Ish'mael<WHO_Ishmael>`

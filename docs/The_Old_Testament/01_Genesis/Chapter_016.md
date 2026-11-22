@@ -17,7 +17,8 @@ Hagar and Ishmael
 1. And he said, {ref}`Hagar<WHO_Hagar>`, {ref}`Sarai<WHO_Sarai>`'s maid, whence camest thou? and whither wilt thou go? And she said, I flee from the face of my mistress {ref}`Sarai<WHO_Sarai>`.
 1. And the angel of the {span .divine-name}`LORD` said unto her, Return to thy mistress, and submit thyself under her hands.
 1. And the angel of the {span .divine-name}`LORD` said unto her, I will multiply thy seed exceedingly, that it shall not be numbered for multitude.
-1.
+(GENESIS_16_11)=
+11. And the angel of the {span .divine-name}`LORD` said unto her, Behold, thou *art* with child, and shalt bear a son, and shalt call his name {ref}`Ish'mael<WHO_Ishmael>`; because the {span .divine-name}`LORD` hath heard thy affliction.
 1.
 1.
 1.
