@@ -46,7 +46,7 @@ flowchart TB
 
   Abram --- union2(( ))
   Hagar["Hagar<br/>(Sarai's handmaid)"] --- union2
-  union2 --> Ishmael[Ishmael]
+  union2 --> Ishmael[Ish'ma-el]
 
   Terah --> Nahor2[Nahor]
   Terah --> Haran[Haran]
@@ -83,7 +83,7 @@ flowchart TB
   click Sarai href "../sarai" "about Sarai" _self
   click Hagar href "../hagar" "about Hagar" _self
 
-  click Ishmael href "../ishmael" "about Ishmael" _self
+  click Ishmael href "../ishmael" "about Ish'ma-el" _self
 
   classDef male fill:#DCE8F2,stroke:#4D6F8A,stroke-width:2px,color:#1F2933;
   classDef female fill:#F2E1DF,stroke:#98615D,stroke-width:2px,color:#1F2933;

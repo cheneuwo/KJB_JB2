@@ -1,7 +1,7 @@
 (WHO_Ishmael)=
-# Ish'mael
+# Ish'ma-el
 
-(The name *Ish'mael* first appeared in  {ref}`Genesis<GENESIS>` {ref}`16<GENESIS_16>`:{ref}`11<GENESIS_16_11>`, referring to the son of {ref}`Abram<WHO_Abram>` and {ref}`Hagar<WHO_Hagar>`)
+(The name *Ish'ma-el* first appeared in  {ref}`Genesis<GENESIS>` {ref}`16<GENESIS_16>`:{ref}`11<GENESIS_16_11>`, referring to the son of {ref}`Abram<WHO_Abram>` and {ref}`Hagar<WHO_Hagar>`)
 
 
 :::{div}
@@ -47,7 +47,7 @@ flowchart TB
 
   Abram --- union2(( ))
   Hagar["Hagar<br/>(Sarai's handmaid)"] --- union2
-  union2 --> Ishmael[Ishmael]
+  union2 --> Ishmael[Ish'ma-el]
 
   Terah --> Nahor2[Nahor]
   Terah --> Haran[Haran]
@@ -81,10 +81,11 @@ flowchart TB
   click Nahor2 href "../nahor2" "about Nahor" _self
   click Haran href "../haran" "about Haran" _self
 
+  click Abram href "../ishmael" "about Abram" _self
+
   click Sarai href "../sarai" "about Sarai" _self
   click Hagar href "../hagar" "about Hagar" _self
 
-  click Ishmael href "../ishmael" "about Ishmael" _self
 
   classDef male fill:#DCE8F2,stroke:#4D6F8A,stroke-width:2px,color:#1F2933;
   classDef female fill:#F2E1DF,stroke:#98615D,stroke-width:2px,color:#1F2933;
