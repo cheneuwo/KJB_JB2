@@ -19,7 +19,7 @@ Hagar and Ishmael
 1. And the angel of the {span .divine-name}`LORD` said unto her, I will multiply thy seed exceedingly, that it shall not be numbered for multitude.
 (GENESIS_16_11)=
 11. And the angel of the {span .divine-name}`LORD` said unto her, Behold, thou *art* with child, and shalt bear a son, and shalt call his name {ref}`Ish'mael<WHO_Ishmael>`; because the {span .divine-name}`LORD` hath heard thy affliction.
-1.
+1. And he will be a wild man; his hand *will be* against every man, and every man's hand against him; and he shall dwell in the presence of all his brethren.
 1.
 1.
 1.
