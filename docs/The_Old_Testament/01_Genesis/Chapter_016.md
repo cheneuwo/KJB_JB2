@@ -12,7 +12,7 @@ Hagar and Ishmael
 1. And {ref}`Sarai<WHO_Sarai>`, {ref}`Abram<WHO_Abram>`'s wife, took {ref}`Hagar<WHO_Hagar>` her maid the Egyptian, after {ref}`Abram<WHO_Abram>` had dwelt ten years in [the land of Canaan](wiki:Canaan), and gave her to her husband {ref}`Abram<WHO_Abram>` to be his wife.
 1. And he went in unto {ref}`Hagar<WHO_Hagar>`, and she conceived: and when she saw that she had conceived, her mistress was dispised in her eyes.
 1. And {ref}`Sarai<WHO_Sarai>` said unto {ref}`Abram<WHO_Abram>`, My wrong *be* upon thee: I have given my maid into thy bosom; and when she saw that she had conceived, I was despised in her eyes: the {span .divine-name}`LORD` judge between me and thee.
-1.
+1. But {ref}`Abram<WHO_Abram>` said unto {ref}`Sarai<WHO_Sarai>`, Behold, thy maid *is* in thy hand; do to her as it pleaseth thee. And when {ref}`Sarai<WHO_Sarai>` dealt hardly with her, fhe fled from her face.
 1.
 1.
 1.
