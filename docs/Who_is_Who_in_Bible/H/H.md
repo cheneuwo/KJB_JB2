@@ -2,6 +2,7 @@
 # H
 
 - {ref}`Hador'am<WHO_Hadoram>`
+- {ref}`Hagar<WHO_Hagar>`
 - {ref}`Ham<WHO_Ham>`
 - {ref}`Ha'mathite<WHO_Hamathite>`
 - {ref}`Haran<WHO_Haran>`

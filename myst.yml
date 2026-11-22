@@ -11,7 +11,7 @@ project:
   github: https://github.com/cheneuwo/KJB_JB2
   # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
   copyright: "2026"
-  # date: 2026-11-21
+  # date: 2026-11-22
   toc:
     - file: intro.md
     - title: Preface
@@ -568,6 +568,7 @@ project:
         - file: docs/Who_is_Who_in_Bible/H/H.md
           children:
             - file: docs/Who_is_Who_in_Bible/H/Hadoram.md
+            - file: docs/Who_is_Who_in_Bible/H/Hagar.md
             - file: docs/Who_is_Who_in_Bible/H/Ham.md
             - file: docs/Who_is_Who_in_Bible/H/Hamathite.md
             - file: docs/Who_is_Who_in_Bible/H/Haran.md

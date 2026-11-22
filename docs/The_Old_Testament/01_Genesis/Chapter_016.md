@@ -7,7 +7,7 @@ Hagar and Ishmael
 :::
 
 (GENESIS_16_1)=
-1.
+1. Now {ref}`Sarai<WHO_Sarai>`, {ref}`Abram<WHO_Abram>`'s wife, bare him no children: and she had a handmaid, an Egyptian, whose name *was* {ref}`Hagar<WHO_Hagar>`.
 1.
 1.
 1.
