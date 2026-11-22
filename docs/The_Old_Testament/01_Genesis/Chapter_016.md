@@ -8,7 +8,7 @@ Hagar and Ishmael
 
 (GENESIS_16_1)=
 1. Now {ref}`Sarai<WHO_Sarai>`, {ref}`Abram<WHO_Abram>`'s wife, bare him no children: and she had a handmaid, an Egyptian, whose name *was* {ref}`Hagar<WHO_Hagar>`.
-1.
+1. Now {ref}`Sarai<WHO_Sarai>` said unto {ref}`Abram<WHO_Abram>`, Behold now, the {span .divine-name}`LORD` hath restrained me from bearing: I pray thee, go in unto my maid; it may be that I may obtain children by her. And {ref}`Abram<WHO_Abram>` hearkened to the voice of {ref}`Sarai<WHO_Sarai>`.
 1.
 1.
 1.
