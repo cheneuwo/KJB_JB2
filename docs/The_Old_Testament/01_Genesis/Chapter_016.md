@@ -21,7 +21,7 @@ Hagar and Ishmael
 11. And the angel of the {span .divine-name}`LORD` said unto her, Behold, thou *art* with child, and shalt bear a son, and shalt call his name {ref}`Ish'mael<WHO_Ishmael>`; because the {span .divine-name}`LORD` hath heard thy affliction.
 1. And he will be a wild man; his hand *will be* against every man, and every man's hand against him; and he shall dwell in the presence of all his brethren.
 1. And she called the name of the {span .divine-name}`LORD` that spake unto her, Thou God seest me: for she said, Have I also here looked after him that seeth me?
-1.
+1. Wherefore the well was called [Beer-la'-hai-roi](wiki:El_Roi): behold, *it is* between [Kadesh](Kadesh_(biblical)) and [Bered](https://en.wikipedia.org/wiki/List_of_minor_biblical_places).
 1.
 1.
 
