@@ -18,7 +18,7 @@ Circumcision The Sign of the Covenant
 1. And God said unto {ref}`Abraham<WHO_Abraham>`, Thou shalt keep my covenant therefore, thou, and thy seed after thee in their generations.
 1. This *is* my covenant, which ye shall keep, between me and you and thy seed after thee; Every man child among you shall be circumcised.
 1. And ye shall circumcise the flesh of your foreskin; and it shall be a token of the covenant betwixt me and you.
-1.
+1. And he that is eight days old shall be circumcised among you, every man child in your generations, he that is born in the house, or bought with money of any stranger, which *is* not of thy seed.
 1.
 1.
 1.
