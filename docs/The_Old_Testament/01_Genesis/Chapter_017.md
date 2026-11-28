@@ -6,8 +6,8 @@
 Circumcision The Sign of the Covenant 
 :::
 
-1.
-1.
+1. And when {ref}`Abram<WHO_Abram>` was ninety years old and nine, the {span .divine-name}`LORD` appeared to {ref}`Abram<WHO_Abram>`, and said unto him, I *am* the Almighty God; walk before me, and be thou perfect.
+1. And I will make my covenant between me and thee, and will multiply thee exceedingly.
 1.
 1.
 1.
