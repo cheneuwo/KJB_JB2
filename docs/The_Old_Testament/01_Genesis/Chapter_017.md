@@ -14,8 +14,8 @@ Circumcision The Sign of the Covenant
 5. Neither shall thy name any more be called {ref}`Abram<WHO_Abram>`, but thy name shall be {ref}`Abraham<WHO_Abraham>`; for a father of many nations have I made thee.
 1. And I will make thee exceeding fruitful, and I will make nations of thee, and kings shall come out of thee.
 1. And I will establish my covenant between me and thee and thy seed after thee in their generations, for an everlasting covenant, to be a God unto thee and to thy seed after thee.
-1.
-1.
+1. And I will give unto thee, and to thy seed after thee, the land wherein thou art a stranger, all the land of [Canaan](wiki:Canaan), for an everlasting possession; and I will be their God.
+1. And God said unto {ref}`Abraham<WHO_Abraham>`, Thou shalt keep my covenant therefore, thou, and thy seed after thee in their generations.
 1.
 1.
 1.
