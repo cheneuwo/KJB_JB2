@@ -1,4 +1,4 @@
 (WHO_Abraham)=
 # Abraham
 
-(The name *Abramham* first appeared in {ref}`Genesis<GENESIS>` {ref}`17<GENESIS_17>`:{ref}`5<GENESIS_17_5>`, referring to the Abram, son of {ref}`Terah<WHO_Terah>`, descendent of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`. )
+The name *Abraham* first appears in {ref}`Genesis<GENESIS>` {ref}`17<GENESIS_17>`:{ref}`5<GENESIS_17_5>`, when God renamed {ref}`Abram<WHO_Abram>` Abraham. Abraham was the son of {ref}`Terah<WHO_Terah>`, a descendant of {ref}`Noah<WHO_Noah>` through {ref}`Shem<WHO_Shem>`. For his earlier life, family, and genealogy, see {ref}`Abram<WHO_Abram>`.
