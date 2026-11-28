@@ -1,11 +1,12 @@
 (WHO_Cain)=
 # Cain
 
-(Kayn) HEBREW: QAYIN
+(kayn) HEBREW: *Qayin* (קַיִן)
 
 *"smith"*
 
-(The name *Cain* first appeared in  {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`1<GENESIS_4_1>`)
+(The name *Cain* first appeared in {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`1<GENESIS_4_1>`, referring to Cain, the firstborn son of {ref}`Adam<WHO_Adam>` and {ref}`Eve<WHO_Eve>`.)
+
 
 :::{div}
 :class: lineage-title
