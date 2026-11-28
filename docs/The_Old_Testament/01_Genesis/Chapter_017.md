@@ -10,7 +10,8 @@ Circumcision The Sign of the Covenant
 1. And I will make my covenant between me and thee, and will multiply thee exceedingly.
 1. And {ref}`Abram<WHO_Abram>` fell on his face: and God talked with him, saying,
 1. As for me, behold, my covenant *is* with thee, and thou shalt be a father of many nations.
-1.
+(GENESIS_17_5)=
+5. Neither shall thy name any more be called {ref}`Abram<WHO_Abram>`, but thy name shall be {ref}`Abraham<WHO_Abraham>`; for a father of many nations have I made thee.
 1.
 1.
 1.
