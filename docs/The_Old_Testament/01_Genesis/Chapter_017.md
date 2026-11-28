@@ -16,7 +16,7 @@ Circumcision The Sign of the Covenant
 1. And I will establish my covenant between me and thee and thy seed after thee in their generations, for an everlasting covenant, to be a God unto thee and to thy seed after thee.
 1. And I will give unto thee, and to thy seed after thee, the land wherein thou art a stranger, all the land of [Canaan](wiki:Canaan), for an everlasting possession; and I will be their God.
 1. And God said unto {ref}`Abraham<WHO_Abraham>`, Thou shalt keep my covenant therefore, thou, and thy seed after thee in their generations.
-1.
+1. This *is* my covenant, which ye shall keep, between me and you and thy seed after thee; Every man child among you shall be circumcised.
 1.
 1.
 1.
