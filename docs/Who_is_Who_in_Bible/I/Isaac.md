@@ -1,17 +1,17 @@
 (WHO_Isaac)=
 # Isaac
 
-(The name *Isaac* first appeared in  {ref}`Genesis<GENESIS>` {ref}`17<GENESIS_17>`:{ref}`19<GENESIS_17_17>`, referring to the son of {ref}`Abraham<WHO_Abraham>` and {ref}`Sarah<WHO_Sarah>`)
+(The name *Isaac* first appeared in  {ref}`Genesis<GENESIS>` {ref}`17<GENESIS_17>`:{ref}`19<GENESIS_17_19>`, referring to the son of {ref}`Abraham<WHO_Abraham>` and {ref}`Sarah<WHO_Sarah>`)
 
 
 :::{div}
 :class: lineage-title
 
-The Genealogy of Ish'mael
+The Genealogy of Isaac
 :::
 
 ```{mermaid}
-:label: fig:Ishmael-lineage
+:label: fig:Isaac-lineage
 :class: centered-mermaid
 
 flowchart TB
