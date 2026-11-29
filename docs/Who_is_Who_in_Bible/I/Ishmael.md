@@ -40,10 +40,11 @@ flowchart TB
 
   Nahor --> Terah[Terah]
 
-  Terah --> Abram[Abram]
+  Terah --> Abram["Abram<br/>(Abraham)"]
 
   Abram --- union1(( ))
-  Sarai[Sarai] --- union1
+  Sarai["Sarai<br/>(Sarah)"] --- union1
+  union1 --> Isaac[Isaac]
 
   Abram --- union2(( ))
   Hagar["Hagar<br/>(Sarai's handmaid)"] --- union2
@@ -81,20 +82,21 @@ flowchart TB
   click Nahor2 href "../nahor2" "about Nahor" _self
   click Haran href "../haran" "about Haran" _self
 
-  click Abram href "../ishmael" "about Abram" _self
+  click Abram href "../abram" "about Abram" _self
 
   click Sarai href "../sarai" "about Sarai" _self
   click Hagar href "../hagar" "about Hagar" _self
 
+  click Isaac href "../isaac" "about Isaac" _self
 
   classDef male fill:#DCE8F2,stroke:#4D6F8A,stroke-width:2px,color:#1F2933;
   classDef female fill:#F2E1DF,stroke:#98615D,stroke-width:2px,color:#1F2933;
   classDef union fill:none,stroke:none;
   classDef focus fill:#d9ead3,stroke:#38761d,stroke-width:3px,color:#222;
 
-  class Noah,Shem,Ham,Japheth,Asshur,Elam,Lud,Aram,Arphaxad,Salah,Eber,Peleg,Joktan,Reu,Serug,Nahor,Terah,Nahor2,Haran,Abram male;
+  class Noah,Shem,Ham,Japheth,Asshur,Elam,Lud,Aram,Arphaxad,Salah,Eber,Peleg,Joktan,Reu,Serug,Nahor,Terah,Nahor2,Haran,Abram,Isaac male;
   class Sarai,Hagar female;
   class union1,union2 union;
   class Ishmael focus;
 ```
-Based on {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`32<GENESIS_5_32>`, {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`22<GENESIS_10_22>`,{ref}`23<GENESIS_10_23>`,{ref}`24<GENESIS_10_24>`,{ref}`25<GENESIS_10_25>`, {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`18<GENESIS_11_18>`,{ref}`20<GENESIS_11_20>`,{ref}`22<GENESIS_11_22>`,{ref}`24<GENESIS_11_24>`,{ref}`26<GENESIS_11_26>`,{ref}`29<GENESIS_11_29>` and {ref}`Genesis<GENESIS>` {ref}`16<GENESIS_16>`:{ref}`1<GENESIS_16_1>`,{ref}`11<GENESIS_16_11>`.
+Based on {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`32<GENESIS_5_32>`, {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`22<GENESIS_10_22>`,{ref}`23<GENESIS_10_23>`,{ref}`24<GENESIS_10_24>`,{ref}`25<GENESIS_10_25>`, {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`18<GENESIS_11_18>`,{ref}`20<GENESIS_11_20>`,{ref}`22<GENESIS_11_22>`,{ref}`24<GENESIS_11_24>`,{ref}`26<GENESIS_11_26>`,{ref}`29<GENESIS_11_29>`, {ref}`Genesis<GENESIS>` {ref}`16<GENESIS_16>`:{ref}`1<GENESIS_16_1>`,{ref}`11<GENESIS_16_11>` and {ref}`Genesis<GENESIS>` {ref}`17<GENESIS_17>`:{ref}`19<GENESIS_17_19>`.

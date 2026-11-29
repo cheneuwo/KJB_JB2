@@ -26,7 +26,8 @@ Circumcision The Sign of the Covenant
 1. And I will bless her, and give thee a son also for her: yea, I will bless her, and she shall be *a mother* of nations; kings of people shall be of her.
 1. Then {ref}`Abraham<WHO_Abraham>` fell upon his face, and laughed, and said in his heart, Shall *a child* be born unto him that is a hundred years old? and shall {ref}`Sarah<WHO_Sarah>`, that is ninety yeard old, bear?
 1. And {ref}`Abraham<WHO_Abraham>` said unto God, O that {ref}`Ish'ma-el<WHO_Ishmael>` might live before thee!
-1.
+(GENESIS_17_19)=
+19. And God said, {ref}`Sarah<WHO_Sarah>` thy wife shall bear thee a son indeed; and thou shalt call his name {ref}`Isaac<WHO_Isaac>`: and I will establish my covenant with him for an everlasting covenant, *and* with his seed after him.
 1.
 1.
 1.
