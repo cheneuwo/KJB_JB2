@@ -25,7 +25,7 @@ Circumcision The Sign of the Covenant
 15. And God said unto {ref}`Abraham<WHO_Abraham>`, As for {ref}`Sarai<WHO_Sarai>` thy wife, thou shalt not call her name {ref}`Sarai<WHO_Sarai>`, but {ref}`Sarah<WHO_Sarah>` *shall* her name *be*.
 1. And I will bless her, and give thee a son also for her: yea, I will bless her, and she shall be *a mother* of nations; kings of people shall be of her.
 1. Then {ref}`Abraham<WHO_Abraham>` fell upon his face, and laughed, and said in his heart, Shall *a child* be born unto him that is a hundred years old? and shall {ref}`Sarah<WHO_Sarah>`, that is ninety yeard old, bear?
-1.
+1. And {ref}`Abraham<WHO_Abraham>` said unto God, O that {ref}`Ish'ma-el<WHO_Ishmael>` might live before thee!
 1.
 1.
 1.
