@@ -28,7 +28,7 @@ Circumcision The Sign of the Covenant
 1. And {ref}`Abraham<WHO_Abraham>` said unto God, O that {ref}`Ish'ma-el<WHO_Ishmael>` might live before thee!
 (GENESIS_17_19)=
 19. And God said, {ref}`Sarah<WHO_Sarah>` thy wife shall bear thee a son indeed; and thou shalt call his name {ref}`Isaac<WHO_Isaac>`: and I will establish my covenant with him for an everlasting covenant, *and* with his seed after him.
-1.
+1. And as for {ref}`Ish'ma-el<WHO_Ishmael>`, I have heard thee: Behold, I have blessed him, and will make him fruitful, and will multiply him exceedingly; twelve princes shall he beget, and I will make him a great nation.
 1.
 1.
 1.
