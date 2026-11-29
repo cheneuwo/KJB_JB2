@@ -23,7 +23,7 @@ Circumcision The Sign of the Covenant
 1. And the uncircumcised man child whose flesh of his foreskin is not circumcised, that soul shall be cut off from his people; he hath broken my covenant.
 (GENESIS_17_15)=
 15. And God said unto {ref}`Abraham<WHO_Abraham>`, As for {ref}`Sarai<WHO_Sarai>` thy wife, thou shalt not call her name {ref}`Sarai<WHO_Sarai>`, but {ref}`Sarah<WHO_Sarah>` *shall* her name *be*.
-1.
+1. And I will bless her, and give thee a son also for her: yea, I will bless her, and she shall be *a mother* of nations; kings of people shall be of her.
 1.
 1.
 1.
