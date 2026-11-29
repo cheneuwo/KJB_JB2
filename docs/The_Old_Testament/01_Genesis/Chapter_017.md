@@ -32,7 +32,7 @@ Circumcision The Sign of the Covenant
 1. But my covenant will I establish with {ref}`Isaac<WHO_Isaac>`, which {ref}`Sarah<WHO_Sarah>` shall bear u nto thee at this set time in the next year.
 1. And he left off talking with him, and God went up from {ref}`Abraham<WHO_Abraham>`.
 1. And {ref}`Abraham<WHO_Abraham>` took {ref}`Ish'ma-el<WHO_Ishmael>` his son, and all that were born in his house, and all that were bought with his money, every male among the men of {ref}`Abraham<WHO_Abraham>`'s house; and circumcised the flesh of their foreskin in the selfsame day, as God had said unto him.
-1.
+1. And {ref}`Abraham<WHO_Abraham>` *was* ninety years old and nine, when he was circumcised in the flesh of his foreskin.
 1.
 1.
 1.
