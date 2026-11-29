@@ -25,7 +25,7 @@ flowchart LR
   Ham --> Canaan[Canaan]
 
   Mizraim -->Ludim[Ludim]
-  Mizraim -->Anamin[An'amin]
+  Mizraim -->Anamim[An'amim]
   Mizraim -->Lehabim[La'habim]
   Mizraim -->Naphtuhim[Naph'tuhim]
   Mizraim -->Pathrusim[Path'rusim]
@@ -42,7 +42,7 @@ flowchart LR
   click Canaan href "../Canaan" "about Canaan" _self
 
   click Ludim href "../ludim" "about Ludim" _self
-  click Anamin href "../anamin" "about An'amin" _self
+  click Anamim href "../anamim" "about An'amim" _self
   click Lehabim href "../lehabim" "about La'habim" _self
   click Naphtuhim href "../naphtuhim" "about Naph'tuhim" _self
   click Pathrusim href "../pathrusim" "about Path'rusim" _self
@@ -54,10 +54,10 @@ flowchart LR
   classDef union fill:none,stroke:none;
   classDef focus fill:#d9ead3,stroke:#38761d,stroke-width:3px,color:#222;
 
-  class Noah,Shem,Ham,Japheth,Cush,Phut,Canaan,Ludim,Anamin,Lehabim,Naphtuhim,Pathrusim,Casluhim,Caphtorim male;
+  class Noah,Shem,Ham,Japheth,Cush,Phut,Canaan,Ludim,Anamim,Lehabim,Naphtuhim,Pathrusim,Casluhim,Caphtorim male;
   class union1 union;
   class Mizraim focus;
 ```
 Based on {ref}`Genesis<GENESIS>`:{ref}`5<GENESIS_5>`,{ref}`32<GENESIS_5_32>`, {ref}`Genesis<GENESIS>`:{ref}`10<GENESIS_10>`,{ref}`6<GENESIS_10_6>`, {ref}`Genesis<GENESIS>`:{ref}`10<GENESIS_10>`,{ref}`13<GENESIS_10_13>` and {ref}`Genesis<GENESIS>`:{ref}`10<GENESIS_10>`,{ref}`14<GENESIS_10_14>`.
 
-Mizraim's sons where {ref}`Ludim<WHO_Ludim>`, {ref}`An'amim<WHO_Anamin>`, {ref}`Le'habim<WHO_Lehabim>`, {ref}`Naph'tuhim<WHO_Naphtuhim>`, {ref}`Path'rusim<WHO_Pathrusim>`, {ref}`Cas'luhim<WHO_Casluhim>` and {ref}`Caph'torim<WHO_Caphtorim>`.
+Mizraim's sons where {ref}`Ludim<WHO_Ludim>`, {ref}`An'amim<WHO_Anamim>`, {ref}`Le'habim<WHO_Lehabim>`, {ref}`Naph'tuhim<WHO_Naphtuhim>`, {ref}`Path'rusim<WHO_Pathrusim>`, {ref}`Cas'luhim<WHO_Casluhim>` and {ref}`Caph'torim<WHO_Caphtorim>`.

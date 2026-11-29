@@ -1,7 +1,7 @@
 (WHO_Adah)=
 # Adah
 
-(aw-daw') HEBREW: עֵדָה , Modern: Ada
+(aw-daw') HEBREW: עֵדָה , Modern: Ada CHINESE: 亞大 (ㄧㄚˋ ㄉㄚˋ)
 
 *"ornament"*
 

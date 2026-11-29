@@ -1,7 +1,7 @@
 (WHO_Adoni-Zedek)=
 # Adoni-Zedek
 
-(ah doh' nee zee' dek) HEBREW: ADONI-ZEDEK
+(ah doh' nee zee' dek) HEBREW: ADONI-ZEDEK (אֲדֹנִי־צֶדֶק) CHINESE: 亞多尼洗德 (ㄧㄚˋ ㄉㄨㄛ ㄋㄧˊ ㄒㄧˇ ㄉㄜˊ)
 
 *"my lord is Zedek/righteous"*
 

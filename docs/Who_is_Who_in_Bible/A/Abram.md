@@ -1,6 +1,10 @@
 (WHO_Abram)=
 # Abram
 
+(ay' bruhm) HEBREW: ABRAM (אַבְרָם) CHINESE: 亞伯蘭 (ㄧㄚˋ ㄅㄛˊ ㄌㄢˊ)
+
+*"exalted father"*
+
 (The name *Abram* first appeared in {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`26<GENESIS_11_26>`, referring to the Abram, son of {ref}`Terah<WHO_Terah>`, descendent of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`.)
 
 :::{div}

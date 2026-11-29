@@ -1,7 +1,10 @@
 (WHO_Asshur)=
 # Asshur
 
-(The name *Asshur* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`11<GENESIS_10_11>`, referring to the Asshur, son of {ref}`Shem<WHO_Shem>`, grandson of {ref}`Noah<WHO_Noah>`.)
+(ash' uhr) HEBREW: ASHSHUR (אַשּׁוּר) CHINESE: 亞述 (ㄧㄚˋ ㄕㄨˋ)
+
+(The name *Asshur* first appeared in the KJV in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`11<GENESIS_10_11>`. Asshur is identified as a son of {ref}`Shem<WHO_Shem>` and grandson of {ref}`Noah<WHO_Noah>` in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`22<GENESIS_10_22>`.)
+
 
 :::{div}
 :class: lineage-title

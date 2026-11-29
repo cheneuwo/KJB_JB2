@@ -29,7 +29,7 @@ THE DESCENDENTS OF THE SONS OF NOAH
 11. Out of that land went forth {ref}`Asshur<WHO_Asshur>`, and builded [Nin'eveh](https://en.wikipedia.org/wiki/Nineveh), and the city [Reho'both](https://en.wikipedia.org/wiki/Rehoboth_(Bible)), and [Calah](https://en.wikipedia.org/wiki/Nimrud).
 1. and [Resen](https://en.wikipedia.org/wiki/Resen_(Bible)) between [Nin'eveh](https://en.wikipedia.org/wiki/Nineveh) and [Calah](https://en.wikipedia.org/wiki/Nimrud): the same *is* a great city.
 (GENESIS_10_13)=
-13. And {ref}`Miz'raim<WHO_Mizraim>` begat {ref}`Ludim<WHO_Ludim>`, and {ref}`An'amim<WHO_Anamin>`, and {ref}`Le'habim<WHO_Lehabim>`, and {ref}`Naph'tuhim<WHO_Naphtuhim>`,
+13. And {ref}`Miz'raim<WHO_Mizraim>` begat {ref}`Ludim<WHO_Ludim>`, and {ref}`An'amim<WHO_Anamim>`, and {ref}`Le'habim<WHO_Lehabim>`, and {ref}`Naph'tuhim<WHO_Naphtuhim>`,
 (GENESIS_10_14)=
 14. and {ref}`Path'rusim<WHO_Pathrusim>`, and {ref}`Cas'luhim<WHO_Casluhim>`, (out of whom came {ref}`Philistim<WHO_Philistim>`,) and {ref}`Caph'torim<WHO_Caphtorim>`.
 (GENESIS_10_15)=
@@ -112,7 +112,7 @@ The four sons of {ref}`Ham<WHO_Ham>` mentioned in {ref}`Genesis<GENESIS>` may ha
 
 {ref}`The sons of Japheth; Gomer, and Magog, and Ma'dai, and Javan, and Tubal, and Meshech, and Tiras<GENESIS_10_2>` {ref}`... And the sons of Javan ...<GENESIS_10_4>` -- {ref}`GENESIS<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`2<GENESIS_10_2>`,{ref}`4<GENESIS_10_4>`
 
-{ref}`And the sons of Ham; Cush, and Miz'ra-im; and Phut, and Canaan...<GENESIS_10_6>` {ref}`And Miz'ra-im begat Ludim, and An'amin, and Le'habim, and Naph'tuhim, and Path'rusim, and Cas'lumin, (out of whom came Phil'istim,) and Caph'torim. And Canaan begat Sidon his firstborn, and Heth.<GENESIS_10_13>`-- {ref}`GENESIS<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`6<GENESIS_10_6>`, {ref}`13<GENESIS_10_13>`-{ref}`15<GENESIS_10_15>`
+{ref}`And the sons of Ham; Cush, and Miz'ra-im; and Phut, and Canaan...<GENESIS_10_6>` {ref}`And Miz'ra-im begat Ludim, and An'amim, and Le'habim, and Naph'tuhim, and Path'rusim, and Cas'lumin, (out of whom came Phil'istim,) and Caph'torim. And Canaan begat Sidon his firstborn, and Heth.<GENESIS_10_13>`-- {ref}`GENESIS<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`6<GENESIS_10_6>`, {ref}`13<GENESIS_10_13>`-{ref}`15<GENESIS_10_15>`
 
 ```{figure} ./../../../imgs/Old/01_Genesis/Chapter_010/Lion-hunt-scene-IrMus-inv-no-IM-23477-basalt-relief-Uruk-Southern-Mesopotamia.webp
 ---
@@ -126,7 +126,7 @@ name: Nimrod
 ---
 name: Maps_Genesis_10
 ---
-Chapter 10 through 12 of Genesis list the descendants of {ref}`Noah<WHO_Noah>` and certain of the territories in which they settled -- a Biblical "table of nations". Plotted on this map are the areas that the descendants of {ref}`Japheth<WHO_Japheth>`, {ref}`Ham<WHO_Ham>`, and {ref}`Shem<WHO_Shem>` -- the sons of {ref}`Noah<WHO_Noah>` -- probably inhabited, as indicated by archaelogical evidence. (See also the illustration) The map plots all the peoples mentioned in the bible verses, except the following, whose lands either have not been revealed at all by archaelogy or have been located with too little certainty: {ref}`Anamin<WHO_Anamin>`, {ref}`Arpachshad<WHO_Arphaxad>`, {ref}`Salah<WHO_Salah>`, {ref}`Eber<WHO_Eber>`, {ref}`Peleg<WHO_Peleg>`, {ref}`Magog<WHO_Magog>`, {ref}`Tiras<WHO_Tiras>`, {ref}`Ludim<WHO_Ludim>`, {ref}`Naphtuhim<WHO_Naphtuhim>`, {ref}`Casluhim<WHO_Casluhim>`, and {ref}`Philistim<WHO_Philistim>`. [Image courtesy](https://bible-history.com/images/common/genesis_ancient_world.jpg). Accessed on August 28, 2026.
+Chapter 10 through 12 of Genesis list the descendants of {ref}`Noah<WHO_Noah>` and certain of the territories in which they settled -- a Biblical "table of nations". Plotted on this map are the areas that the descendants of {ref}`Japheth<WHO_Japheth>`, {ref}`Ham<WHO_Ham>`, and {ref}`Shem<WHO_Shem>` -- the sons of {ref}`Noah<WHO_Noah>` -- probably inhabited, as indicated by archaelogical evidence. (See also the illustration) The map plots all the peoples mentioned in the bible verses, except the following, whose lands either have not been revealed at all by archaelogy or have been located with too little certainty: {ref}`Anamim<WHO_Anamim>`, {ref}`Arpachshad<WHO_Arphaxad>`, {ref}`Salah<WHO_Salah>`, {ref}`Eber<WHO_Eber>`, {ref}`Peleg<WHO_Peleg>`, {ref}`Magog<WHO_Magog>`, {ref}`Tiras<WHO_Tiras>`, {ref}`Ludim<WHO_Ludim>`, {ref}`Naphtuhim<WHO_Naphtuhim>`, {ref}`Casluhim<WHO_Casluhim>`, and {ref}`Philistim<WHO_Philistim>`. [Image courtesy](https://bible-history.com/images/common/genesis_ancient_world.jpg). Accessed on August 28, 2026.
 ```
 {ref}`By these were the isles of the Gentiles divided in their lands; every one after his tongue, after their families, in their nations<GENESIS_10_5>` -- {ref}`GENESIS<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`5<GENESIS_10_5>`
 

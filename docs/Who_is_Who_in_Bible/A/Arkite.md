@@ -1,7 +1,10 @@
 (WHO_Arkite)=
 # Arkite
 
-(The name *Arkite* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`17<GENESIS_10_17>`, referring to the Arkite, son of {ref}`Canaan<WHO_Canaan>`, grandson of {ref}`Noah<WHO_Noah>`.)
+(ark' ite) HEBREW: ARQI (עַרְקִי) CHINESE: 亞基人 (ㄧㄚˋ ㄐㄧ ㄖㄣˊ)
+
+(The name *Arkite* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`17<GENESIS_10_17>`, referring to a people listed among the descendants of {ref}`Canaan<WHO_Canaan>`, a grandson of {ref}`Noah<WHO_Noah>`.)
+
 
 :::{div}
 :class: lineage-title

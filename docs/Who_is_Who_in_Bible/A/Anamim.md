@@ -1,12 +1,15 @@
-(WHO_Anamin)=
-# An'amin
+(WHO_Anamim)=
+# An'amim
 
-(The name *An'amin* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`13<GENESIS_10_13>`, referring to the An'amin, son of {ref}`Miz'ra-im<WHO_Mizraim>`, great-grandson of {ref}`Noah<WHO_Noah>`.)
+(an' uh mim) HEBREW: ANAMIM (עֲנָמִים) CHINESE: 亞拿米人 (ㄧㄚˋ ㄋㄚˊ ㄇㄧˇ ㄖㄣˊ)
+
+(The name *An'amim* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`13<GENESIS_10_13>`, referring to a people listed among the descendants of {ref}`Miz'ra-im<WHO_Mizraim>`, a grandson of {ref}`Noah<WHO_Noah>`.)
+
 
 :::{div}
 :class: lineage-title
 
-The Genealogy of An'amin
+The Genealogy of An'amim
 :::
 
 ```{mermaid}
@@ -23,7 +26,7 @@ flowchart LR
   Ham --> Canaan[Canaan]
 
   Mizraim -->Ludim[Ludim]
-  Mizraim -->Anamin[An'amin]
+  Mizraim -->Anamim[An'amim]
   Mizraim -->Lehabim[La'habim]
   Mizraim -->Naphtuhim[Naph'tuhim]
   Mizraim -->Pathrusim[Path'rusim]
@@ -54,6 +57,6 @@ flowchart LR
 
   class Noah,Shem,Ham,Japheth,Cush,Mizraim,Phut,Canaan,Ludim,Lehabim,Naphtuhim,Pathrusim,Casluhim,Caphtorim male;
   class union1 union;
-  class Anamin focus;
+  class Anamim focus;
 ```
 Based on {ref}`Genesis<GENESIS>`:{ref}`5<GENESIS_5>`,{ref}`32<GENESIS_5_32>`, {ref}`Genesis<GENESIS>`:{ref}`10<GENESIS_10>`,{ref}`6<GENESIS_10_6>`, {ref}`Genesis<GENESIS>`:{ref}`10<GENESIS_10>`,{ref}`13<GENESIS_10_13>` and {ref}`Genesis<GENESIS>`:{ref}`10<GENESIS_10>`,{ref}`14<GENESIS_10_14>`.

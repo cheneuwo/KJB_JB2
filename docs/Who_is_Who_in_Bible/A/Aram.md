@@ -1,7 +1,12 @@
 (WHO_Aram)=
 # Aram
 
-(The name *Aram* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`22<GENESIS_10_22>`, referring to the Aram, son of {ref}`Shem<WHO_Shem>`, grandson of {ref}`Noah<WHO_Noah>`.)
+(air' uhm) HEBREW: ARAM (אֲרָם) CHINESE: 亞蘭 (ㄧㄚˋ ㄌㄢˊ)
+
+*"exalted"*
+
+(The name *Aram* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`22<GENESIS_10_22>`, referring to Aram, son of {ref}`Shem<WHO_Shem>` and grandson of {ref}`Noah<WHO_Noah>`.)
+
 
 :::{div}
 :class: lineage-title

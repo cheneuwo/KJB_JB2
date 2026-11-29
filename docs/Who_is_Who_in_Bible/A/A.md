@@ -13,7 +13,7 @@
 - {ref}`Almo'dad<WHO_Almodad>`
 - {ref}`Amorite<WHO_Amorite>`
 - {ref}`Am'raphel<WHO_Amraphel>`
-- {ref}`An'amin<WHO_Anamin>`
+- {ref}`An'amim<WHO_Anamim>`
 - {ref}`Aner<WHO_Aner>`
 - {ref}`Aram<WHO_Aram>`
 - {ref}`Ar'i-och<WHO_Arioch>`

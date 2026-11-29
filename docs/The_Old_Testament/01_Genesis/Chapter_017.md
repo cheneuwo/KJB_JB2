@@ -23,16 +23,16 @@ Circumcision The Sign of the Covenant
 1. And the uncircumcised man child whose flesh of his foreskin is not circumcised, that soul shall be cut off from his people; he hath broken my covenant.
 (GENESIS_17_15)=
 15. And God said unto {ref}`Abraham<WHO_Abraham>`, As for {ref}`Sarai<WHO_Sarai>` thy wife, thou shalt not call her name {ref}`Sarai<WHO_Sarai>`, but {ref}`Sarah<WHO_Sarah>` *shall* her name *be*.
-1. And I will bless her, and give thee a son also for her: yea, I will bless her, and she shall be *a mother* of nations; kings of people shall be of her.
-1. Then {ref}`Abraham<WHO_Abraham>` fell upon his face, and laughed, and said in his heart, Shall *a child* be born unto him that is a hundred years old? and shall {ref}`Sarah<WHO_Sarah>`, that is ninety yeard old, bear?
+1. And I will bless her, and give thee a son also of her: yea, I will bless her, and she shall be *a mother* of nations; kings of people shall be of her.
+1. Then {ref}`Abraham<WHO_Abraham>` fell upon his face, and laughed, and said in his heart, Shall *a child* be born unto him that is a hundred years old? and shall {ref}`Sarah<WHO_Sarah>`, that is ninety years old, bear?
 1. And {ref}`Abraham<WHO_Abraham>` said unto God, O that {ref}`Ish'ma-el<WHO_Ishmael>` might live before thee!
 (GENESIS_17_19)=
 19. And God said, {ref}`Sarah<WHO_Sarah>` thy wife shall bear thee a son indeed; and thou shalt call his name {ref}`Isaac<WHO_Isaac>`: and I will establish my covenant with him for an everlasting covenant, *and* with his seed after him.
 1. And as for {ref}`Ish'ma-el<WHO_Ishmael>`, I have heard thee: Behold, I have blessed him, and will make him fruitful, and will multiply him exceedingly; twelve princes shall he beget, and I will make him a great nation.
-1. But my covenant will I establish with {ref}`Isaac<WHO_Isaac>`, which {ref}`Sarah<WHO_Sarah>` shall bear u nto thee at this set time in the next year.
+1. But my covenant will I establish with {ref}`Isaac<WHO_Isaac>`, which {ref}`Sarah<WHO_Sarah>` shall bear unto thee at this set time in the next year.
 1. And he left off talking with him, and God went up from {ref}`Abraham<WHO_Abraham>`.
 1. And {ref}`Abraham<WHO_Abraham>` took {ref}`Ish'ma-el<WHO_Ishmael>` his son, and all that were born in his house, and all that were bought with his money, every male among the men of {ref}`Abraham<WHO_Abraham>`'s house; and circumcised the flesh of their foreskin in the selfsame day, as God had said unto him.
 1. And {ref}`Abraham<WHO_Abraham>` *was* ninety years old and nine, when he was circumcised in the flesh of his foreskin.
 1. And {ref}`Ish'ma-el<WHO_Ishmael>` his son *was* thirteen years old, when he was circumcised in the flesh of his foreskin.
 1. In the selfsame day was {ref}`Abraham<WHO_Abraham>` circumcised, and {ref}`Ish'ma-el<WHO_Ishmael>` his son.
-1. And all the men of his house, born in the same house, and bought with money of the stranger, were circumcised with him.
+1. And all the men of his house, born in the house, and bought with money of the stranger, were circumcised with him.

@@ -23,7 +23,7 @@ flowchart LR
   Ham --> Canaan[Canaan]
 
   Mizraim -->Ludim[Ludim]
-  Mizraim -->Anamin[An'amin]
+  Mizraim -->Anamim[An'amim]
   Mizraim -->Lehabim[La'habim]
   Mizraim -->Naphtuhim[Naph'tuhim]
   Mizraim -->Pathrusim[Path'rusim]
@@ -40,7 +40,7 @@ flowchart LR
   click Phut href "../phut" "about Phut" _self
   click Canaan href "../Canaan" "about Canaan" _self
 
-  click Anamin href "../anamin" "about An'amin" _self
+  click Anamim href "../anamim" "about An'amim" _self
   click Lehabim href "../lehabim" "about La'habim" _self
   click Naphtuhim href "../naphtuhim" "about Naph'tuhim" _self
   click Pathrusim href "../pathrusim" "about Path'rusim" _self
@@ -52,7 +52,7 @@ flowchart LR
   classDef union fill:none,stroke:none;
   classDef focus fill:#d9ead3,stroke:#38761d,stroke-width:3px,color:#222;
 
-  class Noah,Shem,Ham,Japheth,Cush,Mizraim,Phut,Canaan,Anamin,Lehabim,Naphtuhim,Pathrusim,Casluhim,Caphtorim male;
+  class Noah,Shem,Ham,Japheth,Cush,Mizraim,Phut,Canaan,Anamim,Lehabim,Naphtuhim,Pathrusim,Casluhim,Caphtorim male;
   class union1 union;
   class Ludim focus;
 ```

@@ -1,10 +1,13 @@
 (WHO_Arphaxad)=
 # Arphax'ad
 
-(The name *Arphax'ad* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`22<GENESIS_10_22>`, referring to the Arphax'ad, son of {ref}`Shem<WHO_Shem>`, grandson of {ref}`Noah<WHO_Noah>`.)
+(ar fak' sad) HEBREW: ARPAKSHAD (אַרְפַּכְשַׁד) CHINESE: 亞法撒 (ㄧㄚˋ ㄈㄚˇ ㄙㄚˇ)
 
-Alternative Spelling:
-- [**Arpachshad**](wiki:Arpachshad).
+(The name *Arphax'ad* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`22<GENESIS_10_22>`, referring to Arphax'ad, son of {ref}`Shem<WHO_Shem>` and grandson of {ref}`Noah<WHO_Noah>`.)
+
+Alternative spelling:
+- [**Arpachshad**](wiki:Arpachshad)
+
 
 :::{div}
 :class: lineage-title

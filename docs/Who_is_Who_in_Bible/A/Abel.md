@@ -1,7 +1,9 @@
 (WHO_Abel)=
 # Abel
 
-(ay' buhl) HEBREW: *Hevel* (הֶבֶל)
+(ay' buhl) HEBREW: HEVEL (הֶבֶל) CHINESE: 亞伯 (ㄧㄚˋ ㄅㄛˊ)
+
+*"breath" or "vapor"*
 
 *"breath" or "vapor"*
 

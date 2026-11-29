@@ -1,7 +1,9 @@
 (WHO_Amorite)=
 # Amorite
 
-(The name *Amorite* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`16<GENESIS_10_16>`, referring to the Amorite, son of {ref}`Canaan<WHO_Canaan>`, grandson of {ref}`Noah<WHO_Noah>`.)
+(am' uh rite) HEBREW: EMORI (אֱמֹרִי) CHINESE: 亞摩利 (ㄧㄚˋ ㄇㄛˊ ㄌㄧˋ)
+
+(The name *Amorite* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`16<GENESIS_10_16>`, referring to a people listed among the descendants of {ref}`Canaan<WHO_Canaan>`, a grandson of {ref}`Noah<WHO_Noah>`.)
 
 :::{div}
 :class: lineage-title

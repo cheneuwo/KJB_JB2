@@ -1,7 +1,11 @@
 (WHO_Abimael)=
 # Abim'a-el
 
-(The name *Abim'a-el* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`28<GENESIS_10_28>`, referring to the Abim'a-el, son of {ref}`Joktan<WHO_Joktan>`, descendent of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`.)
+(uh bim' ay el) HEBREW: ABIMAEL (אֲבִימָאֵל) CHINESE: 亞比瑪利 (ㄧㄚˋ ㄅㄧˇ ㄇㄚˇ ㄌㄧˋ)
+
+*"my father is El (God)"*
+
+(The name *Abim'a-el* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`28<GENESIS_10_28>`, referring to Abim'a-el, son of {ref}`Joktan<WHO_Joktan>`, a descendant of {ref}`Noah<WHO_Noah>` through {ref}`Shem<WHO_Shem>`.)
 
 :::{div}
 :class: lineage-title
