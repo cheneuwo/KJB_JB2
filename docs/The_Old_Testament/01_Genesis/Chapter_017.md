@@ -34,5 +34,5 @@ Circumcision The Sign of the Covenant
 1. And {ref}`Abraham<WHO_Abraham>` took {ref}`Ish'ma-el<WHO_Ishmael>` his son, and all that were born in his house, and all that were bought with his money, every male among the men of {ref}`Abraham<WHO_Abraham>`'s house; and circumcised the flesh of their foreskin in the selfsame day, as God had said unto him.
 1. And {ref}`Abraham<WHO_Abraham>` *was* ninety years old and nine, when he was circumcised in the flesh of his foreskin.
 1. And {ref}`Ish'ma-el<WHO_Ishmael>` his son *was* thirteen years old, when he was circumcised in the flesh of his foreskin.
-1.
+1. In the selfsame day was {ref}`Abraham<WHO_Abraham>` circumcised, and {ref}`Ish'ma-el<WHO_Ishmael>` his son.
 1.
