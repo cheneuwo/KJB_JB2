@@ -21,7 +21,8 @@ Circumcision The Sign of the Covenant
 1. And he that is eight days old shall be circumcised among you, every man child in your generations, he that is born in the house, or bought with money of any stranger, which *is* not of thy seed.
 1. He that is born in thy house, and he that is bought with thy money, must needs be circumcised: and my covenant shall be in your flesh for an everlasting covenant.
 1. And the uncircumcised man child whose flesh of his foreskin is not circumcised, that soul shall be cut off from his people; he hath broken my covenant.
-1.
+(GENESIS_17_15)=
+15. And God said unto {ref}`Abraham<WHO_Abraham>`, As for {ref}`Sarai<WHO_Sarai>` thy wife, thou shalt not call her name {ref}`Sarai<WHO_Sarai>`, but {ref}`Sarah<WHO_Sarah>` *shall* her name *be*.
 1.
 1.
 1.

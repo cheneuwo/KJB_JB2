@@ -4,6 +4,7 @@
 - {ref}`Sabtah<WHO_Sabtah>`
 - {ref}`Sab'techa<WHO_Sabtecha>`
 - {ref}`Salah<WHO_Salah>`
+- {ref}`Sarah<WHO_Sarah>`
 - {ref}`Sarai<WHO_Sarai>`
 - {ref}`Seba<WHO_Seba>`
 - {ref}`Serug<WHO_Serug>`
