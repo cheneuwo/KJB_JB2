@@ -29,7 +29,7 @@ Circumcision The Sign of the Covenant
 (GENESIS_17_19)=
 19. And God said, {ref}`Sarah<WHO_Sarah>` thy wife shall bear thee a son indeed; and thou shalt call his name {ref}`Isaac<WHO_Isaac>`: and I will establish my covenant with him for an everlasting covenant, *and* with his seed after him.
 1. And as for {ref}`Ish'ma-el<WHO_Ishmael>`, I have heard thee: Behold, I have blessed him, and will make him fruitful, and will multiply him exceedingly; twelve princes shall he beget, and I will make him a great nation.
-1.
+1. But my covenant will I establish with {ref}`Isaac<WHO_Isaac>`, which {ref}`Sarah<WHO_Sarah>` shall bear u nto thee at this set time in the next year.
 1.
 1.
 1.
