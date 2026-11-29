@@ -5,8 +5,6 @@
 
 *"breath" or "vapor"*
 
-*"breath" or "vapor"*
-
 (The name *Abel* first appeared in {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`2<GENESIS_4_2>`, referring to Abel, the second son of {ref}`Adam<WHO_Adam>` and {ref}`Eve<WHO_Eve>`.)
 
 :::{div}
