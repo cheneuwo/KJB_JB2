@@ -1,9 +1,9 @@
 (WHO_Canaan)=
 # Canaan
 
-(kay' nan) HEBREW: KENAAN
+(kay' nan) HEBREW: KENAAN (כְּנַעַן) CHINESE: 迦南 (ㄐㄧㄚ ㄋㄢˊ)
 
-(The name *Canaan* first appeared in {ref}`Genesis<GENESIS>` {ref}`9<GENESIS_9>`:{ref}`18<GENESIS_5_18>`,  referring to the Canaan, son of {ref}`Ham<WHO_Ham>`, grandson of {ref}`Noah<WHO_Noah>`)
+(The name *Canaan* first appeared in {ref}`Genesis<GENESIS>` {ref}`9<GENESIS_9>`:{ref}`18<GENESIS_9_18>`, referring to Canaan, son of {ref}`Ham<WHO_Ham>` and grandson of {ref}`Noah<WHO_Noah>`.)
 
 :::{div}
 :class: lineage-title

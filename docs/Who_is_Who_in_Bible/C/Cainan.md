@@ -1,7 +1,9 @@
 (WHO_Cainan)=
 # Ca-i'nan
 
-(The name *Ca-i'nan* first appeared in  {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`9<GENESIS_5_9>`)
+(kay eye' nuhn) HEBREW: QENAN (קֵינָן) CHINESE: 該南 (ㄍㄞ ㄋㄢˊ)
+
+(The name *Ca-i'nan* first appeared in {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`9<GENESIS_5_9>`, referring to the son of {ref}`Enos<WHO_Enos>` and father of {ref}`Mahal'aleel<WHO_Mahalaleel>`.)
 
 Ca-i'nan was the son of {ref}`Enos<WHO_Enos>`, born when {ref}`Enos<WHO_Enos>` was {ref}`90 years old<GENESIS_5_9>`. Ca-i'nan fathered {ref}`Mahal'aleel<WHO_Mahalaleel>` when he was {ref}`70 years old <GENESIS_5_12>`. Ca-i'nan also fathered {ref}`other sons and daughters<GENESIS_5_13>`. {ref}`Ca-i'nan died at the age of 910<GENESIS_5_14>`.
 

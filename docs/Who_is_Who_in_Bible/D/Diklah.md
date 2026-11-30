@@ -1,7 +1,12 @@
 (WHO_Diklah)=
 # Diklah
 
-(The name *Diklah* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`27<GENESIS_10_27>`, referring to the Diklah, son of {ref}`Joktan<WHO_Joktan>`, descendent of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`.)
+(dik' luh) HEBREW: DIQLAH (דִּקְלָה) CHINESE: 德拉 (ㄉㄜˊ ㄌㄚ)
+
+*"palm grove"*
+
+(The name *Diklah* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`27<GENESIS_10_27>`, referring to Diklah, son of {ref}`Joktan<WHO_Joktan>` and a descendant of {ref}`Noah<WHO_Noah>` through {ref}`Shem<WHO_Shem>`.)
+
 
 :::{div}
 :class: lineage-title

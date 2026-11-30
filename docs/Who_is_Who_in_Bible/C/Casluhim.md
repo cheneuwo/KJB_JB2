@@ -1,7 +1,9 @@
 (WHO_Casluhim)=
 # Cas'luhim
 
-(The name *Cas'luhim* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`14<GENESIS_10_14>`, referring to the Cas'luhim, son of {ref}`Miz'ra-im<WHO_Mizraim>`, great-grandson of {ref}`Noah<WHO_Noah>`.)
+(kas' loo him) HEBREW: KASLUHIM (כַּסְלֻחִים) CHINESE: 迦斯路希人 (ㄐㄧㄚ ㄙ ㄌㄨˋ ㄒㄧ ㄖㄣˊ)
+
+(The name *Cas'luhim* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`14<GENESIS_10_14>`, referring to a people listed among the descendants of {ref}`Miz'ra-im<WHO_Mizraim>`, a grandson of {ref}`Noah<WHO_Noah>`.)
 
 :::{div}
 :class: lineage-title
