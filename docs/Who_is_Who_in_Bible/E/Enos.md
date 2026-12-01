@@ -1,11 +1,11 @@
 (WHO_Enos)=
 # Enos
 
-(eh-NOHSH) HEBREW:
+(eh nohsh') HEBREW: ENOSH (אֱנוֹשׁ) CHINESE: 以挪士 (ㄧˇ ㄋㄨㄛˊ ㄕˋ)
 
-"*mortal man*"
+*"mortal man"*
 
-(The name *Enos*  first appeared in {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`26<GENESIS_4_26>`)
+(The name *Enos* first appeared in {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`26<GENESIS_4_26>`, referring to the son of {ref}`Seth<WHO_Seth>` and grandson of {ref}`Adam<WHO_Adam>`.)
 
 Enos was the son of {ref}`Seth<WHO_Seth>`, born when {ref}`Seth<WHO_Seth>` was {ref}`105 years old<GENESIS_5_6>`. Enos fathered {ref}`Ca-i'nan<WHO_Cainan>` when he was {ref}`90 years old<GENESIS_5_9>`. Enos also fathered {ref}`other sons and daughters<GENESIS_5_10>`. {ref}`Enos died at the age of 905<GENESIS_5_11>`.
 

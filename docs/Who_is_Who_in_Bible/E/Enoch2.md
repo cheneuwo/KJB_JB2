@@ -1,11 +1,13 @@
 (WHO_Enoch_son_of_Jared)=
 # Enoch, son of Jared
 
-(e'nok) HEBREW: HANOK
+(e'nok) HEBREW: HANOK (חֲנוֹךְ) CHINESE: 以諾 (ㄧˇ ㄋㄨㄛˋ)
 
 *"initiated," "follower," or "dedicated one"*
 
 (The name *Enoch* first appeared in  {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`17<GENESIS_4_17>`, referring to the Enoch, son of {ref}`Cain<WHO_Cain>`)
+
+(The Enoch in this article first appeared in {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`18<GENESIS_5_18>`, referring to the son of {ref}`Jared<WHO_Jared>` and a descendant of {ref}`Seth<WHO_Seth>`.)
 
 The name *Enoch* refers to multiple biblical figures, in order of appearence:
 - {ref}`Enoch<WHO_Enoch>`, son of {ref}`Cain<WHO_Cain>`, a descendant of {ref}`Cain<WHO_Cain>`, first appeared in  {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`17<GENESIS_4_17>`, and

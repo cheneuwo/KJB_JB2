@@ -1,11 +1,11 @@
 (WHO_Eve)=
 # Eve
 
-(eev) HEBREW:HAWWA
+(eev) HEBREW: HAWWA (חַוָּה) CHINESE: 夏娃 (ㄒㄧㄚˋ ㄨㄚˊ)
 
 *"life" or "life-giving"*
 
-(The name *Eve* first appeared in  {ref}`Genesis<GENESIS>` {ref}`3<GENESIS_3>`:{ref}`20<GENESIS_3_20>`)
+(The name *Eve* first appeared in {ref}`Genesis<GENESIS>` {ref}`3<GENESIS_3>`:{ref}`20<GENESIS_3_20>`, referring to the first woman, the wife of {ref}`Adam<WHO_Adam>` and mother of all living.)
 
 :::{div}
 :class: lineage-title

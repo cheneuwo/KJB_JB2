@@ -1,7 +1,9 @@
 (WHO_Elam)=
 # Elam
 
-(The name *Elam* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`22<GENESIS_10_22>`, referring to the Elam, son of {ref}`Shem<WHO_Shem>`, grandson of {ref}`Noah<WHO_Noah>`.)
+(ee' luhm) HEBREW: ELAM (עֵילָם) CHINESE: 以攔 (ㄧˇ ㄌㄢˊ)
+
+(The name *Elam* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`22<GENESIS_10_22>`, referring to Elam, son of {ref}`Shem<WHO_Shem>` and grandson of {ref}`Noah<WHO_Noah>`.)
 
 :::{div}
 :class: lineage-title

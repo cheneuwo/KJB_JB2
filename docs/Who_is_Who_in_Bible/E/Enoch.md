@@ -1,9 +1,9 @@
 (WHO_Enoch)=
 # Enoch, son of Cain
 
-(e'nok) HEBREW: HANOK
+(e'nok) HEBREW: HANOK (חֲנוֹךְ) CHINESE: 以諾 (ㄧˇ ㄋㄨㄛˋ)
 
-(The name *Enoch* first appeared in  {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`17<GENESIS_4_17>`, referring to the Enoch, son of {ref}`Cain<WHO_Cain>`)
+(The name *Enoch* first appeared in {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`17<GENESIS_4_17>`, referring to Enoch, son of {ref}`Cain<WHO_Cain>`.)
 
 :::{div}
 :class: lineage-title
