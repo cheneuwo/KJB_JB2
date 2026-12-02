@@ -1,7 +1,10 @@
 (WHO_Hul)=
 # Hul
 
-(The name *Hul* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`23<GENESIS_10_23>`, referring to the Hul, Son of {ref}`Aram<WHO_Aram>`, grandson of {ref}`Shem<WHO_Shem>`, great-grandson of {ref}`Noah<WHO_Noah>`.)
+(huhl) HEBREW: HUL (חוּל) CHINESE: 戶勒 (ㄏㄨˋ ㄌㄜˋ)
+
+(The name *Hul* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`23<GENESIS_10_23>`, referring to Hul, son of {ref}`Aram<WHO_Aram>`, grandson of {ref}`Shem<WHO_Shem>`, and great-grandson of {ref}`Noah<WHO_Noah>`.)
+
 
 :::{div}
 :class: lineage-title

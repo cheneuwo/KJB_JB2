@@ -1,7 +1,11 @@
 (WHO_Gomer)=
 # Gomer
 
-(The name *Gomer* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`2<GENESIS_10_2>`, referring to the Gomer, son of {ref}`Japheth<WHO_Japheth>`)
+(goh' muhr) HEBREW: GOMER (גֹּמֶר) CHINESE: 歌篾 (ㄍㄜ ㄇㄧㄝˋ)
+
+*"completion"*
+
+(The name *Gomer* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`2<GENESIS_10_2>`, referring to Gomer, son of {ref}`Japheth<WHO_Japheth>` and grandson of {ref}`Noah<WHO_Noah>`.)
 
 :::{div}
 :class: lineage-title

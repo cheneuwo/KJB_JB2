@@ -1,7 +1,9 @@
 (WHO_Haran)=
 # Haran
 
-(The name *Haran* first appeared in {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`26<GENESIS_11_26>`, referring to the Haran, son of {ref}`Terah<WHO_Terah>`, descendent of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`.)
+(hair' uhn) HEBREW: HARAN (הָרָן) CHINESE: 哈蘭 (ㄏㄚ ㄌㄢˊ)
+
+(The name *Haran* first appeared in {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`26<GENESIS_11_26>`, referring to Haran, son of {ref}`Terah<WHO_Terah>` and a descendant of {ref}`Noah<WHO_Noah>` through {ref}`Shem<WHO_Shem>`.)
 
 :::{div}
 :class: lineage-title

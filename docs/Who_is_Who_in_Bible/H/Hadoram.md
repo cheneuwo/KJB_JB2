@@ -1,7 +1,9 @@
 (WHO_Hadoram)=
 # Hador'am
 
-(The name *Hador'am* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`27<GENESIS_10_27>`, referring to the Hador'am, son of {ref}`Joktan<WHO_Joktan>`, descendent of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`.)
+(ha dor' uhm) HEBREW: HADORAM (הֲדוֹרָם) CHINESE: 哈多蘭 (ㄏㄚ ㄉㄨㄛ ㄌㄢˊ)
+
+(The name *Hador'am* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`27<GENESIS_10_27>`, referring to Hador'am, son of {ref}`Joktan<WHO_Joktan>` and a descendant of {ref}`Noah<WHO_Noah>` through {ref}`Shem<WHO_Shem>`.)
 
 :::{div}
 :class: lineage-title

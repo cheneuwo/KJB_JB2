@@ -1,11 +1,11 @@
 (WHO_Ham)=
 # Ham
 
-(The name *Ham* first appeared in  {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`32<GENESIS_5_32>`, referring to the Ham, son of {ref}`Noah<WHO_Noah>`)
-
-HEBREW: HAM
+(ham) HEBREW: HAM (חָם) CHINESE: 含 (ㄏㄢˊ)
 
 *"warm" or "hot"*
+
+(The name *Ham* first appeared in {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`32<GENESIS_5_32>`, referring to Ham, son of {ref}`Noah<WHO_Noah>`.)
 
 ```{figure} ./../../../imgs/Who/H/Ham02.jpg
 ---

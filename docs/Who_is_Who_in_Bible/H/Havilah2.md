@@ -1,11 +1,14 @@
 (WHO_Havilah_son_of_Joktan)=
 # Hav'ilah, son of Joktan
 
-(The name *Hav'ilah* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`7<GENESIS_10_7>`, referring to the Hav'ilah, son of {ref}`Cush<WHO_Cush>`, great-grandson of {ref}`Noah<WHO_Noah>`).
+(hav' ih luh) HEBREW: HAVILAH (חֲוִילָה) CHINESE: 哈腓拉 (ㄏㄚ ㄈㄟˊ ㄌㄚ)
 
-The name *Hav'ilah* refers to multiple biblical figures, in order of appearence:
-- {ref}`Hav'ilah<WHO_Havilah>`, son of {ref}`Cush<WHO_Cush>`, great-grandson of {ref}`Noah<WHO_Noah>`, and
-- **Hav'ilah** in this article, descendant of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`, first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`29<GENESIS_10_29>`.
+(This Hav'ilah first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`29<GENESIS_10_29>`, referring to the son of {ref}`Joktan<WHO_Joktan>` and a descendant of {ref}`Noah<WHO_Noah>` through {ref}`Shem<WHO_Shem>`.)
+
+Two biblical figures bear the name *Hav'ilah*, in order of appearance:
+
+- {ref}`Hav'ilah<WHO_Havilah>`, son of {ref}`Cush<WHO_Cush>` and great-grandson of {ref}`Noah<WHO_Noah>`, first mentioned in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`7<GENESIS_10_7>`.
+- **Hav'ilah**, the subject of this article, son of {ref}`Joktan<WHO_Joktan>` and a descendant of {ref}`Noah<WHO_Noah>` through {ref}`Shem<WHO_Shem>`, first mentioned in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`29<GENESIS_10_29>`.
 
 :::{div}
 :class: lineage-title

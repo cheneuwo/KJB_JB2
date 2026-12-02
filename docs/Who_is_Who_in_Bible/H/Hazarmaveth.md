@@ -1,7 +1,11 @@
 (WHO_Hazarmaveth)=
 # Ha'zar-ma'veth
 
-(The name *Ha'zar-ma'veth* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`26<GENESIS_10_26>`, referring to the Ha'zar-ma'veth, son of {ref}`Joktan<WHO_Joktan>`, descendent of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`.)
+(haz' uhr may' veth) HEBREW: HATSARMAVETH (חֲצַרְמָוֶת) CHINESE: 哈薩瑪非 (ㄏㄚ ㄙㄚˋ ㄇㄚˇ ㄈㄟ)
+
+*"village of death"*
+
+(The name *Ha'zar-ma'veth* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`26<GENESIS_10_26>`, referring to Ha'zar-ma'veth, son of {ref}`Joktan<WHO_Joktan>` and a descendant of {ref}`Noah<WHO_Noah>` through {ref}`Shem<WHO_Shem>`.)
 
 :::{div}
 :class: lineage-title

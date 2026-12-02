@@ -1,7 +1,9 @@
 (WHO_Girgashite)=
 # Gir'gashite
 
-(The name *Gir'gashite* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`16<GENESIS_10_16>`, referring to the Gir'gashite, son of {ref}`Canaan<WHO_Canaan>`, grandson of {ref}`Noah<WHO_Noah>`.)
+(gur' guh shite) HEBREW: GIRGASHI (גִּרְגָּשִׁי) CHINESE: 革迦撒人 (ㄍㄜˊ ㄐㄧㄚ ㄙㄚ ㄖㄣˊ)
+
+(The name *Gir'gashite* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`16<GENESIS_10_16>`, referring to a people listed among the descendants of {ref}`Canaan<WHO_Canaan>`, a grandson of {ref}`Noah<WHO_Noah>`.)
 
 :::{div}
 :class: lineage-title

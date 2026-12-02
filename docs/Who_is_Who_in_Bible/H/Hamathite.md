@@ -1,7 +1,9 @@
 (WHO_Hamathite)=
 # Ha'mathite
 
-(The name *Ha'mathite* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`18<GENESIS_10_18>`, referring to the Ha'mathite, son of {ref}`Canaan<WHO_Canaan>`, grandson of {ref}`Noah<WHO_Noah>`.)
+(ham' uh thite) HEBREW: HAMATHI (חֲמָתִי) CHINESE: 哈馬人 (ㄏㄚ ㄇㄚˇ ㄖㄣˊ)
+
+(The name *Ha'mathite* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`18<GENESIS_10_18>`, referring to a people listed among the descendants of {ref}`Canaan<WHO_Canaan>`, a grandson of {ref}`Noah<WHO_Noah>`.)
 
 :::{div}
 :class: lineage-title

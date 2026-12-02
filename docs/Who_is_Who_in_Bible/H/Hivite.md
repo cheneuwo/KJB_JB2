@@ -1,7 +1,9 @@
 (WHO_Hivite)=
 # Hivite
 
-(The name *Hivite* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`17<GENESIS_10_17>`, referring to the Hivite, son of {ref}`Canaan<WHO_Canaan>`, grandson of {ref}`Noah<WHO_Noah>`.)
+(hy' vite) HEBREW: HIWWI (חִוִּי) CHINESE: 希未人 (ㄒㄧ ㄨㄟˋ ㄖㄣˊ)
+
+(The name *Hivite* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`17<GENESIS_10_17>`, referring to a people listed among the descendants of {ref}`Canaan<WHO_Canaan>`, a grandson of {ref}`Noah<WHO_Noah>`.)
 
 :::{div}
 :class: lineage-title
