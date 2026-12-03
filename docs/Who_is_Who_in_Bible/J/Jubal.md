@@ -1,11 +1,9 @@
 (WHO_Jubal)=
 # Jubal
 
-HEBREW: Yūḇāl
+(joo' buhl) HEBREW: YUBAL (יוּבָל) CHINESE: 猶八 (ㄧㄡˊ ㄅㄚ)
 
-(The name *Jabal* first appeared in {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`21<GENESIS_4_21>`)
-
-Jubal is a descendant of {ref}`Cain<WHO_Cain>`, son of {ref}`Lamech<WHO_Lamech>`, and the brother of {ref}`Jabal<WHO_Jabal>`. His mother is {ref}`Adah<WHO_Adah>`.
+(The name *Jubal* first appeared in {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`21<GENESIS_4_21>`, referring to Jubal, son of {ref}`Lamech<WHO_Lamech>` and {ref}`Adah<WHO_Adah>`, brother of {ref}`Jabal<WHO_Jabal>`, and a descendant of {ref}`Cain<WHO_Cain>`.)
 
 :::{div}
 :class: lineage-title

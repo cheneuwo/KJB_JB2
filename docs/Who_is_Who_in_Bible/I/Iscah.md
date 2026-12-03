@@ -1,7 +1,9 @@
 (WHO_Iscah)=
 # Iscah
 
-(The name *Iscah* first appeared in {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`29<GENESIS_10_29>`, referring to the Iscah, daughter of {ref}`Haran<WHO_Haran>`, a descendent of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`.)
+(is' kuh) HEBREW: YISKAH (יִסְכָּה) CHINESE: 亦迦 (ㄧˋ ㄐㄧㄚ)
+
+(The name *Iscah* first appeared in {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`29<GENESIS_11_29>`, referring to Iscah, daughter of {ref}`Haran<WHO_Haran>` and a descendant of {ref}`Noah<WHO_Noah>` through {ref}`Shem<WHO_Shem>`.)
 
 :::{div}
 :class: lineage-title

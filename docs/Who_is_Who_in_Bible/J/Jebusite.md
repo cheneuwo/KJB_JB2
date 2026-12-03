@@ -1,7 +1,9 @@
 (WHO_Jebusite)=
 # Jeb'usite
 
-(The name *Jeb'usite* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`16<GENESIS_10_16>`, referring to the Jeb'usite, son of {ref}`Canaan<WHO_Canaan>`, grandson of {ref}`Noah<WHO_Noah>`.)
+(jeb' yoo site) HEBREW: YEVUSI (יְבוּסִי) CHINESE: 耶布斯人 (ㄧㄝˊ ㄅㄨˋ ㄙ ㄖㄣˊ)
+
+(The name *Jeb'usite* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`16<GENESIS_10_16>`, referring to a people listed among the descendants of {ref}`Canaan<WHO_Canaan>`, a grandson of {ref}`Noah<WHO_Noah>`.)
 
 :::{div}
 :class: lineage-title

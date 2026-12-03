@@ -1,11 +1,11 @@
 (WHO_Japheth)=
 # Japheth
 
-(The name *Japheth* first appeared in  {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`32<GENESIS_5_32>`, referring to the Japheth, son of {ref}`Noah<WHO_Noah>`)
-
-(jay' feth) HEBREW: YEPET
+(jay' feth) HEBREW: YEPET (יֶפֶת) CHINESE: 雅弗 (ㄧㄚˇ ㄈㄨˊ)
 
 *"may God enlarge"*
+
+(The name *Japheth* first appeared in {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`32<GENESIS_5_32>`, referring to Japheth, son of {ref}`Noah<WHO_Noah>`.)
 
 ```{figure} ./../../../imgs/Who/J/Japheth.jpg
 ---

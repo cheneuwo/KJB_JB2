@@ -1,9 +1,9 @@
 (WHO_Irad)=
 # Irad
 
-(Ee-rawd) HEBREW: עִירָד
+(ee rawd) HEBREW: IRAD (עִירָד) CHINESE: 以拿 (ㄧˇ ㄋㄚˊ)
 
-(The name *Irad* first appeared in  {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`18<GENESIS_4_18>`)
+(The name *Irad* first appeared in {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`18<GENESIS_4_18>`, referring to Irad, son of {ref}`Enoch<WHO_Enoch>` and grandson of {ref}`Cain<WHO_Cain>`.)
 
 :::{div}
 :class: lineage-title

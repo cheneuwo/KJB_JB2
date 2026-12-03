@@ -1,8 +1,11 @@
 (WHO_Isaac)=
 # Isaac
 
-(The name *Isaac* first appeared in  {ref}`Genesis<GENESIS>` {ref}`17<GENESIS_17>`:{ref}`19<GENESIS_17_19>`, referring to the son of {ref}`Abraham<WHO_Abraham>` and {ref}`Sarah<WHO_Sarah>`)
+(eye' zuhk) HEBREW: YITSHAQ (יִצְחָק) CHINESE: 以撒 (ㄧˇ ㄙㄚ)
 
+*"he laughs"*
+
+(The name *Isaac* first appeared in {ref}`Genesis<GENESIS>` {ref}`17<GENESIS_17>`:{ref}`19<GENESIS_17_19>`, when God told {ref}`Abraham<WHO_Abraham>` that {ref}`Sarah<WHO_Sarah>` would bear him a son and instructed him to name the child Isaac.)
 
 :::{div}
 :class: lineage-title

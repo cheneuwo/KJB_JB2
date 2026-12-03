@@ -1,8 +1,11 @@
 (WHO_Ishmael)=
 # Ish'ma-el
 
-(The name *Ish'ma-el* first appeared in  {ref}`Genesis<GENESIS>` {ref}`16<GENESIS_16>`:{ref}`11<GENESIS_16_11>`, referring to the son of {ref}`Abram<WHO_Abram>` and {ref}`Hagar<WHO_Hagar>`)
+(ish' may el) HEBREW: YISHMAEL (יִשְׁמָעֵאל) CHINESE: 以實瑪利 (ㄧˇ ㄕˊ ㄇㄚˇ ㄌㄧˋ)
 
+*"God hears"*
+
+(The name *Ish'ma-el* first appeared in {ref}`Genesis<GENESIS>` {ref}`16<GENESIS_16>`:{ref}`11<GENESIS_16_11>`, when the angel of the LORD instructed {ref}`Hagar<WHO_Hagar>` to give this name to the son she would bear to {ref}`Abram<WHO_Abram>`.)
 
 :::{div}
 :class: lineage-title

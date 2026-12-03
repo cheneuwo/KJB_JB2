@@ -1,9 +1,9 @@
 (WHO_Jabal)=
 # Jabal
 
-(yah-bawl) HEBREW: YABAL
+(jay' buhl) HEBREW: YABAL (יָבָל) CHINESE: 雅八 (ㄧㄚˇ ㄅㄚ)
 
-(The name *Jabal* first appeared in  {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`20<GENESIS_4_20>`)
+(The name *Jabal* first appeared in {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`20<GENESIS_4_20>`, referring to Jabal, son of {ref}`Lamech<WHO_Lamech>` and {ref}`Adah<WHO_Adah>`.)
 
 :::{div}
 :class: lineage-title
