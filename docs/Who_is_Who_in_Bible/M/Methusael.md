@@ -1,9 +1,9 @@
 (WHO_Methusael)=
 # Methu'sa-el
 
-HEBREW: Məṯūšāʾēl
+(meh thoo' suh el) HEBREW: METHUSHAEL (מְתוּשָׁאֵל) CHINESE: 瑪土撒利 (ㄇㄚˇ ㄊㄨˇ ㄙㄚ ㄌㄧˋ)
 
-(The name *Methu'sa-el* first appeared in  {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`18<GENESIS_4_18>`)
+(The name *Methu'sa-el* first appeared in {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`18<GENESIS_4_18>`, referring to the son of {ref}`Mehu'ja-el<WHO_Mehujael>` and father of {ref}`Lamech<WHO_Lamech>`.)
 
 :::{div}
 :class: lineage-title

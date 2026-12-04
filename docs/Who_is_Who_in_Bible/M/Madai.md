@@ -1,9 +1,9 @@
 (WHO_Madai)=
 # Ma'dai
 
-(The name *Ma'dai* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`2<GENESIS_10_2>`, referring to the Ma'dai, son of {ref}`Japheth<WHO_Japheth>`)
+(mad' eye) HEBREW: MADAI (מָדַי) CHINESE: 瑪代 (ㄇㄚˇ ㄉㄞˋ)
 
-Ma'dai is a son of {ref}`Japheth<WHO_Japheth>` and one of the 16 grandsons of {ref}`Noah<WHO_Noah>` in the {ref}`Book of Genesis<GENESIS>`.
+(The name *Ma'dai* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`2<GENESIS_10_2>`, referring to Ma'dai, son of {ref}`Japheth<WHO_Japheth>` and grandson of {ref}`Noah<WHO_Noah>`.)
 
 :::{div}
 :class: lineage-title

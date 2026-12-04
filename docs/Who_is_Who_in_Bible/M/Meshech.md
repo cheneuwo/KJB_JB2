@@ -1,8 +1,9 @@
 (WHO_Meshech)=
 # Meshech
 
-(The name *Meshech* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`2<GENESIS_10_2>`, referring to the Meshech, son of {ref}`Japheth<WHO_Japheth>`)
+(meh' shek) HEBREW: MESHEK (מֶשֶׁךְ) CHINESE: 米設 (ㄇㄧˇ ㄕㄜˋ)
 
+(The name *Meshech* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`2<GENESIS_10_2>`, referring to Meshech, son of {ref}`Japheth<WHO_Japheth>` and grandson of {ref}`Noah<WHO_Noah>`.)
 
 :::{div}
 :class: lineage-title

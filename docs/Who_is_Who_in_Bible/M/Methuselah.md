@@ -1,11 +1,11 @@
 (WHO_Methuselah)=
 # Methu'selah
 
-(muh thoo' zuh lun) HEBREW: METHUSELAH
+(muh thoo' zuh luh) HEBREW: METHUSELAH (מְתוּשֶׁלַח) CHINESE: 瑪土撒拉 (ㄇㄚˇ ㄊㄨˇ ㄙㄚ ㄌㄚ)
 
-*"javelin man" or "worshiper of the diety"*
+*"javelin man" or "worshiper of the deity"*
 
-(The name *Mathu'selah* first appeared in {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`21<GENESIS_5_21>`)
+(The name *Methu'selah* first appeared in {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`21<GENESIS_5_21>`, referring to the son of {ref}`Enoch<WHO_Enoch_son_of_Jared>`, a descendant of {ref}`Seth<WHO_Seth>`.)
 
 Methu'selah is a biblical [patriarch](https://en.wikipedia.org/wiki/Patriarchs_(Bible)) mentioned in {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`21<GENESIS_5_21>`-{ref}`27<GENESIS_5_27>`, as part of the genealogy linking {ref}`Adam<WHO_Adam>` to {ref}`Noah<WHO_Noah>`. Methu'selah was a descendant of {ref}`Seth<WHO_Seth>`, the son of {ref}`Enoch<WHO_Enoch_son_of_Jared>`, the father of {ref}`Lamech<WHO_Lamech_son_of_Methuselah>`, and the grandfather of {ref}`Noah<WHO_Noah>`. Elsewhere in the Bible, Meshu'selah is mentioned in genealogies in {ref}`1 Chronicles<CHRONICLES_1_1_3>` and the {ref}`Gospel of Luke<LUKE_3_37>`.
 

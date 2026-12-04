@@ -1,9 +1,9 @@
 (WHO_Mehujael)=
 # Mehu'ja-el
 
-HEBREW: Məḥūyāʾēl 
+(meh hoo' juh el) HEBREW: MEHUYAEL (מְחוּיָאֵל) CHINESE: 米戶雅利 (ㄇㄧˇ ㄏㄨˋ ㄧㄚˇ ㄌㄧˋ)
 
-(The name *Mehu'ja-el* first appeared in  {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`18<GENESIS_4_18>`)
+(The name *Mehu'ja-el* first appeared in {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`18<GENESIS_4_18>`, referring to the son of {ref}`Irad<WHO_Irad>` and father of {ref}`Methu'sa-el<WHO_Methusael>`.)
 
 :::{div}
 :class: lineage-title

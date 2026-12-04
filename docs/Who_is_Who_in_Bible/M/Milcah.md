@@ -1,9 +1,11 @@
 (WHO_Milcah)=
 # Milcah
 
-(The name *Milcah* first appeared in {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`29<GENESIS_10_29>`, referring to the Milcah, wife of {ref}`Nahor<WHO_Nahor2>` who is a descendent of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`.)
+(mil' kuh) HEBREW: MILKAH (מִלְכָּה) CHINESE: 密迦 (ㄇㄧˋ ㄐㄧㄚ)
 
-Milcah is the daughter of {ref}`Haran<WHO_Haran>`, brother of {ref}`Nahor<WHO_Nahor2>`, thus Milcah is both {ref}`Nahor<WHO_Nahor2>`'s wife as well as his niece.
+(The name *Milcah* first appeared in {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`29<GENESIS_11_29>`, referring to the daughter of {ref}`Haran<WHO_Haran>`, wife of {ref}`Nahor<WHO_Nahor2>`, and a descendant of {ref}`Noah<WHO_Noah>` through {ref}`Shem<WHO_Shem>`.)
+
+Her father, {ref}`Haran<WHO_Haran>`, was a brother of {ref}`Nahor<WHO_Nahor2>`, making Milcah both his wife and his niece.
 
 :::{div}
 :class: lineage-title

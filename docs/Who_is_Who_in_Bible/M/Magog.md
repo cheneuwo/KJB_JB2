@@ -1,9 +1,11 @@
 (WHO_Magog)=
 # Magog
 
-(The name *Magog* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`2<GENESIS_10_2>`, referring to the Magog, son of {ref}`Japheth<WHO_Japheth>`)
+(may' gog) HEBREW: MAGOG (מָגוֹג) CHINESE: 瑪各 (ㄇㄚˇ ㄍㄜˋ)
 
-Magog is the second of the seven sons of {ref}`Japheth<WHO_Japheth>` mentioned in the [Table of Nations](wiki:Generations_of_Noah) in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`.
+(The name *Magog* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`2<GENESIS_10_2>`, referring to Magog, son of {ref}`Japheth<WHO_Japheth>` and grandson of {ref}`Noah<WHO_Noah>`.)
+
+Magog is listed second among the seven sons of {ref}`Japheth<WHO_Japheth>` in the Table of Nations in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`.
 
 :::{div}
 :class: lineage-title
