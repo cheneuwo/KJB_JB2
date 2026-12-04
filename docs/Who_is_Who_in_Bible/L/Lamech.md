@@ -1,13 +1,11 @@
 (WHO_Lamech)=
 # Lamech, son of Methu'sa-el
 
-(lay' meck) HEBREW: LEMEK
+(lay' meck) HEBREW: LEMEK (לֶמֶךְ) CHINESE: 拉麥 (ㄌㄚ ㄇㄞˋ)
 
 *"vigorous/strong youth"*
 
-(The name *Lamech* first appeared in  {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`18<GENESIS_4_18>`)
-
-In {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`18<GENESIS_4_18>`, Lamech is a descendant of {ref}`Cain<WHO_Cain>`, the son of {ref}`Methu'sa-el<WHO_Methusael>`.
+(The name *Lamech* first appeared in {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`18<GENESIS_4_18>`, referring to Lamech, son of {ref}`Methu'sa-el<WHO_Methusael>` and a descendant of {ref}`Cain<WHO_Cain>`.)
 
 :::{div}
 :class: lineage-title

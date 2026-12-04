@@ -1,8 +1,9 @@
 (WHO_Lehabim)=
 # Le'habim
 
-(The name *Le'habim* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`13<GENESIS_10_13>`, referring to the Le'habim, son of {ref}`Miz'ra-im<WHO_Mizraim>`, great-grandson of {ref}`Noah<WHO_Noah>`.)
+(lee' huh bim) HEBREW: LEHABIM (לְהָבִים) CHINESE: 利哈比人 (ㄌㄧˋ ㄏㄚ ㄅㄧˇ ㄖㄣˊ)
 
+(The name *Le'habim* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`13<GENESIS_10_13>`, referring to a people listed among the descendants of {ref}`Miz'ra-im<WHO_Mizraim>`, a grandson of {ref}`Noah<WHO_Noah>`.)
 
 :::{div}
 :class: lineage-title

@@ -1,7 +1,9 @@
 (WHO_Lot)=
 # Lot
 
-(The name *Lot* first appeared in {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`27<GENESIS_11_27>`, referring to the Lot, son of {ref}`Haran<WHO_Haran>`, descendent of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`.)
+(lot) HEBREW: LOT (לוֹט) CHINESE: 羅得 (ㄌㄨㄛˊ ㄉㄜˊ)
+
+(The name *Lot* first appeared in {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`27<GENESIS_11_27>`, referring to Lot, son of {ref}`Haran<WHO_Haran>` and a descendant of {ref}`Noah<WHO_Noah>` through {ref}`Shem<WHO_Shem>`.)
 
 :::{div}
 :class: lineage-title

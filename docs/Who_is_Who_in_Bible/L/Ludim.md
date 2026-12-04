@@ -1,7 +1,9 @@
 (WHO_Ludim)=
 # Ludim
 
-(The name *Ludim* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`13<GENESIS_10_13>`, referring to the Ludim, son of {ref}`Miz'ra-im<WHO_Mizraim>`, great-grandson of {ref}`Noah<WHO_Noah>`.)
+(loo' dim) HEBREW: LUDIM (לוּדִים) CHINESE: 路低人 (ㄌㄨˋ ㄉㄧ ㄖㄣˊ)
+
+(The name *Ludim* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`13<GENESIS_10_13>`, referring to a people listed among the descendants of {ref}`Miz'ra-im<WHO_Mizraim>`, a grandson of {ref}`Noah<WHO_Noah>`.)
 
 :::{div}
 :class: lineage-title
