@@ -9,8 +9,8 @@ THE BIRTH OF ISAAC PROMISED
 1. And the {span .divine-name}`LORD` appeared unto him in the [plains of Mamre](wiki:Mamre); and he sat in the tent door in the heat of the day;
 1. and he lifted up his syes and looked, and, lo, three men stood by him: and when he saw *them*, he ran to meet them from the tent door, and bowed himself toward the ground.
 1. and said, My Lord, if now I have found favor in thy sight, pass not away, I pray thee, from they servant:
-1. let a little water, I pry you, be fetched, and wash your feet, and rest yourselves under the tree:
-1.
+1. let a little water, I pray you, be fetched, and wash your feet, and rest yourselves under the tree:
+1. and I will fetch a morsel of bread, and comfort ye your hearts; after that ye shall pass on: for therefore are ye come to your servant. And they said, So do, as thou hast said.
 1.
 1.
 1.
