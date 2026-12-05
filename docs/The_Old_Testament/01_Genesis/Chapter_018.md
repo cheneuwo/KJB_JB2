@@ -15,7 +15,7 @@ THE BIRTH OF ISAAC PROMISED
 1. And {ref}`Abraham<WHO_Abraham>` ran unto the herd, and fetched a calf tender and good, and gave *it* unto a young man; and he hasted to dress it.
 1. And he took butter, and milk, and the calf which he had dressed, and set *it* before them; and he stood by them under the tree, and they did eat.
 1. And they said unto him, Where *is* {ref}`Sarah<WHO_Sarah>` thy wife? And he said, Behold, in the tent.
-1.
+1. And he said, I will certainly return unto thee according to the time of life; and, lo, {ref}`Sarah<WHO_Sarah>` thy wife shall have a son. And {ref}`Sarah<WHO_Sarah>` heard *it* in the tent door, which *was* behind him.
 1.
 1.
 1.
