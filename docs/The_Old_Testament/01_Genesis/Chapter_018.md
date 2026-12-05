@@ -14,7 +14,7 @@ THE BIRTH OF ISAAC PROMISED
 1. And {ref}`Abraham<WHO_Abraham>` hastened into the tent unto {ref}`Sarah<WHO_Sarah>`, and said, Make ready quickly three measures of fine meal, knead *it*, and make cakes upon the hearth.
 1. And {ref}`Abraham<WHO_Abraham>` ran unto the herd, and fetched a calf tender and good, and gave *it* unto a young man; and he hasted to dress it.
 1. And he took butter, and milk, and the calf which he had dressed, and set *it* before them; and he stood by them under the tree, and they did eat.
-1.
+1. And they said unto him, Where *is* {ref}`Sarah<WHO_Sarah>` thy wife? And he said, Behold, in the tent.
 1.
 1.
 1.
