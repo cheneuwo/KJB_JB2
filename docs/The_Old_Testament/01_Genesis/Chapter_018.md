@@ -13,7 +13,7 @@ THE BIRTH OF ISAAC PROMISED
 1. and I will fetch a morsel of bread, and comfort ye your hearts; after that ye shall pass on: for therefore are ye come to your servant. And they said, So do, as thou hast said.
 1. And {ref}`Abraham<WHO_Abraham>` hastened into the tent unto {ref}`Sarah<WHO_Sarah>`, and said, Make ready quickly three measures of fine meal, knead *it*, and make cakes upon the hearth.
 1. And {ref}`Abraham<WHO_Abraham>` ran unto the herd, and fetched a calf tender and good, and gave *it* unto a young man; and he hasted to dress it.
-1.
+1. And he took butter, and milk, and the calf which he had dressed, and set *it* before them; and he stood by them under the tree, and they did eat.
 1.
 1.
 1.
