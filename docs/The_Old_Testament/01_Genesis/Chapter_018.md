@@ -19,7 +19,7 @@ THE BIRTH OF ISAAC PROMISED
 1. Now {ref}`Abraham<WHO_Abraham>` and {ref}`Sarah<WHO_Sarah>` *were* old *and* well stricken in age; *and* it ceased to be with {ref}`Sarah<WHO_Sarah>` after the manner of women.
 1. Therefore {ref}`Sarah<WHO_Sarah>` laughed within herself, saying, After I am waxed old shall I have pleasure, my lord being old also?
 1. And the {span .divine-name}`LORD` said unto {ref}`Abraham<WHO_Abraham>`, wherefore did {ref}`Sarah<WHO_Sarah>` laugh, saying, Shall I of a surety bear a child, which am old?
-1.
+1. Is any thing too hard for the {span .divine-name}`LORD`? At the time appointed I will return unto thee, according to the time of life, and {ref}`Sarah<WHO_Sarah>` shall have a son.
 1.
 1.
 1.
