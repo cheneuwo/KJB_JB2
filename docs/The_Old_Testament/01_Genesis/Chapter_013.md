@@ -25,7 +25,7 @@ Abram and Lot Separate
 1. And I will make thy seed as the dust of the earth: so that if a man can number the dust of the earth, *then* shall thy seed also be numbered.
 1. Arise, walk through the land in the length of it and in the breadth of it; for I will give it unto thee.
 (GENESIS_13_18)=
-18. Then {ref}`Abram<WHO_Abram>` removed *his* tent, and came and dwelt in the plain of [Mamre](wiki:Mamre), which *is* in [Hebron](wiki:Hebron), and built there an altar unto the {span .divine-name}`LORD`.
+18. Then {ref}`Abram<WHO_Abram>` removed *his* tent, and came and dwelt in the [plain of Mamre](wiki:Mamre), which *is* in [Hebron](wiki:Hebron), and built there an altar unto the {span .divine-name}`LORD`.
 
 {ref}`And Lot lifted up his eyes, and beheld all the plain of Jordan, that it was well watered every where ... even as the garden of the Lord ...<GENESIS_13_10>` -- {ref}`GENESIS<GENESIS>` {ref}`13<GENESIS_13>`:{ref}`10<GENESIS_13_10>`
 
