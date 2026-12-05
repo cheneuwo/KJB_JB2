@@ -11,7 +11,7 @@ THE BIRTH OF ISAAC PROMISED
 1. and said, My Lord, if now I have found favor in thy sight, pass not away, I pray thee, from they servant:
 1. let a little water, I pray you, be fetched, and wash your feet, and rest yourselves under the tree:
 1. and I will fetch a morsel of bread, and comfort ye your hearts; after that ye shall pass on: for therefore are ye come to your servant. And they said, So do, as thou hast said.
-1.
+1. And {ref}`Abraham<WHO_Abraham>` hastened into the tent unto {ref}`Sarah<WHO_Sarah>`, and said, Make ready quickly three measures of fine meal, knead *it*, and make cakes upon the hearth.
 1.
 1.
 1.
