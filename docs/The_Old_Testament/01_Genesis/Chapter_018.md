@@ -41,7 +41,7 @@ ABRAHAM INTERCEDES FOR SODOM
 1. And {ref}`Abraham<WHO_Abraham>` answered and said, Behold now, I have taken upon me to speak unto the {span .divine-name}`LORD`, which *am but* dust and ashes: 
 1. Peradventure there shall lack five of the fifty righteous: wilt thou destroy all the city for *lack* of five? And he said, If I find there forty and five, I will not destroy *it*.
 1. And he spake unto him yet again, and said, Peradventure there shall be forty found there. And he said, I will not do *it* for forty's sake.
-1.
+1. And he said *unto him*, Oh let not the {span .divine-name}`LORD` be angry, and I will speak: Peradventure there shall thirty be found there. And he said, I will not do *it*, if I find theirty there.
 1.
 1.
 1.
