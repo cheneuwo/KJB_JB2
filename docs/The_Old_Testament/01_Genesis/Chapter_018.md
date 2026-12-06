@@ -32,7 +32,7 @@ ABRAHAM INTERCEDES FOR SODOM
 1. seeing that {ref}`Abraham<WHO_Abraham>` shall surely become a great and mighty nation, and all the nations of the earth shall be blessed in him?
 1. For I know him, that he will command his children and his household after him, and they shall keep the way of the {span .divine-name}`LORD`, to do justice and judgement; that the {span .divine-name}`LORD` may bring upon {ref}`Abraham<WHO_Abraham>` that which he hath spoken of him.
 1. And the {span .divine-name}`LORD` said, Because the cry of [Sodom and Gomorrah](wiki:Sodom_and_Gomorrah) is great, and because their sin is very grievous,
-1.
+1. I will go down now, and see whether they have done altogether according to the cry of it, which is come unto me; and if not, I will know.
 1.
 1.
 1.
