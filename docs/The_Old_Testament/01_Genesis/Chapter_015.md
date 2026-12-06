@@ -15,7 +15,8 @@ A Son Promised to Abram
 1. And he believed in the {span .divine-name}`LORD`; and he counted it to him for righteousness.
 1. And he said unto him, I *am* the {span .divine-name}`LORD` that brought thee out of [Ur](wiki:Ur) of the [Chaldees](wiki:Chaldea), to give thee this land to inherit it.
 1. And he said, Lord {span .divine-name}`God`, whereby shall I know that I shall inherit it?
-1. And he said unto him, Take me a heifer of three years old, and a she goat of three years old, and a ram of three years old, and a turtledove, and a young pigeon.
+(GENESIS_15_9)=
+9. And he said unto him, Take me a heifer of three years old, and a she goat of three years old, and a ram of three years old, and a turtledove, and a young pigeon.
 1. And he took unto him all these, and divided them in the midst, and laid each piece one against another: but the birds divided he not.
 1. And when the fowls came down upon the carcasses, {ref}`Abram<WHO_Abram>` drove them away.
 1. And when the sun was going down, a deep sleep fell upon {ref}`Abram<WHO_Abram>`; and, lo, a horror of great darkness fell upon him.
