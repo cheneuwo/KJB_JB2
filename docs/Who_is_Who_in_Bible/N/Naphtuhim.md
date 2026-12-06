@@ -1,7 +1,9 @@
 (WHO_Naphtuhim)=
 # Naph'tuhim
 
-(The name *Naph'tuhim* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`13<GENESIS_10_13>`, referring to the Naph'tuhim, son of {ref}`Miz'ra-im<WHO_Mizraim>`, great-grandson of {ref}`Noah<WHO_Noah>`.)
+(naf' tuh him) HEBREW: NAPHTUHIM (נַפְתֻּחִים) CHINESE: 拿弗土希人 (ㄋㄚˊ ㄈㄨˊ ㄊㄨˇ ㄒㄧ ㄖㄣˊ)
+
+(The name *Naph'tuhim* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`13<GENESIS_10_13>`, referring to a people descended from {ref}`Miz'ra-im<WHO_Mizraim>`, son of {ref}`Ham<WHO_Ham>` and grandson of {ref}`Noah<WHO_Noah>`.)
 
 :::{div}
 :class: lineage-title

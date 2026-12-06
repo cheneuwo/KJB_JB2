@@ -1,9 +1,12 @@
 (WHO_Nahor2)=
 # Nahor, son of Terah
 
-(The name *Nahor* first appeared in {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`22<GENESIS_10_22>`, referring to the Nahor, son of {ref}`Serug<WHO_Serug>`, descendent of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`.)
+(nay' hor) HEBREW: NAHOR (נָחוֹר) CHINESE: 拿鶴 (ㄋㄚˊ ㄏㄜˋ)
 
-(**This** *Nahor* appeared in {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`26<GENESIS_11_26>`, referring to the Nahor, son of {ref}`Terah<WHO_Terah>`, descendent of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`, grandson of the other {ref}`Nahor<WHO_Nahor>`.)
+(The name *Nahor* first appeared in {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`22<GENESIS_11_22>`, referring to {ref}`Nahor<WHO_Nahor>`, son of {ref}`Serug<WHO_Serug>`.)
+
+(**This** *Nahor* first appeared in {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`26<GENESIS_11_26>`, referring to the son of {ref}`Terah<WHO_Terah>`, grandson of {ref}`Nahor<WHO_Nahor>`, and a descendant of {ref}`Noah<WHO_Noah>` through {ref}`Shem<WHO_Shem>`.)
+
 
 :::{div}
 :class: lineage-title

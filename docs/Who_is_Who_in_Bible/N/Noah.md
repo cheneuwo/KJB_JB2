@@ -1,11 +1,11 @@
 (WHO_Noah)=
 # Noah
 
-(no'uh) HEBREW: NOAH
+(no' uh) HEBREW: NOAH (נֹחַ) CHINESE: 挪亞 (ㄋㄨㄛˊ ㄧㄚˋ)
 
 *possibly "to rest"*
 
-(The name *Noah* first appeared in  {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`29<GENESIS_5_29>`, referring to the Noah, son of {ref}`Lamech<WHO_Lamech_son_of_Methuselah>`)
+(The name *Noah* first appeared in {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`29<GENESIS_5_29>`, referring to the son of {ref}`Lamech<WHO_Lamech_son_of_Methuselah>`.)
 
 ```{figure} ./../../../imgs/Who/N/36262001.jpg
 ---

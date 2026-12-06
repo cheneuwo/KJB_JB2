@@ -1,9 +1,11 @@
 (WHO_Naamah)=
 # Na'amah
  
- HEBREW: Naʿămā
+(nay' uh muh) HEBREW: NAAMAH (נַעֲמָה) CHINESE: 拿瑪 (ㄋㄚˊ ㄇㄚˇ)
 
-(The name *Na'amah* first appeared in {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`22<GENESIS_4_22>`)
+*"pleasantness"*
+
+(The name *Na'amah* first appeared in {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`22<GENESIS_4_22>`, referring to the daughter of {ref}`Lamech<WHO_Lamech>` and {ref}`Zillah<WHO_Zillah>`, and sister of {ref}`Tu'bal-cain<WHO_Tubalcain>`.)
 
 :::{div}
 :class: lineage-title
