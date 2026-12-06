@@ -44,4 +44,4 @@ ABRAHAM INTERCEDES FOR SODOM
 1. And he said *unto him*, Oh let not the {span .divine-name}`LORD` be angry, and I will speak: Peradventure there shall thirty be found there. And he said, I will not do *it*, if I find theirty there.
 1. And he said, Behold now, I have taken upon me to speak unto the {span .divine-name}`LORD`, Peradventure there shall be twenty found there. And he said, I will not destroy *it* for twenty's sake.
 1. And he said, Oh let not the {span .divine-name}`LORD` be angry, and I will speak yet but this once: Peradventure then shall be found there. And he said, I will not destroy *it* for ten's sake.
-1.
+1. And the {span .divine-name}`LORD` went his way, as soon as he had left communing with {ref}`Abraham<WHO_Abraham>`: and {ref}`Abraham<WHO_Abraham>` returned unto his place.
