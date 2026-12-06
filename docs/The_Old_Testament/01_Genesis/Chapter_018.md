@@ -27,8 +27,8 @@ THE BIRTH OF ISAAC PROMISED
 ABRAHAM INTERCEDES FOR SODOM
 :::
 
-16.
-1.
+16. And the men rose up from thence, and looked toward [Sodom](wiki:Sodom_and_Gomorrah): and {ref}`Abraham<WHO_Abraham>` went with them to bring them on the way.
+1. And the {span .divine-name}`LORD` said, Shall I hide from {ref}`Abraham<WHO_Abraham>` that thing which I do;
 1.
 1.
 1.
