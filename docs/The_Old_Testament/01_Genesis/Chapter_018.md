@@ -38,7 +38,7 @@ ABRAHAM INTERCEDES FOR SODOM
 1. Peradventure there be fifty righteous within the city: wilt thou also destroy and not spare the place for the fifty righteous that *are* therein?
 1. That be far from thee to do after this manner, to slay the righteous with the wicket; and that the righteous should be as the wicket, that be far from thee: Shall not the Judge of all the earth do right?
 1. And the {span .divine-name}`LORD` said, If I find in [Sodom](wiki:Sodom_and_Gomorrah) fifty righteous within the city, then I will spare all the place for their sakes.
-1.
+1. And {ref}`Abraham<WHO_Abraham>` answered and said, Behold now, I have taken upon me to speak unto the {span .divine-name}`LORD`, which *am but* dust and ashes: 
 1.
 1.
 1.
