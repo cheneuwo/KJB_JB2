@@ -30,7 +30,7 @@ ABRAHAM INTERCEDES FOR SODOM
 16. And the men rose up from thence, and looked toward [Sodom](wiki:Sodom_and_Gomorrah): and {ref}`Abraham<WHO_Abraham>` went with them to bring them on the way.
 1. And the {span .divine-name}`LORD` said, Shall I hide from {ref}`Abraham<WHO_Abraham>` that thing which I do;
 1. seeing that {ref}`Abraham<WHO_Abraham>` shall surely become a great and mighty nation, and all the nations of the earth shall be blessed in him?
-1.
+1. For I know him, that he will command his children and his household after him, and they shall keep the way of the {span .divine-name}`LORD` , to do justice and judgement; that the {span .divine-name}`LORD` may bring upon {ref}`Abraham<WHO_Abraham>` that which he hath spoken of him.
 1.
 1.
 1.
