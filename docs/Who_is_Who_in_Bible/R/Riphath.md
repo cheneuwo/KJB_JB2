@@ -1,7 +1,10 @@
 (WHO_Riphath)=
 # Riphath
 
-(The name *Riphath* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`3<GENESIS_10_3>`, referring to the Riphath, son of {ref}`Gomer<WHO_Gomer>`, grandson of {ref}`Japheth<WHO_Japheth>`).
+(ry' fath) HEBREW: RIPHATH (רִיפַת) CHINESE: 利法 (ㄌㄧˋ ㄈㄚˇ)
+
+(The name *Riphath* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`3<GENESIS_10_3>`, referring to the son of {ref}`Gomer<WHO_Gomer>` and grandson of {ref}`Japheth<WHO_Japheth>`.)
+
 
 :::{div}
 :class: lineage-title

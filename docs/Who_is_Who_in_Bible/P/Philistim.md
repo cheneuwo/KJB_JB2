@@ -1,8 +1,9 @@
 (WHO_Philistim)=
 # Phil'istim
 
-(The name *Phil'istim* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`14<GENESIS_10_14>`, referring to the Phil'istim, son of {ref}`Casluhim<WHO_Casluhim>`, great-great-grandson of {ref}`Noah<WHO_Noah>`.)
+(fil' is tim) HEBREW: PELISHTIM (פְּלִשְׁתִּים) CHINESE: 非利士人 (ㄈㄟ ㄌㄧˋ ㄕˋ ㄖㄣˊ)
 
+(The name *Phil'istim* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`14<GENESIS_10_14>`, referring to the Philistines, a people described as coming from {ref}`Cas'luhim<WHO_Casluhim>`, among the descendants of {ref}`Noah<WHO_Noah>` through {ref}`Ham<WHO_Ham>` and {ref}`Miz'ra-im<WHO_Mizraim>`.)
 
 :::{div}
 :class: lineage-title

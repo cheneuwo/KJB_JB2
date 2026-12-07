@@ -1,7 +1,11 @@
 (WHO_Reu)=
 # Re'u
 
-(The name *Re'u* first appeared in  {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`18<GENESIS_11_18>`, referring to the Re'u, son of {ref}`Peleg<WHO_Peleg>`, descendent of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`.)
+(ree' yoo) HEBREW: REU (רְעוּ) CHINESE: 拉吳 (ㄌㄚ ㄨˊ)
+
+*"friend"*
+
+(The name *Re'u* first appeared in {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`18<GENESIS_11_18>`, referring to the son of {ref}`Peleg<WHO_Peleg>` and a descendant of {ref}`Noah<WHO_Noah>` through {ref}`Shem<WHO_Shem>`.)
 
 :::{div}
 :class: lineage-title

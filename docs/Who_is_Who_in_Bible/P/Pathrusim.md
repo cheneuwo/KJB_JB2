@@ -1,7 +1,9 @@
 (WHO_Pathrusim)=
 # Path'rusim
 
-(The name *Path'rusim* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`14<GENESIS_10_14>`, referring to the Path'rusim, son of {ref}`Miz'ra-im<WHO_Mizraim>`, great-grandson of {ref}`Noah<WHO_Noah>`.)
+(path' roo sim) HEBREW: PATHRUSIM (פַּתְרֻסִים) CHINESE: 帕斯魯細人 (ㄆㄚˋ ㄙ ㄌㄨˇ ㄒㄧˋ ㄖㄣˊ)
+
+(The name *Path'rusim* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`14<GENESIS_10_14>`, referring to a people descended from {ref}`Miz'ra-im<WHO_Mizraim>`, son of {ref}`Ham<WHO_Ham>` and grandson of {ref}`Noah<WHO_Noah>`.)
 
 :::{div}
 :class: lineage-title
