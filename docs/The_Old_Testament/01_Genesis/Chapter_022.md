@@ -1,6 +1,11 @@
 (GENESIS_22)=
 # CHAPTER 22
 
+:::{div}
+:class: paragraph-title
+ABRAHAM COMMANDED TO OFFER ISAAC
+:::
+
 1.
 1.
 1.
@@ -34,5 +39,4 @@
 name: fig:GENESIS_22_ram
 ---
 The ram, which has already been mentioned in the sacrifice of the Covenant ({ref}`Gen.<GENESIS>` {ref}`15<GENESIS_15>`:{ref}`9<GENESIS_15_9>`), was offered up in place of Abraham's only son ({ref}`Gen.<GENESIS>` {ref}`22<GENESIS_2>`:{ref}`13<GENESIS_22_13>`). A pair of ram figurines were found in the [royal tomb of Ur](wiki:Royal_Cemetery_at_Ur); they were made around 2500 B.C. [One of them](wiki:Ram_in_a_Thicket), resting its forelegs on a branch and looking out through the thicket, is shown here. The body is made of wood, the head and feet of gold; Lapis Lazuli was used for the beard and the hair on the shoulders, silver for the belly, and seashells for the fleece. ([Image courtesy](https://commons.wikimedia.org/wiki/File:Ram_in_a_Thicket,_Ur_excavations_(1900).jpg), No restrictions, via Wikimedia Commons, Accessed on December 6, 2026.)
-
 ```
