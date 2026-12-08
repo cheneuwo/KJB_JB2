@@ -1,7 +1,9 @@
 (WHO_Serug)=
 # Serug
 
-(The name *Serug* first appeared in  {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`20<GENESIS_10_20>`, referring to the Serug, son of {ref}`Re'u<WHO_Reu>`, descendent of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`.)
+(see' rug) HEBREW: SERUG (שְׂרוּג) CHINESE: 西鹿 (ㄒㄧ ㄌㄨˋ)
+
+(The name *Serug* first appeared in {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`20<GENESIS_11_20>`, referring to the son of {ref}`Re'u<WHO_Reu>` and a descendant of {ref}`Noah<WHO_Noah>` through {ref}`Shem<WHO_Shem>`.)
 
 :::{div}
 :class: lineage-title

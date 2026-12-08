@@ -1,9 +1,11 @@
 (WHO_Seba)=
 # Seba
 
-(The name *Seba* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`7<GENESIS_10_7>`, referring to the Seba, son of {ref}`Cush<WHO_Cush>`, great-grandson of {ref}`Noah<WHO_Noah>`.)
+(see' buh) HEBREW: SEBA (סְבָא) CHINESE: 西巴 (ㄒㄧ ㄅㄚ)
 
-[Seba](wiki:seba) was the son of {ref}`Cush<WHO_Cush>` according to {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`7<GENESIS_10_7>` and {ref}`1 Chronicles<CHRONICLES_1>` {ref}`1<CHRONICLES_1_1>`:{ref}`9<CHRONICLES_1_1_9>`, and also by extension of the name of a people and region mentioned in {ref}`Isaiah<ISAIAH>` {ref}`43<ISAIAH_43>`:{ref}`3<ISAIAH_43_3>`, {ref}`Isaiah<ISAIAH>` {ref}`45<ISAIAH_45>`:{ref}`14<ISAIAH_45_14>` and {ref}`Psalm<Psalms>` {ref}`72<Psalms_72>`:{ref}`10<Psalms_72_10>`.
+(The name *Seba* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`7<GENESIS_10_7>`, referring to the son of {ref}`Cush<WHO_Cush>` and great-grandson of {ref}`Noah<WHO_Noah>`.)
+
+Seba is also listed among the sons of {ref}`Cush<WHO_Cush>` in {ref}`1 Chronicles<CHRONICLES_1>` {ref}`1<CHRONICLES_1_1>`:{ref}`9<CHRONICLES_1_1_9>`. The name also denotes a people and their region, mentioned in {ref}`Isaiah<ISAIAH>` {ref}`43<ISAIAH_43>`:{ref}`3<ISAIAH_43_3>` and {ref}`Psalm<Psalms>` {ref}`72<Psalms_72>`:{ref}`10<Psalms_72_10>`. The people are called “Sabeans” in {ref}`Isaiah<ISAIAH>` {ref}`45<ISAIAH_45>`:{ref}`14<ISAIAH_45_14>`.
 
 :::{div}
 :class: lineage-title

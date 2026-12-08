@@ -1,7 +1,9 @@
 (WHO_Sarai)=
 # Sarai
 
-(The name *Sarai* first appeared in {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`29<GENESIS_11_29>`, referring to the Sarai, wife of {ref}`Abram<WHO_Abram>` who was a descendent of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`.)
+(suh rye') HEBREW: SARAI (שָׂרַי) CHINESE: 撒萊 (ㄙㄚ ㄌㄞˊ)
+
+(The name *Sarai* first appeared in {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`29<GENESIS_11_29>`, referring to the wife of {ref}`Abram<WHO_Abram>`, who was a descendant of {ref}`Noah<WHO_Noah>` through {ref}`Shem<WHO_Shem>`.)
 
 :::{div}
 :class: lineage-title

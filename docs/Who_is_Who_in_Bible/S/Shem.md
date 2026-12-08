@@ -1,10 +1,11 @@
 (WHO_Shem)=
 # Shem
 
-(The name *Shem* first appeared in  {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`32<GENESIS_5_32>`, referring to the Shem, son of {ref}`Noah<WHO_Noah>`.)
+(shem) HEBREW: SHEM (שֵׁם) CHINESE: 閃 (ㄕㄢˇ)
 
-(shem) HEBREW: SHEM
 *"son", "name", or "renown"*
+
+(The name *Shem* first appeared in {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`32<GENESIS_5_32>`, referring to the son of {ref}`Noah<WHO_Noah>`.)
 
 ```{figure} ./../../../imgs/Who/S/Shem02.jpg
 ---

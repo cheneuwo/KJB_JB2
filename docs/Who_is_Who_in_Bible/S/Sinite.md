@@ -1,7 +1,9 @@
 (WHO_Sinite)=
 # Sinite
 
-(The name *Sinite* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`17<GENESIS_10_17>`, referring to the Sinite, son of {ref}`Canaan<WHO_Canaan>`, grandson of {ref}`Noah<WHO_Noah>`.)
+(sy' nite) HEBREW: SINI (סִינִי) CHINESE: 西尼人 (ㄒㄧ ㄋㄧˊ ㄖㄣˊ)
+
+(The name *Sinite* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`17<GENESIS_10_17>`, referring to a people listed among the descendants of {ref}`Canaan<WHO_Canaan>`, a grandson of {ref}`Noah<WHO_Noah>`.)
 
 :::{div}
 :class: lineage-title

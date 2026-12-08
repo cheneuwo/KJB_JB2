@@ -1,9 +1,9 @@
 (WHO_Seth)=
 # Seth
 
-HEBREW: SHET
+(seth) HEBREW: SHET (שֵׁת) CHINESE: 塞特 (ㄙㄞ ㄊㄜˋ)
 
-(The name *Seth* first appeared in  {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`25<GENESIS_4_25>`)
+(The name *Seth* first appeared in {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`25<GENESIS_4_25>`, referring to the son of {ref}`Adam<WHO_Adam>` and {ref}`Eve<WHO_Eve>`.)
 
 :::{div}
 :class: lineage-title

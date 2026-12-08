@@ -1,7 +1,9 @@
 (WHO_Sheleph)=
 # Sheleph
 
-(The name *Sheleph* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`26<GENESIS_10_26>`, referring to the Sheleph, son of {ref}`Joktan<WHO_Joktan>`, descendent of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`.)
+(shee' lef) HEBREW: SHELEPH (שֶׁלֶף) CHINESE: 沙列 (ㄕㄚ ㄌㄧㄝˋ)
+
+(The name *Sheleph* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`26<GENESIS_10_26>`, referring to the son of {ref}`Joktan<WHO_Joktan>` and a descendant of {ref}`Noah<WHO_Noah>` through {ref}`Shem<WHO_Shem>`.)
 
 :::{div}
 :class: lineage-title

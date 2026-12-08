@@ -1,11 +1,14 @@
 (WHO_Sheba)=
 # Sheba, son of Ra'amah
 
-(The name *Sabtah* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`7<GENESIS_10_7>`, referring to the Sheba, son of {ref}`Ra'amah<WHO_Raamah>`, descendant of {ref}`Noah<WHO_Noah>` via {ref}`Ham<WHO_Ham>`.)
+(shee' buh) HEBREW: SHEBA (שְׁבָא) CHINESE: 示巴 (ㄕˋ ㄅㄚ)
 
-The name *Sheba* refers to multiple biblical figures, in order of appearence:
-- **Sheba** in this article, son of {ref}`Ra'amah<WHO_Raamah>`, descendant of {ref}`Noah<WHO_Noah>` via {ref}`Ham<WHO_Ham>`, and
-- {ref}`Sheba<WHO_Sheba_son_of_Joktan>`, descendant of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`, first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`28<GENESIS_10_28>`.
+(The name *Sheba* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`7<GENESIS_10_7>`, referring to the son of {ref}`Ra'amah<WHO_Raamah>` and a descendant of {ref}`Noah<WHO_Noah>` through {ref}`Ham<WHO_Ham>`.)
+
+The name *Sheba* refers to multiple biblical figures, including the following, in order of appearance:
+
+- **Sheba** in this article, son of {ref}`Ra'amah<WHO_Raamah>` and a descendant of {ref}`Noah<WHO_Noah>` through {ref}`Ham<WHO_Ham>`.
+- {ref}`Sheba<WHO_Sheba_son_of_Joktan>`, son of {ref}`Joktan<WHO_Joktan>` and a descendant of {ref}`Noah<WHO_Noah>` through {ref}`Shem<WHO_Shem>`, first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`28<GENESIS_10_28>`.
 
 :::{div}
 :class: lineage-title
