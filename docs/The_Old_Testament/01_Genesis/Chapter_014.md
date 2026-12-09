@@ -9,7 +9,7 @@ Abram rescues Lot
 (GENESIS_14_1)=
 1. And it came to pass in the days of {ref}`Am'raphel<WHO_Amraphel>` king of [Shinar](wiki:Shinar), {ref}`Ar'i-och<WHO_Arioch>` king of [Ella'sar](wiki:Arioch), {ref}`Chedorla-o'mer<WHO_Chedorlaomer>` king of [Elam](wiki:Elam), and {ref}`Tidal<WHO_Tidal>` king of nations;
 (GENESIS_14_2)=
-2. *that these* made war with {ref}`Bera<WHO_Bera>` king of [Sodom](wiki:Sodom_and_Gomorrah), and with {ref}`Birsha<WHO_Birsha>` king of [Gomorrah](wiki:Sodom_and_Gomorrah), {ref}`Shinab<WHO_Shinab>` king of [Admah](wiki:Admah), and {ref}`Sheme'ber<WHO_Shemeber>` king of [Zeboi'im](wiki:Zeboim_(Hebrew_Bible)), and the king of [Bela](wiki:Zoara), which is {ref}`Zo'ar<WHO_Zoar>`.
+2. *that these* made war with {ref}`Bera<WHO_Bera>` king of [Sodom](wiki:Sodom_and_Gomorrah), and with {ref}`Birsha<WHO_Birsha>` king of [Gomorrah](wiki:Sodom_and_Gomorrah), {ref}`Shinab<WHO_Shinab>` king of [Admah](wiki:Admah), and {ref}`Sheme'ber<WHO_Shemeber>` king of [Zeboi'im](wiki:Zeboim_(Hebrew_Bible)), and the king of [Bela](wiki:Zoara), which is [Zo'ar](wiki:Zoara).
 1. All these were joined together in the vale of [Siddim](wiki:Battle_of_Siddim), which is the salt sea.
 1. Twelve years they served {ref}`Chedorla-o'mer<WHO_Chedorlaomer>`, and in the thirteenth year they rebelled.
 1. And in the fourteenth year came {ref}`Chedorla-o'mer<WHO_Chedorlaomer>`, and the kings that *were* with him, and smote the [Reph'a-im](wiki:Rephaite) in [Ash'teroth-karna'im](wiki:Ashteroth_Karnaim), and the [Zuzim](wiki:Zuzim_(biblical_people)) in Ham, and the [Emin](wiki:Emite) in [Shaveh Kiri-atha'im](wiki:List_of_minor_biblical_places).
