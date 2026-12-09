@@ -1,7 +1,9 @@
 (WHO_Togarmah)=
 # Togar'mah
 
-(The name *Togar'mah* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`3<GENESIS_10_3>`, referring to the Togar'mah, son of {ref}`Gomer<WHO_Gomer>`, grandson of {ref}`Japheth<WHO_Japheth>).
+(toh gar' muh) HEBREW: TOGARMAH (תֹּגַרְמָה) CHINESE: 陀迦瑪 (ㄊㄨㄛˊ ㄐㄧㄚ ㄇㄚˇ)
+
+(The name *Togar'mah* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`3<GENESIS_10_3>`, referring to the son of {ref}`Gomer<WHO_Gomer>` and grandson of {ref}`Japheth<WHO_Japheth>`.)
 
 :::{div}
 :class: lineage-title

@@ -1,7 +1,9 @@
 (WHO_Terah)=
 # Terah
 
-(The name *Terah* first appeared in {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`24<GENESIS_10_24>`, referring to the Terah, son of {ref}`Nahor<WHO_Nahor>`, descendent of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`.)
+(tair' uh) HEBREW: TERAH (תֶּרַח) CHINESE: 他拉 (ㄊㄚ ㄌㄚ)
+
+(The name *Terah* first appeared in {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`24<GENESIS_11_24>`, referring to the son of {ref}`Nahor<WHO_Nahor>` and a descendant of {ref}`Noah<WHO_Noah>` through {ref}`Shem<WHO_Shem>`.)
 
 :::{div}
 :class: lineage-title

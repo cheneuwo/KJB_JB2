@@ -1,9 +1,11 @@
 (WHO_Tarshish)=
 # Tarshish
 
-(The name *Tarshish* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`4<GENESIS_10_4>`, referring to the Tarshish, son of {ref}`Javan<WHO_Javan>`, grandson of {ref}`Japheth<WHO_Japheth>`.)
+(tar' shish) HEBREW: TARSHISH (תַּרְשִׁישׁ) CHINESE: 他施 (ㄊㄚ ㄕ)
 
-Tarshish is one of the four named sons of {ref}`Javan<WHO_Javan>`, a son of {ref}`Japheth<WHO_Japheth>` and a grandson of {ref}`Noah<WHO_Noah>`. Scripture does not name any descendants of Tarshish.
+(The name *Tarshish* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`4<GENESIS_10_4>`, referring to the son of {ref}`Javan<WHO_Javan>` and grandson of {ref}`Japheth<WHO_Japheth>`.)
+
+Tarshish is one of the four named sons of {ref}`Javan<WHO_Javan>` and a great-grandson of {ref}`Noah<WHO_Noah>`. No children of Tarshish are named in this genealogy.
 
 :::{div}
 :class: lineage-title

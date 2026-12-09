@@ -1,11 +1,11 @@
 (WHO_Tubalcain)=
 # Tu'bal-cain
 
-HEBREW: תּוּבַל קַיִן
+(too' buhl kayn) HEBREW: TUBAL QAYIN (תּוּבַל קַיִן) CHINESE: 土八該隱 (ㄊㄨˇ ㄅㄚ ㄍㄞ ㄧㄣˇ)
 
-(The name *Tubalcain* first appeared in {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`22<GENESIS_4_22>`)
+(The name *Tu'bal-cain* first appeared in {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`22<GENESIS_4_22>`, referring to the son of {ref}`Lamech<WHO_Lamech>` and {ref}`Zillah<WHO_Zillah>`, and a descendant of {ref}`Cain<WHO_Cain>`.)
 
-Tubal-cain, or Tubalcain, is a descendant of {ref}`Cain<WHO_Cain>`, son of {ref}`Lamech<WHO_Lamech>`, brother of {ref}`Naamah<WHO_Naamah>` and half-brother of {ref}`Jabal<WHO_Jabal>` and {ref}`Jubal<WHO_Jubal>`. His mother is {ref}`Zillah<WHO_Zillah>`.
+Tu'bal-cain, also spelled **Tubalcain**, was the brother of {ref}`Na'amah<WHO_Naamah>` and half-brother of {ref}`Jabal<WHO_Jabal>` and {ref}`Jubal<WHO_Jubal>`.
 
 :::{div}
 :class: lineage-title

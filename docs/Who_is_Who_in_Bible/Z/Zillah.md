@@ -1,8 +1,13 @@
 (WHO_Zillah)=
 # Zillah
 
-In ({ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`19<GENESIS_4_19>`--{ref}`23<GENESIS_4_23>`), Zillah is the wife of {ref}`Lamech<WHO_Lamech>` and the mother of {ref}`Tu'bal-cain<WHO_Tubalcain>` and {ref}`Na'amah<WHO_Naamah>`.
+(zil' uh) HEBREW: TSILLAH (צִלָּה) CHINESE: 洗拉 (ㄒㄧˇ ㄌㄚ)
 
+*"shade"*
+
+(The name *Zillah* first appeared in {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`19<GENESIS_4_19>`, referring to one of the two wives of {ref}`Lamech<WHO_Lamech>`.)
+
+Zillah was the mother of {ref}`Tu'bal-cain<WHO_Tubalcain>` and {ref}`Na'amah<WHO_Naamah>` ({ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`22<GENESIS_4_22>`).
 
 :::{div}
 :class: lineage-title

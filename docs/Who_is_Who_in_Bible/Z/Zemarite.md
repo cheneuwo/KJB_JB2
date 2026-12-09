@@ -1,7 +1,9 @@
 (WHO_Zemarite)=
 # Zem'arite
 
-(The name *Zem'arite* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`18<GENESIS_10_18>`, referring to the Zem'arite, son of {ref}`Canaan<WHO_Canaan>`, grandson of {ref}`Noah<WHO_Noah>`.)
+(zem' uh rite) HEBREW: TSEMARI (צְמָרִי) CHINESE: 洗瑪利人 (ㄒㄧˇ ㄇㄚˇ ㄌㄧˋ ㄖㄣˊ)
+
+(The name *Zem'arite* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`18<GENESIS_10_18>`, referring to a people listed among the descendants of {ref}`Canaan<WHO_Canaan>`, a grandson of {ref}`Noah<WHO_Noah>`.)
 
 :::{div}
 :class: lineage-title

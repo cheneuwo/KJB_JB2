@@ -1,7 +1,9 @@
 (WHO_Uzal)=
 # Uzal
 
-(The name *Uzal* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`27<GENESIS_10_27>`, referring to the Uzal, son of {ref}`Joktan<WHO_Joktan>`, descendent of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`.)
+(yoo' zal) HEBREW: UZAL (אוּזָל) CHINESE: 烏薩 (ㄨ ㄙㄚˋ)
+
+(The name *Uzal* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`27<GENESIS_10_27>`, referring to the son of {ref}`Joktan<WHO_Joktan>` and a descendant of {ref}`Noah<WHO_Noah>` through {ref}`Shem<WHO_Shem>`.)
 
 :::{div}
 :class: lineage-title

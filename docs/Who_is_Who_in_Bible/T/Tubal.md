@@ -1,8 +1,9 @@
 (WHO_Tubal)=
 # Tubal
 
-(The name *Tubal* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`2<GENESIS_10_2>`, referring to the Tubal, son of {ref}`Japheth<WHO_Japheth>`)
+(too' buhl) HEBREW: TUBAL (תֻּבַל) CHINESE: 土巴 (ㄊㄨˇ ㄅㄚ)
 
+(The name *Tubal* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`2<GENESIS_10_2>`, referring to the son of {ref}`Japheth<WHO_Japheth>` and grandson of {ref}`Noah<WHO_Noah>`.)
 
 :::{div}
 :class: lineage-title

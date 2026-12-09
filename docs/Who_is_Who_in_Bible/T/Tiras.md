@@ -1,8 +1,9 @@
 (WHO_Tiras)=
 # Tiras
 
-(The name *Tiras* first appeared in  {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`2<GENESIS_10_2>`, referring to the Tiras, son of {ref}`Japheth<WHO_Japheth>`)
+(ty' ruhs) HEBREW: TIRAS (תִּירָס) CHINESE: 提拉 (ㄊㄧˊ ㄌㄚ)
 
+(The name *Tiras* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`2<GENESIS_10_2>`, referring to the son of {ref}`Japheth<WHO_Japheth>` and grandson of {ref}`Noah<WHO_Noah>`.)
 
 :::{div}
 :class: lineage-title
