@@ -10,11 +10,11 @@
 :::{div}
 :class: lineage-title
 
-The Genealogy of cain
+The Genealogy of Cain
 :::
 
 ```{mermaid}
-:label: fig:Cain-lineage
+:label: fig:cain-lineage
 :class: centered-mermaid
 
 flowchart TB
@@ -30,20 +30,20 @@ flowchart TB
   click Eve href "../eve" "about Eve" _self
   click Abel href "../abel" "about Abel" _self
   click Seth href "../seth" "about Seth" _self
-  click Enoch href "../enoch" "about Enoch" _self
+  click Enoch href "../enoch" "about Enoch, son of Cain" _self
 
   classDef male fill:#DCE8F2,stroke:#4D6F8A,stroke-width:2px,color:#1F2933;
   classDef female fill:#F2E1DF,stroke:#98615D,stroke-width:2px,color:#1F2933;
+  classDef people fill:#E8DFF5,stroke:#7A5A9E,stroke-width:2px,color:#1F2933;
+  classDef focus fill:#D9EAD3,stroke:#38761D,stroke-width:3px,color:#1F2933;
   classDef union fill:none,stroke:none;
-  classDef focus fill:#d9ead3,stroke:#38761d,stroke-width:3px,color:#222;
 
+  class Cain focus;
   class Eve female;
   class Adam,Abel,Seth,Enoch male;
   class union1 union;
-  class Cain focus;
 ```
-Based on {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`1<GENESIS_4_1>`, {ref}`2<GENESIS_4_2>`, {ref}`17<GENESIS_4_17>`, and {ref}`25<GENESIS_4_25>`.
-
+Based on {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`1<GENESIS_4_1>`, {ref}`2<GENESIS_4_2>`, {ref}`17<GENESIS_4_17>`, and {ref}`25<GENESIS_4_25>`. Cain’s unnamed wife is not shown.
 
 The firstborn son of **{ref}`Adam<WHO_Adam>`** and **{ref}`Eve<WHO_Eve>`**, Cain was a farmer and the older brother of the shepherd **{ref}`Abel<WHO_Abel>`**. When Cain offered in sacrifice the produce of the field (stintingly given, according to tradition, though the Bible does not say that), God disdained the offering, preferring {ref}`Abel<WHO_Abel>`'s sacrifice of the firstborn sheep of his flock. This enraged Cain, who summoned his brother out to a field and {ref}`killed him<GENESIS_4_8>`. Legend supplies another detail omitted from the bare biblical narrative: The murder weapon was a stone.
 
