@@ -33,24 +33,24 @@ flowchart TB
   union1 --> Cain[Cain]
   union1 --> Abel[Abel]
   union1 --> Seth[Seth]
-  
+
   click Eve href "../eve" "about Eve" _self
   click Cain href "../cain" "about Cain" _self
   click Abel href "../abel" "about Abel" _self
   click Seth href "../seth" "about Seth" _self
 
-
   classDef male fill:#DCE8F2,stroke:#4D6F8A,stroke-width:2px,color:#1F2933;
   classDef female fill:#F2E1DF,stroke:#98615D,stroke-width:2px,color:#1F2933;
+  classDef people fill:#E8DFF5,stroke:#7A5A9E,stroke-width:2px,color:#1F2933;
+  classDef focus fill:#D9EAD3,stroke:#38761D,stroke-width:3px,color:#1F2933;
   classDef union fill:none,stroke:none;
-  classDef focus fill:#d9ead3,stroke:#38761d,stroke-width:3px,color:#222;
 
+  class Adam focus;
   class Eve female;
   class Cain,Abel,Seth male;
   class union1 union;
-  class Adam focus;
 ```
-Based on {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`1<GENESIS_4_1>`, {ref}`2<GENESIS_4_2>`, and {ref}`25<GENESIS_4_25>`.
+Based on {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`1<GENESIS_4_1>`, {ref}`2<GENESIS_4_2>`, and {ref}`25<GENESIS_4_25>`. Only the named sons are shown. Adam also begat sons and daughters ({ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`4<GENESIS_5_4>`).
 
 The book of {ref}`Genesis<GENESIS>` provides two versions of the creation of the first man, Adam. In the {ref}`first chapter<GENESIS_1>`, a male and female are created "in the image of God' ({ref}`Gen. 1:27<GENESIS_1_27>`) on the sixth day of creation. Blessed and set above all of the other animals, this pair is given a specific command: "be fruitful and multiply, and fill the earth and subdue it; and have dominion over the fish of the sea and over the birds of the air and over every living thing that moves upon the earth" ({ref}`Gen. 1:28<GENESIS_1_28>`). Furthermore, God makes clear that sufficient food has been provided for all living creatures, humans included, in the form of green plants and fruit-bearing trees. The world thus begins without the need to struggle for survival, with all of creation in perfect balance and harmony.
 
