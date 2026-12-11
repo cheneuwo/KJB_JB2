@@ -8,7 +8,7 @@
 :::{div}
 :class: lineage-title
 
-The Genealogy of irad
+The Genealogy of Irad
 :::
 
 ```{mermaid}
@@ -31,20 +31,21 @@ flowchart TB
   click Cain href "../cain" "about Cain" _self
   click Abel href "../abel" "about Abel" _self
   click Seth href "../seth" "about Seth" _self
-  click Enoch href "../enoch" "about Enoch" _self
+  click Enoch href "../enoch" "about Enoch, son of Cain" _self
   click Mehujael href "../mehujael" "about Mehu'ja-el" _self
-  
+
   classDef male fill:#DCE8F2,stroke:#4D6F8A,stroke-width:2px,color:#1F2933;
   classDef female fill:#F2E1DF,stroke:#98615D,stroke-width:2px,color:#1F2933;
+  classDef people fill:#E8DFF5,stroke:#7A5A9E,stroke-width:2px,color:#1F2933;
+  classDef focus fill:#D9EAD3,stroke:#38761D,stroke-width:3px,color:#1F2933;
   classDef union fill:none,stroke:none;
-  classDef focus fill:#d9ead3,stroke:#38761d,stroke-width:3px,color:#222;
 
+  class Irad focus;
   class Eve female;
   class Adam,Cain,Abel,Seth,Enoch,Mehujael male;
   class union1 union;
-  class Irad focus;
 ```
-Based on {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`1<GENESIS_4_1>`, {ref}`2<GENESIS_4_2>`, {ref}`17<GENESIS_4_17>`, {ref}`18<GENESIS_4_18>`,and {ref}`25<GENESIS_4_25>`.
+Based on {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`1<GENESIS_4_1>`, {ref}`2<GENESIS_4_2>`, {ref}`17<GENESIS_4_17>`, {ref}`18<GENESIS_4_18>`, and {ref}`25<GENESIS_4_25>`.
 
 Irad is the son of {ref}`Enoch<WHO_Enoch>`, the grandson of {ref}`Cain<WHO_Cain>` and the father of {ref}`Mehu'ja-el<WHO_Mehujael>`.
 
