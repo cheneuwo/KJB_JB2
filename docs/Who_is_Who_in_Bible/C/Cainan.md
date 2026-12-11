@@ -28,26 +28,27 @@ flowchart TB
   Seth --> Enos[Enos]
   Enos --> Cainan[Ca-i'nan]
   Cainan --> Mahalaleel[Mahal'aleel]
-  
+
   click Adam href "../adam" "about Adam" _self
   click Eve href "../eve" "about Eve" _self
   click Cain href "../cain" "about Cain" _self
   click Abel href "../abel" "about Abel" _self
   click Seth href "../seth" "about Seth" _self
   click Enos href "../enos" "about Enos" _self
-  click Mahalaleel href "../mahalaleel" "about Maha'aleel" _self
+  click Mahalaleel href "../mahalaleel" "about Mahal'aleel" _self
 
   classDef male fill:#DCE8F2,stroke:#4D6F8A,stroke-width:2px,color:#1F2933;
   classDef female fill:#F2E1DF,stroke:#98615D,stroke-width:2px,color:#1F2933;
+  classDef people fill:#E8DFF5,stroke:#7A5A9E,stroke-width:2px,color:#1F2933;
+  classDef focus fill:#D9EAD3,stroke:#38761D,stroke-width:3px,color:#1F2933;
   classDef union fill:none,stroke:none;
-  classDef focus fill:#d9ead3,stroke:#38761d,stroke-width:3px,color:#222;
 
+  class Cainan focus;
   class Eve female;
   class Adam,Cain,Abel,Seth,Enos,Mahalaleel male;
   class union1 union;
-  class Cainan focus;
 ```
-Based on {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`1<GENESIS_4_1>`, {ref}`2<GENESIS_4_2>`, {ref}`25<GENESIS_4_25>`, {ref}`26<GENESIS_4_26>`, {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`9<GENESIS_5_9>` and {ref}`13<GENESIS_5_13>`.
+Based on {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`1<GENESIS_4_1>`, {ref}`2<GENESIS_4_2>`, {ref}`25<GENESIS_4_25>`, and {ref}`26<GENESIS_4_26>`; and {ref}`5<GENESIS_5>`:{ref}`9<GENESIS_5_9>` and {ref}`12<GENESIS_5_12>`.
 
 Ca-i'nan, also spelled *Qenan*, *Kaynan*, *Caynam* or *Kenan* depending on the translation, is an [antediluvian](https://en.wikipedia.org/wiki/Antediluvian) patriarch first mentioned in the {ref}`Book of Genesis<GENESIS>`.
 
