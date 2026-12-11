@@ -8,7 +8,7 @@
 :::{div}
 :class: lineage-title
 
-The Genealogy of enoch
+The Genealogy of Enoch, Son of Cain
 :::
 
 ```{mermaid}
@@ -24,7 +24,7 @@ flowchart TB
   union1 --> Seth[Seth]
   Cain --> Enoch[Enoch]
   Enoch --> Irad[Irad]
-  
+
   click Adam href "../adam" "about Adam" _self
   click Eve href "../eve" "about Eve" _self
   click Cain href "../cain" "about Cain" _self
@@ -34,15 +34,16 @@ flowchart TB
 
   classDef male fill:#DCE8F2,stroke:#4D6F8A,stroke-width:2px,color:#1F2933;
   classDef female fill:#F2E1DF,stroke:#98615D,stroke-width:2px,color:#1F2933;
+  classDef people fill:#E8DFF5,stroke:#7A5A9E,stroke-width:2px,color:#1F2933;
+  classDef focus fill:#D9EAD3,stroke:#38761D,stroke-width:3px,color:#1F2933;
   classDef union fill:none,stroke:none;
-  classDef focus fill:#d9ead3,stroke:#38761d,stroke-width:3px,color:#222;
 
+  class Enoch focus;
   class Eve female;
   class Adam,Cain,Abel,Seth,Irad male;
   class union1 union;
-  class Enoch focus;
 ```
-Based on {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`1<GENESIS_4_1>`, {ref}`2<GENESIS_4_2>`, {ref}`17<GENESIS_4_17>`, {ref}`18<GENESIS_4_18>`,and {ref}`25<GENESIS_4_25>`.
+Based on {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`1<GENESIS_4_1>`, {ref}`2<GENESIS_4_2>`, {ref}`17<GENESIS_4_17>`, {ref}`18<GENESIS_4_18>`, and {ref}`25<GENESIS_4_25>`.
 
 The name *Enoch* refers to multiple biblical figures, in order of appearence:
 - **Enoch** in this article, son of {ref}`Cain<WHO_Cain>`, a descendant of {ref}`Cain<WHO_Cain>`, first appeared in  {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`17<GENESIS_4_17>`, and
