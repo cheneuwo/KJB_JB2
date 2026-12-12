@@ -13,7 +13,7 @@ THE DESTRUCTION OF SODOM AND GOMORRAH
 1. and they called unto {ref}`Lot<WHO_Lot>`, and said unto him, Where *are* the men which came in to thee this night? bring them out unto us, that we may know them.
 1. And {ref}`Lot<WHO_Lot>` went out at the door unto them, and shut the door after him,
 1. and said, I pray you, brethren, do not so wickedly.
-1.
+1. Behold now, I have two daughters which have not know man; let me, I pray you, bring them out unto you, and do ye to them as *is* good in your eyes: only unto these men do nothing; for therefore came they under the shadow of my roof
 1.
 1.
 1.
