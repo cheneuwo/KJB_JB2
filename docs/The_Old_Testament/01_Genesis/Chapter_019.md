@@ -17,7 +17,7 @@ THE DESTRUCTION OF SODOM AND GOMORRAH
 1. And they said, Stand back. And they said *again*, This one *fellow* came in to sojourn, and he will needs be a judge: now will we deal worse with thee than with them. And they pressed sore upon the man, *even* {ref}`Lot<WHO_Lot>`, and came near to break the door.
 1. But the men put forth their hand, and pulled {ref}`Lot<WHO_Lot>` into the house to them, and shut to the door.
 1. And they smote the men that *were* at the door of the house with blindness, both small and great; so that they wearied themselved to find the door.
-1.
+1. And the men said unto {ref}`Lot<WHO_Lot>`, Hast thou here any besides? son-in-law, and thy sons, and thy daughters, and whatsoever thou hast in the city, bring *them* out of this place:
 1.
 1.
 1.
