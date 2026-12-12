@@ -11,7 +11,7 @@ THE DESTRUCTION OF SODOM AND GOMORRAH
 1. And he pressed upon them greatly; and they turned in unto him, and entered into his house, and he made them a feast, and did bake unleavened bread, and they did eat.
 1. But before they lay down, the men of the city, *even* the men of [Sodom](wiki:Sodom_and_Gomorrah), compassed the house round, both old and young, all the people from every quarter:
 1. and they called unto {ref}`Lot<WHO_Lot>`, and said unto him, Where *are* the men which came in to thee this night? bring them out unto us, that we may know them.
-1.
+1. And {ref}`Lot<WHO_Lot>` went out at the door unto them, and shut the door after him,
 1.
 1.
 1.
