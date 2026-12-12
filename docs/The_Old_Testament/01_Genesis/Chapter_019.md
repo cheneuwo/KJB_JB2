@@ -9,7 +9,7 @@ THE DESTRUCTION OF SODOM AND GOMORRAH
 1. And there came two angels to [Sodom](wiki:Sodom_and_Gomorrah) at even; and {ref}`Lot<WHO_Lot>` sat in the gate of [Sodom](wiki:Sodom_and_Gomorrah): and {ref}`Lot<WHO_Lot>` seeing *them* rose up to meet them; and he bowed himself with his fact toward the ground;
 1. and he said, Behold now, my lords, turn in, I pray you, into your servant's house, and tarry all night, and wash your feet, and ye shall rise up early, and go on your ways. And they said, Nay; but we will abide in the street all night.
 1. And he pressed upon them greatly; and they turned in unto him, and entered into his house, and he made them a feast, and did bake unleavened bread, and they did eat.
-1.
+1. But before they lay down, the men of the city, *even* the men of [Sodom](wiki:Sodom_and_Gomorrah), compassed the house round, both old and young, all the people from every quarter:
 1.
 1.
 1.
