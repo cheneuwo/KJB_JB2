@@ -13,8 +13,8 @@ THE DESTRUCTION OF SODOM AND GOMORRAH
 1. and they called unto {ref}`Lot<WHO_Lot>`, and said unto him, Where *are* the men which came in to thee this night? bring them out unto us, that we may know them.
 1. And {ref}`Lot<WHO_Lot>` went out at the door unto them, and shut the door after him,
 1. and said, I pray you, brethren, do not so wickedly.
-1. Behold now, I have two daughters which have not know man; let me, I pray you, bring them out unto you, and do ye to them as *is* good in your eyes: only unto these men do nothing; for therefore came they under the shadow of my roof
-1.
+1. Behold now, I have two daughters which have not know man; let me, I pray you, bring them out unto you, and do ye to them as *is* good in your eyes: only unto these men do nothing; for therefore came they under the shadow of my roof.
+1. And they said, Stand back. And they said *again*, This one *fellow* came in to sojourn, and he will needs be a judge: now will we deal worse with thee than with them. And they pressed sore upon the man, *even* {ref}`Lot<WHO_Lot>`, and came near to break the door.
 1.
 1.
 1.
