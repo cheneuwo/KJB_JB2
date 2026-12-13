@@ -23,7 +23,7 @@ THE DESTRUCTION OF SODOM AND GOMORRAH
 1. And when the morning arose, then the angels hastened {ref}`Lot<WHO_Lot>`, saying, Arise, take thy wife, and thy two daughters, which are here; lest thou be consumed in the iniquity of the city.
 1. And while he lingered, the men laid hold upon his hand, and upon the hand of his wife, and upon the hand of his two daughters; and {span .divine-name}`LORD` being merciful unto him: and they brought him forth, and set him without the city.
 1. And it came to pass, when they had brought them forth abroad, that he said, Escape for thy life; look not behind thee, neither stay thou in all the plain; escape to the mountain, lest thou be consumed.
-1.
+1. And {ref}`Lot<WHO_Lot>` said unto them, Oh, not so, my {span .divine-name}`LORD`:
 1.
 1.
 1.
