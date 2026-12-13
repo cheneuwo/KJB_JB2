@@ -27,7 +27,7 @@ THE DESTRUCTION OF SODOM AND GOMORRAH
 1. behold now, thy servant hath found grace in thy sight, and thou hast magnified thy mercy, which thou hast showed unto me in saving my life; and I cannot escape to the mountain, lest some evil take me, and I die:
 1. be hold now, this city *is* near to flee unto, and it *is* a little one: O, let me escape thither, (*is* it not a little one?) and my soul shall live.
 1. And he said unto him, See, I have accepted thee concerning this thing also, that I will not overthrow this city, for the which thou has spoken.
-1.
+1. Haste thee, escape thither; for I cannot do any thing till thou be come thither. Therefore the name of the city was called [Zo'ar](wiki:Zoara).
 1.
 1.
 1.
