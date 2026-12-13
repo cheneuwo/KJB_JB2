@@ -20,7 +20,7 @@ THE DESTRUCTION OF SODOM AND GOMORRAH
 1. And the men said unto {ref}`Lot<WHO_Lot>`, Hast thou here any besides? son-in-law, and thy sons, and thy daughters, and whatsoever thou hast in the city, bring *them* out of this place:
 1. for we will destroy this place, because the cry of them is waxen great before the face of the {span .divine-name}`LORD`; and the {span .divine-name}`LORD` hast sent us to destroy it.
 1. And {ref}`Lot<WHO_Lot>` went out, and spake unto his sons-in-law, which married his daughters, and said, Up, get you out of this place; for the {span .divine-name}`LORD` will destroy this city. But he seemed as one that mocked unto his sons-in-law.
-1.
+1. And when the morning arose, then the angels hastened {ref}`Lot<WHO_Lot>`, saying, Arise, take thy wife, and thy two daughters, which are here; lest thou be consumed in the iniquity of the city.
 1.
 1.
 1.
