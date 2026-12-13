@@ -28,7 +28,7 @@ THE DESTRUCTION OF SODOM AND GOMORRAH
 1. be hold now, this city *is* near to flee unto, and it *is* a little one: O, let me escape thither, (*is* it not a little one?) and my soul shall live.
 1. And he said unto him, See, I have accepted thee concerning this thing also, that I will not overthrow this city, for the which thou has spoken.
 1. Haste thee, escape thither; for I cannot do any thing till thou be come thither. Therefore the name of the city was called [Zo'ar](wiki:Zoara).
-1.
+1. The sun was risen upon the earth when {ref}`Lot<WHO_Lot>` entered into [Zo'ar](wiki:Zoara).
 1.
 1.
 1.
