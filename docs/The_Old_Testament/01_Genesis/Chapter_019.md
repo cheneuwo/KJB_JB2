@@ -33,7 +33,7 @@ THE DESTRUCTION OF SODOM AND GOMORRAH
 1. and he overthrew those cities, and all the plain, and all the inhabitants of the cities, and that which grew upon the ground.
 1. But his wife looked back from behind him, and she became a pillar of salt.
 1. And {ref}`Abraham<WHO_Abraham>` gat up early in the morning to the place where he stood before the {span .divine-name}`LORD`:
-1.
+1. and he looked toward [Sodom and Gomorrah](wiki:Sodom_and_Gomorrah), and toward all the land of the plain, and beheld, and lo, the smoke of the country went up as the smoke of a furnace.
 1.
 1.
 1.
