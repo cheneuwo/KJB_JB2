@@ -527,6 +527,7 @@ project:
             - file: docs/Who_is_Who_in_Bible/A/Asshur.md
         - file: docs/Who_is_Who_in_Bible/B/B.md
           children:
+            - file: docs/Who_is_Who_in_Bible/B/Benammi.md
             - file: docs/Who_is_Who_in_Bible/B/Bera.md
             - file: docs/Who_is_Who_in_Bible/B/Birsha.md
         - file: docs/Who_is_Who_in_Bible/C/C.md

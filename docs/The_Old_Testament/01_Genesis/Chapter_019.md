@@ -44,4 +44,5 @@ THE DESTRUCTION OF SODOM AND GOMORRAH
 1. Thus were both daughters of {ref}`Lot<WHO_Lot>` with child by their father.
 (GENESIS_19_37)=
 37. And the firstborn bare a son, and called his name {ref}`Moab<WHO_Moab>`: the same *is* the father of the [Moabites](wiki:Moab) unto this day.
-1.
+(GENESIS_19_38)=
+38. And the younger, she also bare a son, and called his name {ref}`Ben-am'mi<WHO_Benammi>`: the same *is* the father of the children of [Ammon](wiki:Ammon) unto this day.
