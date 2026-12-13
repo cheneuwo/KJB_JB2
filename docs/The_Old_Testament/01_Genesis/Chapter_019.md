@@ -24,7 +24,7 @@ THE DESTRUCTION OF SODOM AND GOMORRAH
 1. And while he lingered, the men laid hold upon his hand, and upon the hand of his wife, and upon the hand of his two daughters; and {span .divine-name}`LORD` being merciful unto him: and they brought him forth, and set him without the city.
 1. And it came to pass, when they had brought them forth abroad, that he said, Escape for thy life; look not behind thee, neither stay thou in all the plain; escape to the mountain, lest thou be consumed.
 1. And {ref}`Lot<WHO_Lot>` said unto them, Oh, not so, my {span .divine-name}`LORD`:
-1.
+1. behold now, thy servant hath found grace in thy sight, and thou hast magnified thy mercy, which thou hast showed unto me in saving my life; and I cannot escape to the mountain, lest some evil take me, and I die:
 1.
 1.
 1.
