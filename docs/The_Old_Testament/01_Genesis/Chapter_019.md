@@ -36,7 +36,7 @@ THE DESTRUCTION OF SODOM AND GOMORRAH
 1. and he looked toward [Sodom and Gomorrah](wiki:Sodom_and_Gomorrah), and toward all the land of the plain, and beheld, and lo, the smoke of the country went up as the smoke of a furnace.
 1. And it came to pass, when God destryoed the cities of the plain, that God remembered {ref}`Abraham<WHO_Abraham>`, and sent {ref}`Lot<WHO_Lot>` out of the midst of the overthrow, when he overthrew the cities in the which {ref}`Lot<WHO_Lot>` dwelt.
 1. And {ref}`Lot<WHO_Lot>` went up out of [Zo'ar](wiki:Zoara), and dwelt in the mountain, and his two daughters with him; for he feared to dwell in [Zo'ar](wiki:Zoara): and he dwelt in a cave, he and his two daughters.
-1.
+1. And the firstborn said unto the younger, Our father *is* old, and *there is* not a man in the earth to come in unto us after the manner of all the earth:
 1.
 1.
 1.
