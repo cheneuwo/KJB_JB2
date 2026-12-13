@@ -42,5 +42,6 @@ THE DESTRUCTION OF SODOM AND GOMORRAH
 1. And it came to pass on the morrow, that the firstborn said unto the younger, Behold, I lay yesternight with my father: let us make him drink wine this night also; and go thou in, *and* lie with him, that we may preserve seed of our father.
 1. And they made their father drunk wine that night also: and the younger arose, and lay with him; and he perceived not when she lay down, nor when she arose.
 1. Thus were both daughters of {ref}`Lot<WHO_Lot>` with child by their father.
-1.
+(GENESIS_19_37)=
+37. And the firstborn bare a son, and called his name {ref}`Moab<WHO_Moab>`: the same *is* the father of the [Moabites](wiki:Moab) unto this day.
 1.

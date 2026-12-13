@@ -15,3 +15,4 @@
 - {ref}`Methuselah<WHO_Methuselah>`
 - {ref}`Milcah<WHO_Milcah>`
 - {ref}`Mizraim<WHO_Mizraim>`
+- {ref}`Moab<WHO_Moab>`
