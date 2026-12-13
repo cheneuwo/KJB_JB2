@@ -87,6 +87,7 @@ flowchart TB
   click Milcah href "../milcah" "about Milcah" _self
   click Iscah href "../iscah" "about Iscah" _self
   click Lot href "../lot" "about Lot" _self
+  click Moab href "../moab" "about Moab" _self
 
   classDef male fill:#DCE8F2,stroke:#4D6F8A,stroke-width:2px,color:#1F2933;
   classDef female fill:#F2E1DF,stroke:#98615D,stroke-width:2px,color:#1F2933;
