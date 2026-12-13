@@ -40,7 +40,7 @@ THE DESTRUCTION OF SODOM AND GOMORRAH
 1. come, let us make our father drink wine, and we will like with him, that we may preserve seed of our father.
 1. And they made their father drink wine that night: and the firstborn went in, and lay with her father; and he perceived not when she lay down, nor when she arose.
 1. And it came to pass on the morrow, that the firstborn said unto the younger, Behold, I lay yesternight with my father: let us make him drink wine this night also; and go thou in, *and* lie with him, that we may preserve seed of our father.
-1.
+1. And they made their father drunk wine that night also: and the younger arose, and lay with him; and he perceived not when she lay down, nor when she arose.
 1.
 1.
 1.
