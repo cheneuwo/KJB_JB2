@@ -30,7 +30,7 @@ THE DESTRUCTION OF SODOM AND GOMORRAH
 1. Haste thee, escape thither; for I cannot do any thing till thou be come thither. Therefore the name of the city was called [Zo'ar](wiki:Zoara).
 1. The sun was risen upon the earth when {ref}`Lot<WHO_Lot>` entered into [Zo'ar](wiki:Zoara).
 1. Then the {span .divine-name}`LORD` rained upon [Sodom](wiki:Sodom_and_Gomorrah) and upon [Gomorrah](wiki:Sodom_and_Gomorrah) brimstone and fire from the {span .divine-name}`LORD` out of heaven;
-1.
+1. and he overthrew those cities, and all the plain, and all the inhabitants of the cities, and that which grew upon the ground.
 1.
 1.
 1.
