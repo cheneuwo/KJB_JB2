@@ -38,7 +38,7 @@ THE DESTRUCTION OF SODOM AND GOMORRAH
 1. And {ref}`Lot<WHO_Lot>` went up out of [Zo'ar](wiki:Zoara), and dwelt in the mountain, and his two daughters with him; for he feared to dwell in [Zo'ar](wiki:Zoara): and he dwelt in a cave, he and his two daughters.
 1. And the firstborn said unto the younger, Our father *is* old, and *there is* not a man in the earth to come in unto us after the manner of all the earth:
 1. come, let us make our father drink wine, and we will like with him, that we may preserve seed of our father.
-1.
+1. And they made their father drink wine that night: and the firstborn went in, and lay with her father; and he perceived not when she lay down, nor when she arose.
 1.
 1.
 1.
