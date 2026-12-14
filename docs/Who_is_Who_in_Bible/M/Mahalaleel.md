@@ -41,16 +41,16 @@ flowchart TB
 
   classDef male fill:#DCE8F2,stroke:#4D6F8A,stroke-width:2px,color:#1F2933;
   classDef female fill:#F2E1DF,stroke:#98615D,stroke-width:2px,color:#1F2933;
+  classDef people fill:#E8DFF5,stroke:#7A5A9E,stroke-width:2px,color:#1F2933;
+  classDef focus fill:#D9EAD3,stroke:#38761D,stroke-width:3px,color:#1F2933;
   classDef union fill:none,stroke:none;
-  classDef focus fill:#d9ead3,stroke:#38761d,stroke-width:3px,color:#222;
 
+  class Mahalaleel focus;
   class Eve female;
   class Adam,Cain,Abel,Seth,Enos,Cainan,Jared male;
   class union1 union;
-  class Mahalaleel focus;
 ```
-Based on {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`1<GENESIS_4_1>`, {ref}`2<GENESIS_4_2>`, {ref}`25<GENESIS_4_25>`, {ref}`26<GENESIS_4_26>`, {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`9<GENESIS_5_9>`, {ref}`13<GENESIS_5_13>`, and {ref}`15<GENESIS_5_15>`.
-
+Based on {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`1<GENESIS_4_1>`, {ref}`2<GENESIS_4_2>`, {ref}`25<GENESIS_4_25>`, and {ref}`26<GENESIS_4_26>`; and {ref}`5<GENESIS_5>`:{ref}`9<GENESIS_5_9>`, {ref}`12<GENESIS_5_12>`, and {ref}`15<GENESIS_5_15>`.
 
 ```{figure} ./../../../imgs/Who/M/Mahalalel_Malaleel_(titel_op_object)_Liber_Chronicarum_(serietitel),_RP-P-2016-49-7-2_(cropped).jpg
 ---
