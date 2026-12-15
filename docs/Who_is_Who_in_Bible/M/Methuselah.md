@@ -42,22 +42,23 @@ flowchart TB
   click Seth href "../seth" "about Seth" _self
   click Enos href "../enos" "about Enos" _self
   click Cainan href "../cainan" "about Ca-i'nan" _self
-  click Mahalaleel href "../Mahalaleel" "about Mahal'aleel" _self
+  click Mahalaleel href "../mahalaleel" "about Mahal'aleel" _self
   click Jared href "../jared" "about Jared" _self
-  click Enoch href "../enoch2" "about Enoch" _self
-  click Lamech href "../lamech2" "about Lamech" _self
+  click Enoch href "../enoch2" "about Enoch, son of Jared" _self
+  click Lamech href "../lamech2" "about Lamech, son of Methu'selah" _self
 
   classDef male fill:#DCE8F2,stroke:#4D6F8A,stroke-width:2px,color:#1F2933;
   classDef female fill:#F2E1DF,stroke:#98615D,stroke-width:2px,color:#1F2933;
+  classDef people fill:#E8DFF5,stroke:#7A5A9E,stroke-width:2px,color:#1F2933;
+  classDef focus fill:#D9EAD3,stroke:#38761D,stroke-width:3px,color:#1F2933;
   classDef union fill:none,stroke:none;
-  classDef focus fill:#d9ead3,stroke:#38761d,stroke-width:3px,color:#222;
 
+  class Methuselah focus;
   class Eve female;
   class Adam,Cain,Abel,Seth,Enos,Cainan,Mahalaleel,Jared,Enoch,Lamech male;
   class union1 union;
-  class Methuselah focus;
 ```
-Based on {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`1<GENESIS_4_1>`, {ref}`2<GENESIS_4_2>`, {ref}`25<GENESIS_4_25>`, {ref}`26<GENESIS_4_26>`, {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`9<GENESIS_5_9>`, {ref}`13<GENESIS_5_13>`, {ref}`15<GENESIS_5_15>`, {ref}`18<GENESIS_5_18>`, {ref}`21<GENESIS_5_21>`, and {ref}`25<GENESIS_5_25>`.
+Based on {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`1<GENESIS_4_1>`, {ref}`2<GENESIS_4_2>`, {ref}`25<GENESIS_4_25>`, and {ref}`26<GENESIS_4_26>`; and {ref}`5<GENESIS_5>`:{ref}`9<GENESIS_5_9>`, {ref}`12<GENESIS_5_12>`, {ref}`15<GENESIS_5_15>`, {ref}`18<GENESIS_5_18>`, {ref}`21<GENESIS_5_21>`, and {ref}`25<GENESIS_5_25>`.
 
 Most often recalled for his extraordinary longevity and fertility. Becoming the father of {ref}`Lamech<WHO_Lamech_son_of_Methuselah>` at {ref}`the age of 187<GENESIS_5_25>`, Methu'selah lived {ref}`another 782 years and had other sons and daughters<GENESIS_5_26>`. "{ref}`and and all the days of Methu'selah were nine hundred sixty and nine years<GENESIS_5_27>`" ({ref}`Gen<GENESIS>`. {ref}`5<GENESIS_5>`:{ref}`27<GENESIS_5_27>`), making him the longest-lived person in the Bible.
 

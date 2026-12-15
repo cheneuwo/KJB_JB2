@@ -21,7 +21,7 @@ The Genealogy of Noah
 :::
 
 ```{mermaid}
-:label: fig:Noah-lineage
+:label: fig:noah-lineage
 :class: centered-mermaid
 
 flowchart TB
@@ -40,6 +40,7 @@ flowchart TB
   Enoch --> Methuselah[Methu'selah]
   Methuselah --> Lamech[Lamech]
   Lamech --> Noah[Noah]
+
   Noah --> Shem[Shem]
   Noah --> Ham[Ham]
   Noah --> Japheth[Japheth]
@@ -51,27 +52,27 @@ flowchart TB
   click Seth href "../seth" "about Seth" _self
   click Enos href "../enos" "about Enos" _self
   click Cainan href "../cainan" "about Ca-i'nan" _self
-  click Mahalaleel href "../Mahalaleel" "about Mahal'aleel" _self
+  click Mahalaleel href "../mahalaleel" "about Mahal'aleel" _self
   click Jared href "../jared" "about Jared" _self
-  click Enoch href "../enoch2" "about Enoch" _self
+  click Enoch href "../enoch2" "about Enoch, son of Jared" _self
   click Methuselah href "../methuselah" "about Methu'selah" _self
-  click Lamech href "../lamech2" "about Lamech" _self
+  click Lamech href "../lamech2" "about Lamech, son of Methu'selah" _self
   click Shem href "../shem" "about Shem" _self
   click Ham href "../ham" "about Ham" _self
   click Japheth href "../japheth" "about Japheth" _self
 
-
   classDef male fill:#DCE8F2,stroke:#4D6F8A,stroke-width:2px,color:#1F2933;
   classDef female fill:#F2E1DF,stroke:#98615D,stroke-width:2px,color:#1F2933;
+  classDef people fill:#E8DFF5,stroke:#7A5A9E,stroke-width:2px,color:#1F2933;
+  classDef focus fill:#D9EAD3,stroke:#38761D,stroke-width:3px,color:#1F2933;
   classDef union fill:none,stroke:none;
-  classDef focus fill:#d9ead3,stroke:#38761d,stroke-width:3px,color:#222;
 
+  class Noah focus;
   class Eve female;
   class Adam,Cain,Abel,Seth,Enos,Cainan,Mahalaleel,Jared,Enoch,Methuselah,Lamech,Shem,Ham,Japheth male;
   class union1 union;
-  class Noah focus;
 ```
-Based on {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`1<GENESIS_4_1>`, {ref}`2<GENESIS_4_2>`, {ref}`25<GENESIS_4_25>`, {ref}`26<GENESIS_4_26>`, {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`9<GENESIS_5_9>`, {ref}`13<GENESIS_5_13>`, {ref}`15<GENESIS_5_15>`, {ref}`18<GENESIS_5_18>`, {ref}`21<GENESIS_5_21>`, {ref}`25<GENESIS_5_25>`, {ref}`29<GENESIS_5_29>` and {ref}`32<GENESIS_5_32>`.
+Based on {ref}`Genesis<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`1<GENESIS_4_1>`, {ref}`2<GENESIS_4_2>`, {ref}`25<GENESIS_4_25>`, and {ref}`26<GENESIS_4_26>`; and {ref}`5<GENESIS_5>`:{ref}`9<GENESIS_5_9>`, {ref}`12<GENESIS_5_12>`, {ref}`15<GENESIS_5_15>`, {ref}`18<GENESIS_5_18>`, {ref}`21<GENESIS_5_21>`, {ref}`25<GENESIS_5_25>`, {ref}`28<GENESIS_5_28>`–{ref}`29<GENESIS_5_29>`, and {ref}`32<GENESIS_5_32>`.
 
 Revered along with **{ref}`Daniel<WHO_Daniel>`** and **{ref}`Job<WHO_Job>`** as one of ancient Israel's three righteous men, Noah plays two important roles in history. First, he is virtually the second father of humankind, because all of **{ref}`Adam<WHO_Adam>`**'s other descendants were destroyed in the great Flood that covered the world more than 1,600 years after creation. In that role, he acts as a link between the fragmentary accounts of humanity's first generations and the more detailed biographies of Israel's patriarchs that follow in the book of {ref}`Genesis<INTRO_GENESIS>`. Second, he is the discoverer of viniculture, or the growing of grapes, and the first person known to make wine.
 
