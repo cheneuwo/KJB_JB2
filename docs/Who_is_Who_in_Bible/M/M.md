@@ -1,7 +1,7 @@
 (WHO_M)=
 # M
 
-- {ref}`Madai<WHO_Madai>`
+- {ref}`Ma'dai<WHO_Madai>`
 - {ref}`Magog<WHO_Magog>`
 - {ref}`Mahal'-aleel<WHO_Mahalaleel>`
 - {ref}`Mamre<WHO_Mamre>`
@@ -12,7 +12,7 @@
 - {ref}`Men'ahem<WHO_Menahem>`
 - {ref}`Meshech<WHO_Meshech>`
 - {ref}`Methu'sa-el<WHO_Methusael>`
-- {ref}`Methuselah<WHO_Methuselah>`
+- {ref}`Methu'selah<WHO_Methuselah>`
 - {ref}`Milcah<WHO_Milcah>`
-- {ref}`Mizraim<WHO_Mizraim>`
+- {ref}`Miz'ra-im<WHO_Mizraim>`
 - {ref}`Moab<WHO_Moab>`
