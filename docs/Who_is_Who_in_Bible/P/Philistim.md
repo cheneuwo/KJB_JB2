@@ -5,6 +5,7 @@
 
 (The name *Phil'istim* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`14<GENESIS_10_14>`, referring to the Philistines, a people described as coming from {ref}`Cas'luhim<WHO_Casluhim>`, among the descendants of {ref}`Noah<WHO_Noah>` through {ref}`Ham<WHO_Ham>` and {ref}`Miz'ra-im<WHO_Mizraim>`.)
 
+
 :::{div}
 :class: lineage-title
 
