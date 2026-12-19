@@ -31,7 +31,7 @@ HAGAR AND ISHMAEL SENT AWAY
 1. And God heard the voice of the lad; and the angel of God called to {ref}`Hagar<WHO_Hagar>` out of heaven, and said unto her, What aileth thee, {ref}`Hagar<WHO_Hagar>`? fear not; for God hath heard the voice of the lad where he *is*.
 1. Arise, lift up the lad, and hold him in thine hand, for I will make him a great nation.
 1. And God opened her eyes, and she saw a well of water; and she went, and filled the bottle with water, and gave the lad drink.
-1. And God was with the lad; and hegrew, and dwelt in the wilderness, and became an archer.
+1. And God was with the lad; and he grew, and dwelt in the wilderness, and became an archer.
 1. And he dwelt in the wilderness of [Paran](wiki:Desert_of_Paran): and his mother took him a wife out of the land of [Egypt](wiki:Biblical_Egypt).
 
 :::{div}
