@@ -7,11 +7,12 @@ ABRAHAM AND ABIMELECH
 :::
 
 1. And {ref}`Abramah<WHO_Abraham>` journeyed from thence toward the south country, and dwelt between [Kadesh](wiki:Kadesh_(biblical)) and [Shur](wiki:Shur_(Bible)), and sojourned in [Gerar](wiki:Gerar).
-1. And {ref}`Abramah<WHO_Abraham>`  said of {ref}`Sarah<WHO_Sarah>` his wife, She *is* my sister: and {ref}`Abim'elech<WHO_Abimelech>` of [Gerar](wiki:Gerar) sent, and took {ref}`Sarah<WHO_Sarah>`.
+(GENESIS_20_2)=
+2. And {ref}`Abramah<WHO_Abraham>`  said of {ref}`Sarah<WHO_Sarah>` his wife, She *is* my sister: and {ref}`Abim'elech<WHO_Abimelech>` of [Gerar](wiki:Gerar) sent, and took {ref}`Sarah<WHO_Sarah>`.
 1. But God came to {ref}`Abim'elech<WHO_Abimelech>` in a dream by night, and said to him, Behold, thou *art but* a dead man, for the woman which thou hast taken; for she *is* a man's wife.
 1. But {ref}`Abim'elech<WHO_Abimelech>` had not come near her: and he said, {span .divine-name}`LORD`, wilt thou slay also a righteous nation?
 1. Said he not unto me, She *is* my sister? and she, even she herself said, He *is* my brother: in the integrity of my heart and innocency of my hands have I done this.
-1.
+1. And God said unto him in a dream, Yea, I know that thou didst this in the integrity of thy heart; for I also withheld thee from sinning against me: therefore suffered I thee not to touch her.
 1.
 1.
 1.
