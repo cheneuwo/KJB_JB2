@@ -11,15 +11,14 @@ Abraham explicitly states this when explaining his deception to Abimelech:
 > And yet indeed she is my sister; she is the daughter of my father, but not the daughter of my mother; and she became my wife.
 {ref}`Genesis<GENESIS>` {ref}`20<GENESIS_20>`:{ref}`12<GENESIS_20_12>`
 
-### Was such a marriage permitted?
+#### Was such a marriage permitted?
 Interestingly, this type of marriage was explicitly prohibited under the Mosaic Law, which was given several generations after Abraham.
 
+{ref}`Leviticus<LEVITICUS>` {ref}`18<LEVITICUS_18>`:{ref}`9<LEVITICUS_18_9>` states:
+> The nakedness of thy sister, the daughter of thy father, or daughter of thy mother, *whether she be* born at home, or born abroad, *even* their nakedness thou shalt not uncover.
 
-{ref}`Leviticus<LEVITICUS>` {ref}`18<LEVITICUS_18>`:{ref}`9<LEVITICUS_18:9>` states:
-> The nakedness of thy sister, the daughter of thy father, or daughter of thy mother [...] even their nakedness thou shalt not uncover.
-
-Leviticus 20:17 also explicitly condemns sexual relations between half-siblings.
-
+{ref}`Leviticus<LEVITICUS>` {ref}`20<LEVITICUS_20>`:{ref}`17<LEVITICUS_20_17>` also explicitly condemns sexual relations between half-siblings:
+> And if a man shall take his sister, his father's daughter, or his mother's daughter, and see her nakedness, and she see his nakedness; it *is* a wicked thing; and they shall be cut off in the sight of their people; he shall bear his iniquity. 
 
 :::{div}
 :class: lineage-title
