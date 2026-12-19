@@ -18,9 +18,10 @@ ABRAHAM AND ABIMELECH
 1. Then {ref}`Abim'elech<WHO_Abimelech>` called {ref}`Abramah<WHO_Abraham>`, and said unto him, What hast thou done unto us? and what have I offended thee, that thou hast brought on me and on my kingdom a great sin? thou hast done deeds unto me that ought not be done.
 1. And {ref}`Abim'elech<WHO_Abimelech>` said unto {ref}`Abramah<WHO_Abraham>`, What sawest thou, that thou has done this thing?
 1. And {ref}`Abramah<WHO_Abraham>` said, Because I thought, Sure the fear of God *is* not in this place; and they will slay me for my wife's sake.
-1. And yet indeed *she* is my sister, she *is* the daughter of my father, but not the daughter of my mother; and she became my wife.
+(GENESIS_20_12)=
+12. And yet indeed *she* is my sister, she *is* the daughter of my father, but not the daughter of my mother; and she became my wife.
 1. And it came to pass, when God caused me to wander from my father's house, that I said unto her, This *is* thy kindness which thou shalt show unto me; at every place whither we shall come, say of me, He *is* my brother.
-1.
+1. And {ref}`Abim'elech<WHO_Abimelech>` took sheep, and oxen, and menservants, and womenservants, and gave *them* unto {ref}`Abramah<WHO_Abraham>`, and restored him {ref}`Sarah<WHO_Sarah>` his wife.
 1.
 1.
 1.
