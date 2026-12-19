@@ -24,5 +24,5 @@ ABRAHAM AND ABIMELECH
 1. And {ref}`Abim'elech<WHO_Abimelech>` took sheep, and oxen, and menservants, and womenservants, and gave *them* unto {ref}`Abramah<WHO_Abraham>`, and restored him {ref}`Sarah<WHO_Sarah>` his wife.
 1. And {ref}`Abim'elech<WHO_Abimelech>` said, Behold, my land *is* before thee: dwell where it pleaseth thee.
 1. And unto {ref}`Sarah<WHO_Sarah>` he said, Behold, I have given thy brother a thousand *pieces* of silver: behold, he *is* to thee a covering of the eyes, unto all that *are* with thee, and with all *other*: thus she was reproved.
-1.
+1. So {ref}`Abramah<WHO_Abraham>` prayed unto God: and God healed {ref}`Abim'elech<WHO_Abimelech>`, and his wife, and his maidservants; and they bare *children*.
 1.
