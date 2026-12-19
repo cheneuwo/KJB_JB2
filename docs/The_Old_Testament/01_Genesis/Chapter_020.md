@@ -14,7 +14,7 @@ ABRAHAM AND ABIMELECH
 1. Said he not unto me, She *is* my sister? and she, even she herself said, He *is* my brother: in the integrity of my heart and innocency of my hands have I done this.
 1. And God said unto him in a dream, Yea, I know that thou didst this in the integrity of thy heart; for I also withheld thee from sinning against me: therefore suffered I thee not to touch her.
 1. Now therefore restore the man *his* wife; for he *is* a prophet, and he shall pray for thee, and thou shalt live: and if thou restore *her* now, know thou that thou shalt surely die, thou, and all that *are* thine.
-1.
+1. Therefore {ref}`Abim'elech<WHO_Abimelech>` rose early in the morning, and called all his servants, and told all these things in their ears: and the men were sore afraid.
 1.
 1.
 1.
