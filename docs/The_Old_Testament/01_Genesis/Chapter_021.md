@@ -11,7 +11,7 @@ THE BIRTH OF ISAAC
 1. And {ref}`Abraham<WHO_Abraham>` called the name of his son that was born unto him, who {ref}`Sarah<WHO_Sarah>` bared to him, {ref}`Isaac<WHO_Isaac>`.
 1. And {ref}`Abraham<WHO_Abraham>` circumcised his son {ref}`Isaac<WHO_Isaac>` being eight days old, as God had commanded him.
 1. And {ref}`Abraham<WHO_Abraham>` was a hundred years old, when his son {ref}`Isaac<WHO_Isaac>` was born unto him.
-1. And {red}`Sarah<WHO_Sarah>` said, God hath made me to laugh, *so that* all that hear will laugh with me.
+1. And {ref}`Sarah<WHO_Sarah>` said, God hath made me to laugh, *so that* all that hear will laugh with me.
 1. And she said, Who would have said unto {ref}`Abraham<WHO_Abraham>`, that {ref}`Sarah<WHO_Sarah>` should have given children suck? for I have borned *him* a son in his old age.
 
 :::{div}
@@ -19,7 +19,7 @@ THE BIRTH OF ISAAC
 HAGAR AND ISHMAEL SENT AWAY
 :::
 
-8.
+8. And the child grew, and was weaned: and {ref}`Abraham<WHO_Abraham>` made a great feast the *same* day that Isaac was weaned.
 1.
 1.
 1.
