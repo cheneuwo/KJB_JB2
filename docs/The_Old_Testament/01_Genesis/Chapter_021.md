@@ -29,7 +29,7 @@ HAGAR AND ISHMAEL SENT AWAY
 1. And the water was spent in the bottle, and she cast the child under one of the shrubs.
 1. And she went, and sat her down over against *him* a good way off, as it were a bowshot: for she said, Let me not see the death of the child. And she sat over against *him*, and lifted up her voice, and wept.
 1. And God heard the voice of the lad; and the angel of God called to {ref}`Hagar<WHO_Hagar>` out of heaven, and said unto her, What aileth thee, {ref}`Hagar<WHO_Hagar>`? fear not; for God hath heard the voice of the lad where he *is*.
-1.
+1. Arise, lift up the lad, and hold him in thine hand, for I will make him a great nation.
 1.
 1.
 1.
