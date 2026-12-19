@@ -17,8 +17,8 @@ ABRAHAM AND ABIMELECH
 1. Therefore {ref}`Abim'elech<WHO_Abimelech>` rose early in the morning, and called all his servants, and told all these things in their ears: and the men were sore afraid.
 1. Then {ref}`Abim'elech<WHO_Abimelech>` called {ref}`Abramah<WHO_Abraham>`, and said unto him, What hast thou done unto us? and what have I offended thee, that thou hast brought on me and on my kingdom a great sin? thou hast done deeds unto me that ought not be done.
 1. And {ref}`Abim'elech<WHO_Abimelech>` said unto {ref}`Abramah<WHO_Abraham>`, What sawest thou, that thou has done this thing?
-1.
-1.
+1. And {ref}`Abramah<WHO_Abraham>` said, Because I thought, Sure the fear of God *is* not in this place; and they will slay me for my wife's sake.
+1. And yet indeed *she* is my sister, she *is* the daughter of my father, but not the daughter of my mother; and she became my wife.
 1.
 1.
 1.
