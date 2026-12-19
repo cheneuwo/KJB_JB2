@@ -6,7 +6,7 @@
 THE BIRTH OF ISAAC
 :::
 
-1.
+1. And the {span .divine-name}`LORD` visited {ref}`Sarah<WHO_Sarah>` as he had said, and the {span .divine-name}`LORD` did unto {ref}`Sarah<WHO_Sarah>` as he had spoken.
 1.
 1.
 1.
