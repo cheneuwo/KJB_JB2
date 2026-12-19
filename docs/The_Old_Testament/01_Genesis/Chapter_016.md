@@ -22,7 +22,8 @@ Hagar and Ishmael
 1. And he will be a wild man; his hand *will be* against every man, and every man's hand against him; and he shall dwell in the presence of all his brethren.
 1. And she called the name of the {span .divine-name}`LORD` that spake unto her, Thou God seest me: for she said, Have I also here looked after him that seeth me?
 1. Wherefore the well was called [Beer-la'-hai-roi](wiki:El_Roi): behold, *it is* between [Kadesh](wiki:Kadesh_(biblical)) and [Bered](https://en.wikipedia.org/wiki/List_of_minor_biblical_places).
-1. And {ref}`Hagar<WHO_Hagar>` bare {ref}`Abram<WHO_Abram>` a son: and {ref}`Abram<WHO_Abram>` called his son's name, which {ref}`Hagar<WHO_Hagar>` bare, {ref}`Ish'ma-el<WHO_Ishmael>`.
+(GENESIS_16_15)=
+15. And {ref}`Hagar<WHO_Hagar>` bare {ref}`Abram<WHO_Abram>` a son: and {ref}`Abram<WHO_Abram>` called his son's name, which {ref}`Hagar<WHO_Hagar>` bare, {ref}`Ish'ma-el<WHO_Ishmael>`.
 1. And {ref}`Abram<WHO_Abram>` *was* fourscore and six years old, when {ref}`Hagar<WHO_Hagar>` bare {ref}`Ish'ma-el<WHO_Ishmael>` to {ref}`Abram<WHO_Abram>`.
 
 

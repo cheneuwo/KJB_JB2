@@ -40,4 +40,4 @@ flowchart TB
   class union1,union2 union;
   class Hagar focus;
 ```
-Based on {ref}`Genesis<GENESIS>` {ref}`16<GENESIS_16>`:{ref}`1<GENESIS_16_1>`, 15, and {ref}`Genesis<GENESIS>` {ref}`17<GENESIS_17>`:{ref}`5<GENESIS_17_5>`, {ref}`15<GENESIS_17_15>`, {ref}`19<GENESIS_17_19>`.
+Based on {ref}`Genesis<GENESIS>` {ref}`16<GENESIS_16>`:{ref}`1<GENESIS_16_1>`, {ref}`15<GENESIS_16_15>`, and {ref}`Genesis<GENESIS>` {ref}`17<GENESIS_17>`:{ref}`5<GENESIS_17_5>`, {ref}`15<GENESIS_17_15>`, {ref}`19<GENESIS_17_19>`.
