@@ -26,7 +26,7 @@ HAGAR AND ISHMAEL SENT AWAY
 1. And God said unto {ref}`Abraham<WHO_Abraham>`, Let it not be grievous in thy sight because of the lad, and because of thy bondwoman; in all that {ref}`Sarah<WHO_Sarah>` hath said unto thee, hearken unto her voice, for in {ref}`Isaac<WHO_Isaac>` shall thy seed be called.
 1. And also the son of the bondwoman will I make a nation, because he *is* thy seed.
 1. And {ref}`Abraham<WHO_Abraham>` rose up early in the morning, and took bread, and a bottle of water, and gave *it* unto {ref}`Hagar<WHO_Hagar>`, putting *it* on her shoulder, and the child, and sent her away: and she is departed, and wandered in the wilderness of [Beer-sheba](wiki:Beersheba).
-1.
+1. And the water was spent in the bottle, and she cast the child under one of the shrubs.
 1.
 1.
 1.
