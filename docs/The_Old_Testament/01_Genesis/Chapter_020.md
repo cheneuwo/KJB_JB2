@@ -8,7 +8,7 @@ ABRAHAM AND ABIMELECH
 
 1. And {ref}`Abramah<WHO_Abraham>` journeyed from thence toward the south country, and dwelt between [Kadesh](wiki:Kadesh_(biblical)) and [Shur](wiki:Shur_(Bible)), and sojourned in [Gerar](wiki:Gerar).
 1. And {ref}`Abramah<WHO_Abraham>`  said of {ref}`Sarah<WHO_Sarah>` his wife, She *is* my sister: and {ref}`Abim'elech<WHO_Abimelech>` of [Gerar](wiki:Gerar) sent, and took {ref}`Sarah<WHO_Sarah>`.
-1.
+1. But God came to {ref}`Abim'elech<WHO_Abimelech>` in a dream by night, and said to him, Behold, thou *art but* a dead man, for the woman which thou hast taken; for she *is* a man's wife.
 1.
 1.
 1.
