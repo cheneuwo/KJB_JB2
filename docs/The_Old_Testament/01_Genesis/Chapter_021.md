@@ -22,7 +22,7 @@ HAGAR AND ISHMAEL SENT AWAY
 8. And the child grew, and was weaned: and {ref}`Abraham<WHO_Abraham>` made a great feast the *same* day that Isaac was weaned.
 1. And {ref}`Sarah<WHO_Sarah>` saw the son of {ref}`Hagar<WHO_Hagar>` the Egyptian, which she had borned unto {ref}`Abraham<WHO_Abraham>`, mocking.
 1. Wherefore she said unto {ref}`Abraham<WHO_Abraham>`, Cast out this bondwoman and her son: for the son of his bondwoman shall not be heir with my son, *even* with {ref}`Isaac<WHO_Isaac>`.
-1.
+1. And the thing was very grievous in {ref}`Abraham<WHO_Abraham>`'s sight because of his son.
 1.
 1.
 1.
