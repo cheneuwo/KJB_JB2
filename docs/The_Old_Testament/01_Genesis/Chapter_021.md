@@ -7,7 +7,7 @@ THE BIRTH OF ISAAC
 :::
 
 1. And the {span .divine-name}`LORD` visited {ref}`Sarah<WHO_Sarah>` as he had said, and the {span .divine-name}`LORD` did unto {ref}`Sarah<WHO_Sarah>` as he had spoken.
-1.
+1. For {ref}`Sarah<WHO_Sarah>` conceived, and bare {ref}`Abraham<WHO_Abraham>` a son in his old age, at the set time of which God has spoken to him.
 1.
 1.
 1.
