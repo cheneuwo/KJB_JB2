@@ -23,7 +23,7 @@ HAGAR AND ISHMAEL SENT AWAY
 1. And {ref}`Sarah<WHO_Sarah>` saw the son of {ref}`Hagar<WHO_Hagar>` the Egyptian, which she had borned unto {ref}`Abraham<WHO_Abraham>`, mocking.
 1. Wherefore she said unto {ref}`Abraham<WHO_Abraham>`, Cast out this bondwoman and her son: for the son of his bondwoman shall not be heir with my son, *even* with {ref}`Isaac<WHO_Isaac>`.
 1. And the thing was very grievous in {ref}`Abraham<WHO_Abraham>`'s sight because of his son.
-1.
+1. And God said unto {ref}`Abraham<WHO_Abraham>`, Let it not be grievous in thy sight because of the lad, and because of thy bondwoman; in all that {ref}`Sarah<WHO_Sarah>` hath said unto thee, hearken unto her voice, for in {ref}`Isaac<WHO_Isaac>` shall thy seed be called.
 1.
 1.
 1.
