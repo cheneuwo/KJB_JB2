@@ -10,7 +10,7 @@ The Genealogy of Lot
 :::
 
 ```{mermaid}
-:label: fig:Lot-lineage
+:label: fig:Benammi-lineage
 :class: centered-mermaid
 
 flowchart TB

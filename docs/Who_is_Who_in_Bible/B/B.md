@@ -1,6 +1,6 @@
 (WHO_B)=
 # B
 
-- {ref}`Ben-am'mi<WHO_Beenammi>`
+- {ref}`Ben-am'mi<WHO_Benammi>`
 - {ref}`Bera<WHO_Bera>`
 - {ref}`Birsha<WHO_Birsha>`
