@@ -506,6 +506,7 @@ project:
           children:
             - file: docs/Who_is_Who_in_Bible/A/Abel.md
             - file: docs/Who_is_Who_in_Bible/A/Abimael.md
+            - file: docs/Who_is_Who_in_Bible/A/Abimelech.md
             - file: docs/Who_is_Who_in_Bible/A/Abraham.md
             - file: docs/Who_is_Who_in_Bible/A/Abram.md
             - file: docs/Who_is_Who_in_Bible/A/Adah.md

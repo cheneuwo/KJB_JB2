@@ -3,6 +3,7 @@
 
 - {ref}`Abel<WHO_Abel>`
 - {ref}`Abim'a-el<WHO_Abimael>`
+- {ref}`Abim'elech<WHO_Abimelech>`
 - {ref}`Abraham<WHO_Abraham>`
 - {ref}`Abram<WHO_Abram>`
 - {ref}`Adah<WHO_Adah>`
