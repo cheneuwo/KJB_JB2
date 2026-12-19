@@ -1,0 +1,4 @@
+(LEVITICUS_20)=
+# CHAPTER 20
+
+1. 

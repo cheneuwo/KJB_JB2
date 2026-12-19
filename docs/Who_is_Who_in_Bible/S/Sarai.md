@@ -7,6 +7,19 @@
 
 According to {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_20>`:{ref}`12<GENESIS_20_12>`, Sarai is both {ref}`Abraham<WHO_Abraham>`'s paternal half-sister and his wife.
 
+Abraham explicitly states this when explaining his deception to Abimelech:
+> And yet indeed she is my sister; she is the daughter of my father, but not the daughter of my mother; and she became my wife.
+{ref}`Genesis<GENESIS>` {ref}`20<GENESIS_20>`:{ref}`12<GENESIS_20_12>`
+
+### Was such a marriage permitted?
+Interestingly, this type of marriage was explicitly prohibited under the Mosaic Law, which was given several generations after Abraham.
+
+Leviticus 18:9 states:
+> The nakedness of thy sister, the daughter of thy father, or daughter of thy mother [...] even their nakedness thou shalt not uncover.
+
+Leviticus 20:17 also explicitly condemns sexual relations between half-siblings.
+
+
 :::{div}
 :class: lineage-title
 

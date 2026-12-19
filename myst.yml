@@ -86,6 +86,8 @@ project:
         - file: docs/The_Old_Testament/03_Leviticus/Leviticus.md
           children:
             - file: docs/The_Old_Testament/03_Leviticus/Chapter_001.md
+            - file: docs/The_Old_Testament/03_Leviticus/Chapter_018.md
+            - file: docs/The_Old_Testament/03_Leviticus/Chapter_020.md
         - file: docs/The_Old_Testament/04_Numbers/Numbers.md
           children:
             - file: docs/The_Old_Testament/04_Numbers/Chapter_001.md
