@@ -14,7 +14,8 @@ Abraham explicitly states this when explaining his deception to Abimelech:
 ### Was such a marriage permitted?
 Interestingly, this type of marriage was explicitly prohibited under the Mosaic Law, which was given several generations after Abraham.
 
-Leviticus 18:9 states:
+
+{ref}`Leviticus<LEVITICUS>` {ref}`18<LEVITICUS_18>`:{ref}`9<LEVITICUS_18:9>` states:
 > The nakedness of thy sister, the daughter of thy father, or daughter of thy mother [...] even their nakedness thou shalt not uncover.
 
 Leviticus 20:17 also explicitly condemns sexual relations between half-siblings.
