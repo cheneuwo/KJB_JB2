@@ -10,7 +10,7 @@ THE BIRTH OF ISAAC
 1. For {ref}`Sarah<WHO_Sarah>` conceived, and bare {ref}`Abraham<WHO_Abraham>` a son in his old age, at the set time of which God has spoken to him.
 1. And {ref}`Abraham<WHO_Abraham>` called the name of his son that was born unto him, who {ref}`Sarah<WHO_Sarah>` bared to him, {ref}`Isaac<WHO_Isaac>`.
 1. And {ref}`Abraham<WHO_Abraham>` circumcised his son {ref}`Isaac<WHO_Isaac>` being eight days old, as God had commanded him.
-1.
+1. And {ref}`Abraham<WHO_Abraham>` was a hundred years old, when his son {ref}`Isaac<WHO_Isaac>` was born unto him.
 1.
 1.
 
