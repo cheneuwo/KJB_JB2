@@ -27,7 +27,7 @@ HAGAR AND ISHMAEL SENT AWAY
 1. And also the son of the bondwoman will I make a nation, because he *is* thy seed.
 1. And {ref}`Abraham<WHO_Abraham>` rose up early in the morning, and took bread, and a bottle of water, and gave *it* unto {ref}`Hagar<WHO_Hagar>`, putting *it* on her shoulder, and the child, and sent her away: and she is departed, and wandered in the wilderness of [Beer-sheba](wiki:Beersheba).
 1. And the water was spent in the bottle, and she cast the child under one of the shrubs.
-1.
+1. And she went, and sat her down over against *him* a good way off, as it were a bowshot: for she said, Let me not see the death of the child. And she sat over against *him*, and lifted up her voice, and wept.
 1.
 1.
 1.
