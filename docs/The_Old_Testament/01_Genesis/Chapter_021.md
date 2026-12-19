@@ -1,2 +1,7 @@
 (GENESIS_21)=
-# CHAPTER 21
+# CHAPTER TWENTY-ONE
+
+:::{div}
+:class: paragraph-title
+THE BIRTH OF ISAAC
+:::
