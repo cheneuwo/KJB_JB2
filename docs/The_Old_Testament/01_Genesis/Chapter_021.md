@@ -51,5 +51,5 @@ THE COVENANT BETWEEN ABRAHAM AND ABIMELECH
 1. And he said, For *these* seven ewe lambs shalt thou take to my hand, that they may be a witness unto me, that I have digged this well.
 1. Wherefore he called that place [Beer-sheba](wiki:Beersheba); because there they sware both of them.
 1. Thus they made a covenant at [Beer-sheba](wiki:Beersheba): then {ref}`Abim'elech<WHO_Abimelech>` rose up, and {ref}`Phichol<WHO_Phichol>` the chief captain of his host, and they returned into the land of the [Philistines](wiki:Philistines).
-1.
+1. And *{ref}`Abraham<WHO_Abraham>`* planted a grove in [Beer-sheba](wiki:Beersheba), and called there on the name of the {span .divine-name}`LORD`, the everlasting God.
 1.
