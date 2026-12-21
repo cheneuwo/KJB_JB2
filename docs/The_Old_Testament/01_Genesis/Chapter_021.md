@@ -42,7 +42,7 @@ THE COVENANT BETWEEN ABRAHAM AND ABIMELECH
 (GENESIS_21_22)=
 22. And it cme to pass at that time, that {ref}`Abim'elech<WHO_Abimelech>` and {ref}`Phichol<WHO_Phichol>` the chief captain of his host spake unto {ref}`Abraham<WHO_Abraham>`, saying, God *is* with thee in all that thou doest:
 1. now therefore swear unto me here by God, that thou wilt not deal falsely with me, nor with my son, now with my son's son: *but* according to the kindness that I have done unto thee, thou shalt do unto me, and to the land wherein thou hast sojourned.
-1.
+1. And {ref}`Abraham<WHO_Abraham>` said, I will swear.
 1.
 1.
 1.
