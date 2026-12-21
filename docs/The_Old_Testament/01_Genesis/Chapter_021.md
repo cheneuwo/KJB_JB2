@@ -44,7 +44,7 @@ THE COVENANT BETWEEN ABRAHAM AND ABIMELECH
 1. now therefore swear unto me here by God, that thou wilt not deal falsely with me, nor with my son, now with my son's son: *but* according to the kindness that I have done unto thee, thou shalt do unto me, and to the land wherein thou hast sojourned.
 1. And {ref}`Abraham<WHO_Abraham>` said, I will swear.
 1. And {ref}`Abraham<WHO_Abraham>` reproved {ref}`Abim'elech<WHO_Abimelech>` because of a well of water, which {ref}`Abim'elech<WHO_Abimelech>`'s servants had violently taken away.
-1.
+1. And {ref}`Abim'elech<WHO_Abimelech>` said, I wot not who hath done this thing: neither didst thou tell me, neither yet heard I *of it*, but today.
 1.
 1.
 1.
