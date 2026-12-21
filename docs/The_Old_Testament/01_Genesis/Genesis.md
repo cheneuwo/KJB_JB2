@@ -29,3 +29,4 @@ genesis
 - {ref}`Chaper 19<GENESIS_19>`
 - {ref}`Chaper 20<GENESIS_20>`
 - {ref}`Chaper 21<GENESIS_21>`
+- {ref}`Chaper 22<GENESIS_22>`
