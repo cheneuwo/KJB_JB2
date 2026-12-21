@@ -39,7 +39,8 @@ HAGAR AND ISHMAEL SENT AWAY
 THE COVENANT BETWEEN ABRAHAM AND ABIMELECH
 :::
 
-22.
+(GENESIS_21_22)=
+22. And it cme to pass at that time, that {ref}`Abim'elech<WHO_Abimelech>` and {ref}`Phichol<WHO_Phichol>` the chief captain of his host spake unto {ref}`Abraham<WHO_Abraham>`, saying, God *is* with thee in all that thou doest:
 1.
 1.
 1.

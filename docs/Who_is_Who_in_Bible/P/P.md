@@ -5,6 +5,7 @@
 - {ref}`Paul<WHO_Paul>`
 - {ref}`Peleg<WHO_Peleg>`
 - {ref}`Peter<WHO_Peter>`
+- {ref}`Phichol<WHO_Phichol>`
 - {ref}`Philip<WHO_Philip>`
 - {ref}`Phil'istim<WHO_Philistim>`
 - {ref}`Phut<WHO_Phut>`
