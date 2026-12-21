@@ -46,7 +46,7 @@ THE COVENANT BETWEEN ABRAHAM AND ABIMELECH
 1. And {ref}`Abraham<WHO_Abraham>` reproved {ref}`Abim'elech<WHO_Abimelech>` because of a well of water, which {ref}`Abim'elech<WHO_Abimelech>`'s servants had violently taken away.
 1. And {ref}`Abim'elech<WHO_Abimelech>` said, I wot not who hath done this thing: neither didst thou tell me, neither yet heard I *of it*, but today.
 1. And {ref}`Abraham<WHO_Abraham>` took sheep and oxen, and gave them unto {ref}`Abim'elech<WHO_Abimelech>`; and both of them made a covenant.
-1.
+1. And {ref}`Abraham<WHO_Abraham>` set seven ewe lambs of the flock by themselves.
 1.
 1.
 1.
