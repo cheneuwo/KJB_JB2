@@ -48,7 +48,7 @@ THE COVENANT BETWEEN ABRAHAM AND ABIMELECH
 1. And {ref}`Abraham<WHO_Abraham>` took sheep and oxen, and gave them unto {ref}`Abim'elech<WHO_Abimelech>`; and both of them made a covenant.
 1. And {ref}`Abraham<WHO_Abraham>` set seven ewe lambs of the flock by themselves.
 1. And {ref}`Abim'elech<WHO_Abimelech>` said unto {ref}`Abraham<WHO_Abraham>`, What *mean* these seven ewe lambs which thou hast set by themselves?
-1.
+1. And he said, For *these* seven ewe lambs shalt thou take to my hand, that they may be a witness unto me, that I have digged this well.
 1.
 1.
 1.
