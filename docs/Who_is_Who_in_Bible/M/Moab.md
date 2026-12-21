@@ -6,11 +6,11 @@
 :::{div}
 :class: lineage-title
 
-The Genealogy of Lot
+The Genealogy of Moab
 :::
 
 ```{mermaid}
-:label: fig:Lot-lineage
+:label: fig:Moab-lineage
 :class: centered-mermaid
 
 flowchart TB
