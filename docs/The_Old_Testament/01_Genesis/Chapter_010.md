@@ -3,7 +3,7 @@
 
 :::{div}
 :class: paragraph-title
-THE DESCENDENTS OF THE SONS OF NOAH
+THE DESCENDANTS OF THE SONS OF NOAH
 :::
 
 (GENESIS_10_1)=
@@ -17,21 +17,21 @@ THE DESCENDENTS OF THE SONS OF NOAH
 (GENESIS_10_5)=
 5. By these were the isles of the [Gentiles](https://en.wikipedia.org/wiki/Gentile) divided in their lands; every one after his tongue, after their families, in their nations.
 (GENESIS_10_6)=
-6. And the sons of {ref}`Ham<WHO_Ham>`; {ref}`Cush<WHO_Cush>`, and {ref}`Miz'raim<WHO_Mizraim>`, and {ref}`Phut<WHO_Phut>`, and {ref}`Canaan<WHO_Canaan>`.
+6. And the sons of {ref}`Ham<WHO_Ham>`; {ref}`Cush<WHO_Cush>`, and {ref}`Miz'ra-im<WHO_Mizraim>`, and {ref}`Phut<WHO_Phut>`, and {ref}`Canaan<WHO_Canaan>`.
 (GENESIS_10_7)=
-7. And the sons of {ref}`Cush<WHO_Cush>`; {ref}`Seba<WHO_Seba>`, and {ref}`Hav'ilah<WHO_Havilah>`, and {ref}`Sabtah<WHO_Sabtah>`, and {ref}`Ra'amah<WHO_Raamah>` and {ref}`Sab'techa<WHO_Sabtecha>`: and the sons of {ref}`Ra'amah<WHO_Raamah>`; {ref}`Sheba<WHO_Sheba>`, and {ref}`Dedan<WHO_Dedan>`.
+7. And the sons of {ref}`Cush<WHO_Cush>`; {ref}`Seba<WHO_Seba>`, and {ref}`Hav'ilah<WHO_Havilah>`, and {ref}`Sabtah<WHO_Sabtah>`, and {ref}`Ra'amah<WHO_Raamah>`, and {ref}`Sab'techa<WHO_Sabtecha>`: and the sons of {ref}`Ra'amah<WHO_Raamah>`; {ref}`Sheba<WHO_Sheba>`, and {ref}`Dedan<WHO_Dedan>`.
 (GENESIS_10_8)=
 8. And {ref}`Cush<WHO_Cush>` begat {ref}`Nimrod<WHO_Nimrod>`: he began to be a mighty one in the earth.
 (GENESIS_10_9)=
 9. He was a mighty hunter before the {span .divine-name}`LORD`: wherefore it is said, Even as {ref}`Nimrod<WHO_Nimrod>` the mighty hunter before the {span .divine-name}`LORD`.
 1. And the beginning of his kingdom was [Babel](https://en.wikipedia.org/wiki/Babylon), and [Erech](https://en.wikipedia.org/wiki/Uruk), and [Accad](https://en.wikipedia.org/wiki/Akkad_(city)), and [Calneh](https://en.wikipedia.org/wiki/Calneh), in the [land of Shinar](https://en.wikipedia.org/wiki/Shinar).
 (GENESIS_10_11)=
-11. Out of that land went forth {ref}`Asshur<WHO_Asshur>`, and builded [Nin'eveh](https://en.wikipedia.org/wiki/Nineveh), and the city [Reho'both](https://en.wikipedia.org/wiki/Rehoboth_(Bible)), and [Calah](https://en.wikipedia.org/wiki/Nimrud).
+11. Out of that land went forth {ref}`Asshur<WHO_Asshur>`, and builded [Nin'eveh](https://en.wikipedia.org/wiki/Nineveh), and the city [Reho'both](https://en.wikipedia.org/wiki/Rehoboth_(Bible)), and [Calah](https://en.wikipedia.org/wiki/Nimrud),
 1. and [Resen](https://en.wikipedia.org/wiki/Resen_(Bible)) between [Nin'eveh](https://en.wikipedia.org/wiki/Nineveh) and [Calah](https://en.wikipedia.org/wiki/Nimrud): the same *is* a great city.
 (GENESIS_10_13)=
 13. And {ref}`Miz'raim<WHO_Mizraim>` begat {ref}`Ludim<WHO_Ludim>`, and {ref}`An'amim<WHO_Anamim>`, and {ref}`Le'habim<WHO_Lehabim>`, and {ref}`Naph'tuhim<WHO_Naphtuhim>`,
 (GENESIS_10_14)=
-14. and {ref}`Path'rusim<WHO_Pathrusim>`, and {ref}`Cas'luhim<WHO_Casluhim>`, (out of whom came {ref}`Philistim<WHO_Philistim>`,) and {ref}`Caph'torim<WHO_Caphtorim>`.
+14. and {ref}`Path'rusim<WHO_Pathrusim>`, and {ref}`Cas'luhim<WHO_Casluhim>`, (out of whom came {ref}`Phil'istim<WHO_Philistim>`,) and {ref}`Caph'torim<WHO_Caphtorim>`.
 (GENESIS_10_15)=
 15. And {ref}`Canaan<WHO_Canaan>` begat {ref}`Sidon<WHO_Sidon>` his firstborn, and {ref}`Heth<WHO_Heth>`,
 (GENESIS_10_16)=
@@ -40,7 +40,7 @@ THE DESCENDENTS OF THE SONS OF NOAH
 17. and the [Hivite](https://en.wikipedia.org/wiki/Hivites), and the [Arkite](https://en.wikipedia.org/wiki/Arqa), and the [Sinite](https://en.wikipedia.org/wiki/List_of_minor_biblical_tribes#Sinites),
 (GENESIS_10_18)=
 18. and the [Ar'vadite](https://en.wikipedia.org/wiki/List_of_minor_biblical_tribes#Arvadites), and the [Zem'arite](https://en.wikipedia.org/wiki/List_of_minor_biblical_tribes#Zemarites), and the [Ha'mathite](https://en.wikipedia.org/wiki/List_of_minor_biblical_tribes#Hamathites): and afterward were the families of the [Canaanites](https://en.wikipedia.org/wiki/Canaan#Canaanites) spread abroad.
-1. And the border of the [Canaanites](https://en.wikipedia.org/wiki/Canaan#Canaanites) was from {ref}`Sidon<WHO_Sidon>`, as thou comest to [Gerar](https://en.wikipedia.org/wiki/Gerar), unto [Gaza](https://en.wikipedia.org/wiki/History_of_Gaza); as thou goest unto [Sodom](https://en.wikipedia.org/wiki/Sodom_and_Gomorrah) and [Gomorrah](https://en.wikipedia.org/wiki/Sodom_and_Gomorrah), and [Admah](https://en.wikipedia.org/wiki/Admah), and [Zebo'im](https://en.wikipedia.org/wiki/Zeboim_(Hebrew_Bible)), even unto [Lasha](https://en.wikipedia.org/wiki/Lasha).
+1. And the border of the [Canaanites](https://en.wikipedia.org/wiki/Canaan#Canaanites) was from {ref}`Sidon<WHO_Sidon>`, as thou comest to [Gerar](https://en.wikipedia.org/wiki/Gerar), unto [Gaza](https://en.wikipedia.org/wiki/History_of_Gaza); as thou goest unto [Sodom](https://en.wikipedia.org/wiki/Sodom_and_Gomorrah), and [Gomorrah](https://en.wikipedia.org/wiki/Sodom_and_Gomorrah), and [Admah](https://en.wikipedia.org/wiki/Admah), and [Zebo'im](https://en.wikipedia.org/wiki/Zeboim_(Hebrew_Bible)), even unto [Lasha](https://en.wikipedia.org/wiki/Lasha).
 (GENESIS_10_20)=
 20. These *are* the sons of {ref}`Ham<WHO_Ham>`, after their families, after their tongues, in their countries, *and* in their nations.
 (GENESIS_10_21)=
@@ -75,7 +75,7 @@ Madai--Medes:
 ---
 name: Servant with bowls
 ---
-"Relief Fragment: Attendant with Bowls , 1943.1066,” Harvard Art Museums collections online, https://hvrd.art/o/291168. Accessed on October 30, 2025.
+"Relief Fragment: Attendant with Bowls, 1943.1066," Harvard Art Museums collections online, https://hvrd.art/o/291168. Accessed on October 30, 2025.
 ```
 
 Javan--Ionian Greeks

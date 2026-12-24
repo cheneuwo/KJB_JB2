@@ -13,7 +13,7 @@ THE WICKEDNESS OF MANKIND
 1. And {span .divine-name}`God` saw that the wickedness of man *was* great in the earth, and *that* every imagination of the thoughts of his heart *was* only evil continually.
 1. And it repented the {span .divine-name}`LORD` that he had made man on the earth, and it grieved him at his heart.
 (GENESIS_6_7)=
-7. And the {span .divine-name}`LORD` said, I will destroy man whom I have created from the face of the earth; both man, and beast, and the creeping things, and the fowls of the air; for it repenteth me that I have made them.
+7. And the {span .divine-name}`LORD` said, I will destroy man whom I have created from the face of the earth; both man, and beast, and the creeping thing, and the fowls of the air; for it repenteth me that I have made them.
 (GENESIS_6_8)=
 8. But {ref}`Noah<WHO_Noah>` found grace in the eyes of the {span .divine-name}`LORD`.
 

@@ -9,13 +9,13 @@
 1. And {ref}`Noah<WHO_Noah>` *was* six hundred years old when the flood of waters was upon the earth.
 1. And {ref}`Noah<WHO_Noah>` went in, and his sons, and his wife, and his sons' wives with him, into the ark, because of the waters of the flood.
 1. Of clean beasts, and of beasts that *are* not clean, and of fowls, and of every thing that creepeth upon the earth,
-1. there went in two and two unto {ref}`Noah<WHO_Noah>` into the ark; the male and the female, as God had commanded {ref}`Noah<WHO_Noah>`. 
+1. there went in two and two unto {ref}`Noah<WHO_Noah>` into the ark, the male and the female, as God had commanded {ref}`Noah<WHO_Noah>`. 
 (GENESIS_7_10)=
 10. And it came to pass after seven days, that the waters of the flood were upon the earth.
 (GENESIS_7_11)=
-11. In the six hundredth year of {ref}`Noah<WHO_Noah>`'s life; in the second month, the seventeenth day of the month, the same day were all the fountains of the great deep broken up, and the windows of heaven were opened.
+11. In the six hundredth year of {ref}`Noah<WHO_Noah>`'s life, in the second month, the seventeenth day of the month, the same day were all the fountains of the great deep broken up, and the windows of heaven were opened.
 1. And the rain was upon the earth forty days and forty nights.
-1. In the selfsame day entered {ref}`Noah<WHO_Noah>`, and {ref}`Shem<WHO_Shem>`, and {ref}`Ham<WHO_Ham>`, and {ref}`Japheth<WHO_Japheth>`, the sons of {ref}`Noah<WHO_Noah>`, and {ref}`Noah<WHO_Noah>`'s wife, and three wives of his sons with them, into the ark;
+1. In the selfsame day entered {ref}`Noah<WHO_Noah>`, and {ref}`Shem<WHO_Shem>`, and {ref}`Ham<WHO_Ham>`, and {ref}`Japheth<WHO_Japheth>`, the sons of {ref}`Noah<WHO_Noah>`, and {ref}`Noah<WHO_Noah>`'s wife, and the three wives of his sons with them, into the ark;
 1. they, and every beast after his kind, and all the cattle after their kind, and every creeping thing that creepeth upon the earth after his kind, and every fowl after his kind, every bird of every sort.
 1. And they went in unto {ref}`Noah<WHO_Noah>` into the ark, two and two of all flesh, wherein *is* the breath of life.
 1. And they that went in, went in male and female of all flesh, as God had commanded him: and the {span .divine-name}`LORD` shut him in.

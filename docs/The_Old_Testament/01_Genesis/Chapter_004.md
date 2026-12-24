@@ -18,7 +18,7 @@ CAIN AND ABEL
 (GENESIS_4_8)=
 8. And {ref}`Cain<WHO_Cain>` talked with {ref}`Abel<WHO_Abel>` his brother: and it came to pass, when they were in the field, that {ref}`Cain<WHO_Cain>` rose up against {ref}`Abel<WHO_Abel>` his brother, and slew him.
 (GENESIS_4_9)=
-9. And the {span .divine-name}`LORD` said unto {ref}`Cain<WHO_Cain>`, where *is* {ref}`Abel<WHO_Abel>` thy brother? and he said, I know not: *Am* I my brother's keeper?
+9. And the {span .divine-name}`LORD` said unto {ref}`Cain<WHO_Cain>`, Where *is* {ref}`Abel<WHO_Abel>` thy brother? and he said, I know not: *Am* I my brother's keeper?
 (GENESIS_4_10)=
 10. And he said, What hast thou done? the voice of thy brother's blood crieth unto me from the ground.
 1. And now *art* thou cursed from the earth, which hath opened her mouth to receive thy brother's blood from thy hand.
@@ -46,7 +46,7 @@ CAIN AND ABEL
 (GENESIS_4_24)=
 24. {span .quote}``If {ref}`Cain<WHO_Cain>` shall be avenged sevenfold,`` {span .quote}``truly {ref}`Lamech<WHO_Lamech>` seventy and sevenfold.``
 (GENESIS_4_25)=
-25. And {ref}`Adam<WHO_Adam>` knew his wife again; and she bare a son, and called his name {ref}`Seth<WHO_Seth>`: For God, *said she*, hath appointed me another seed instead of {ref}`Abel<WHO_Abel>`, who {ref}`Cain<WHO_Cain>` slew.
+25. And {ref}`Adam<WHO_Adam>` knew his wife again; and she bare a son, and called his name {ref}`Seth<WHO_Seth>`: For God, *said she*, hath appointed me another seed instead of {ref}`Abel<WHO_Abel>`, whom {ref}`Cain<WHO_Cain>` slew.
 (GENESIS_4_26)=
 26. And to {ref}`Seth<WHO_Seth>`, to him also there was born a son; and he called his name {ref}`Enos<WHO_Enos>`: then began men to call upon the name of the {span .divine-name}`LORD`.
 
@@ -54,7 +54,7 @@ CAIN AND ABEL
 ---
 name: Jubal_harpists
 ---
-When did man first use orchestral instrument? More than 2,500 years before Christ, according to a bas-relief excavated at Adab in Sumer. It shows a man (left) -- perhaps the conductor -- holding a leafy batom while two harpists, one with a seven-stringed harp, the other with one that has five strings, march toward the conductor, followed by a drummer and a trumpeter. The figures above them are apparently dancers. ([Image courtesy](https://upload.wikimedia.org/wikipedia/commons/1/12/Mesopotamia%2C_Periodo_proto-dinastico%2C_frammento_di_contenitore_in_clorite_con_procesisone_di_musici%2C_2700-2500_ac_ca%2C_da_bismaya.jpg), Sailko, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons. Accessed on August 30, 2025.)
+When did man first use orchestral instruments? More than 2,500 years before Christ, according to a bas-relief excavated at Adab in Sumer. It shows a man (left) -- perhaps the conductor -- holding a leafy baton while two harpists, one with a seven-stringed harp, the other with one that has five strings, march toward the conductor, followed by a drummer and a trumpeter. The figures above them are apparently dancers. ([Image courtesy](https://upload.wikimedia.org/wikipedia/commons/1/12/Mesopotamia%2C_Periodo_proto-dinastico%2C_frammento_di_contenitore_in_clorite_con_procesisone_di_musici%2C_2700-2500_ac_ca%2C_da_bismaya.jpg), Sailko, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons. Accessed on August 30, 2025.)
 ```
 
 {ref}`And his brother's name was Jubal: he was the father of all such as handle the harp and organ<GENESIS_4_21>`. -- {ref}`GENESIS<GENESIS>` {ref}`4<GENESIS_4>`:{ref}`21<GENESIS_4_21>`

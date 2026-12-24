@@ -28,7 +28,7 @@ GOD'S COVENANT WITH NOAH
 (GENESIS_9_18)=
 18. And the sons of {ref}`Noah<WHO_Noah>`, that went forth of the ark, were {ref}`Shem<WHO_Shem>`, and {ref}`Ham<WHO_Ham>`, and {ref}`Japheth<WHO_Japheth>`: and {ref}`Ham<WHO_Ham>` *is* the father of {ref}`Canaan<WHO_Canaan>`.
 (GENESIS_9_19)=
-19. These *are* the three sons of {ref}`Noah<WHO_Noah>`, and of them was the whole earth overspread.
+19. These *are* the three sons of {ref}`Noah<WHO_Noah>`: and of them was the whole earth overspread.
 (GENESIS_9_20)=
 20. And {ref}`Noah<WHO_Noah>` began *to be* an husbandman, and he planted a vineyard:
 (GENESIS_9_21)=
