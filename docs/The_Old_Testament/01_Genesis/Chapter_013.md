@@ -14,7 +14,7 @@ Abram and Lot Separate
 1. And the land was not able to bear them, that they might dwell together: for their substance was great, so that they could not dwell together.
 1. And there was a strife between the herdmen of {ref}`Abram<WHO_Abram>`'s cattle and the herdmen of {ref}`Lot<WHO_Lot>`'s cattle: and the [Canaanite](wiki:Canaan) and the [Per'izzite](wiki:Perizzites) dwelt then in the land.
 1. And {ref}`Abram<WHO_Abram>` said unto {ref}`Lot<WHO_Lot>`, Let there be no strife, I pray thee, between me and thee, and between my herdmen and thy herdmen; for we *be* brethren.
-1. *Is* not the whole land before thee? separate thyself, I pray thee, from me: if *thou wilt take* the left hand, then I will go to the right; or if *thou depart* to the right hand, then, I will go to the left.
+1. *Is* not the whole land before thee? separate thyself, I pray thee, from me: if *thou wilt take* the left hand, then I will go to the right; or if *thou depart* to the right hand, then I will go to the left.
 (GENESIS_13_10)=
 10. And {ref}`Lot<WHO_Lot>` lifted up his eyes, and beheld all the [plain of Jordan](https://en.wikipedia.org/wiki/Lot_(biblical_person)#The_plain_of_Jordan), that it *was* well watered every where, before the {span .divine-name}`LORD` destroyed [Sodom](https://en.wikipedia.org/wiki/Sodom_and_Gomorrah) and [Gomorrah](https://en.wikipedia.org/wiki/Sodom_and_Gomorrah), *even* as the garden of the {span .divine-name}`LORD`, like the land of [Egypt](wiki:Biblical_Egypt), as thou comest unto [Zo'ar](wiki:Zoara).
 1. Then {ref}`Lot<WHO_Lot>` chose him all the [plain of Jordan](https://en.wikipedia.org/wiki/Lot_(biblical_person)#The_plain_of_Jordan); and {ref}`Lot<WHO_Lot>` journeyed east: and they separated themselves the one from the other.
