@@ -16,7 +16,7 @@ ABRAHAM COMMANDED TO OFFER ISAAC
 1. and {ref}`Abraham<WHO_Abraham>` said, My son, God will provide himself a lamb for a burnt offering: so they went both of them together.
 1. And they came to the place which God had told him of; and {ref}`Abraham<WHO_Abraham>` built an altar there, and laid the wood in order, and bound {ref}`Isaac<WHO_Isaac>` his son, and laid him on the altar upon the wood.
 1. And {ref}`Abraham<WHO_Abraham>` stretched forth his hand, and took the knife to slay his son.
-1.
+1. And the angel of the {span .divine-name}`LORD` called unto him out of heaven, and said, {ref}`Abraham<WHO_Abraham>`, {ref}`Abraham<WHO_Abraham>`: and he said, Here *am* I.
 1.
 (GENESIS_22_13)=
 13.
