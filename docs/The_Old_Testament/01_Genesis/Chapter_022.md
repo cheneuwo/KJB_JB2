@@ -7,7 +7,7 @@ ABRAHAM COMMANDED TO OFFER ISAAC
 :::
 
 1. And it came to pass after these things, that God did temp {ref}`Abraham<WHO_Abraham>`, and said unto him, {ref}`Abraham<WHO_Abraham>`: and he said, Behold, *here* I am.
-1.
+1. And he said, Take now thy son, thine only *son* {ref}`Isaac<WHO_Isaac>`, whom thou lovest, and get thee into the [land of Mori'ah](wiki:Moriah); and offer him there for a burnt offering upon one of the mountains which I will tell thee of.
 1.
 1.
 1.
