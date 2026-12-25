@@ -12,7 +12,7 @@ ABRAHAM COMMANDED TO OFFER ISAAC
 1. Then on the third day {ref}`Abraham<WHO_Abraham>` lifted up his eyes, and saw the place afar off.
 1. And {ref}`Abraham<WHO_Abraham>` said unto his young men, Abide ye here with the ass; and I and the lad will go yonder and worship, and come again to you.
 1. and {ref}`Abraham<WHO_Abraham>` took the wood of the burnt offering, and laid *it* upon {ref}`Isaac<WHO_Isaac>` his son; and he took the fire in his hand, and a knife; and they went both of them together.
-1.
+1. And {ref}`Isaac<WHO_Isaac>` spake unto {ref}`Abraham<WHO_Abraham>` his father, and said, My father: and he said, Here *am* I, my son. And he said, Behold the fire and the wood: but where *is* the lamb for a burnt offering?
 1.
 1.
 1.
