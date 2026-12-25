@@ -34,7 +34,7 @@ ABRAHAM COMMANDED TO OFFER ISAAC
 22. and {ref}`Chesed<WHO_Chesed>`, and {ref}`Hazo<WHO_Hazo>`, and {ref}`Pildash<WHO_Pildash>`, and {ref}`Jidlaph<WHO_Jidlaph>`, and {ref}`Bethu'el<WHO_Bethuel>`.
 (GENESIS_22_23)=
 23. And {ref}`Bethu'el<WHO_Bethuel>` begat {ref}`Rebekah<WHO_Rebekah>`: these eight {ref}`Milcah<WHO_Milcah>` did bear to {ref}`Nahor<WHO_Nahor2>`, {ref}`Abraham<WHO_Abraham>`'s brother.
-1. And his concubine, whose name was {ref}`Reu'-mah<WHO_Ruemah>`, she bare also {ref}`Tebah<WHO_Tebah>`,
+1. And his concubine, whose name was {ref}`Reu'-mah<WHO_Ruemah>`, she bare also {ref}`Tebah<WHO_Tebah>`, and {ref}`Gaham<WHO_Gaham>`,
 
 {ref}`And Abraham lifted up his eyes, and looked, and behold behind him a ram caught in a thicket by his horns ... <GENESIS_22_13>` -- {ref}`GENESIS<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`13<GENESIS_22_13>`
 
