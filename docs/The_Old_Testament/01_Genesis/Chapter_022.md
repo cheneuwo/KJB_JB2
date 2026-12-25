@@ -19,7 +19,7 @@ ABRAHAM COMMANDED TO OFFER ISAAC
 1. And the angel of the {span .divine-name}`LORD` called unto him out of heaven, and said, {ref}`Abraham<WHO_Abraham>`, {ref}`Abraham<WHO_Abraham>`: and he said, Here *am* I.
 1. And he said, Lay not thine hand upon the lad, neither do thou any thing unto him: for now I know that thou fearest God, seeing thou hast not withheld thy son, thine only *son*, from me.
 (GENESIS_22_13)=
-13.
+13. And {ref}`Abraham<WHO_Abraham>` lifted up his eyes, and looked, and behold behind *him* a ram caught in a thicked by his horns: and {ref}`Abraham<WHO_Abraham>` went and took the ram, and offered him up for a burnt offering in the stead of his son.
 1.
 1.
 1.
