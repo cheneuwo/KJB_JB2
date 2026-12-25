@@ -17,6 +17,7 @@
 - {ref}`An'amim<WHO_Anamim>`
 - {ref}`Aner<WHO_Aner>`
 - {ref}`Aram<WHO_Aram>`
+- {ref}`Aram, son of Kem'uel<WHO_Aram2>`
 - {ref}`Ar'i-och<WHO_Arioch>`
 - {ref}`Arkite<WHO_Arkite>`
 - {ref}`Arphax'ad<WHO_Arphaxad>`

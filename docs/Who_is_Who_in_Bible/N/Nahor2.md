@@ -7,6 +7,10 @@
 
 (**This** *Nahor* first appeared in {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`26<GENESIS_11_26>`, referring to the son of {ref}`Terah<WHO_Terah>`, grandson of {ref}`Nahor<WHO_Nahor>`, and a descendant of {ref}`Noah<WHO_Noah>` through {ref}`Shem<WHO_Shem>`.)
 
+Nahor married {ref}`Milcah<WHO_Milcah>`, the daughter of his brother {ref}`Haran<WHO_Haran>`, making Milcah both his wife and his niece ({ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`29<GENESIS_11_29>`).
+
+Among the sons borne to Nahor by {ref}`Milcah<WHO_Milcah>` were {ref}`Huz<WHO_Huz>`, his firstborn, {ref}`Buz<WHO_Buz>`, and {ref}`Kem'uel<WHO_Kemuel>` ({ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`20<GENESIS_22_20>`–{ref}`21<GENESIS_22_21>`).
+
 :::{div}
 :class: lineage-title
 
@@ -50,6 +54,10 @@ flowchart LR
   Nahor2 --- union1(( ))
   Milcah --- union1
 
+  union1 --> Huz[Huz]
+  union1 --> Buz[Buz]
+  union1 --> Kemuel[Kem'uel]
+
   click Noah href "../noah" "about Noah" _self
   click Shem href "../shem" "about Shem" _self
   click Ham href "../ham" "about Ham" _self
@@ -76,15 +84,19 @@ flowchart LR
   click Milcah href "../milcah" "about Milcah, daughter of Haran" _self
   click Iscah href "../iscah" "about Iscah, daughter of Haran" _self
 
+  click Huz href "../huz" "about Huz" _self
+  click Buz href "../buz" "about Buz" _self
+  click Kemuel href "../kemuel" "about Kem'uel" _self
+
   classDef male fill:#DCE8F2,stroke:#4D6F8A,stroke-width:2px,color:#1F2933;
   classDef female fill:#F2E1DF,stroke:#98615D,stroke-width:2px,color:#1F2933;
   classDef people fill:#E8DFF5,stroke:#7A5A9E,stroke-width:2px,color:#1F2933;
   classDef focus fill:#D9EAD3,stroke:#38761D,stroke-width:3px,color:#1F2933;
   classDef union fill:none,stroke:none;
 
-  class Noah,Shem,Ham,Japheth,Elam,Asshur,Arphaxad,Lud,Aram,Salah,Eber,Peleg,Joktan,Reu,Serug,Nahor,Terah,Abram,Haran,Lot male;
+  class Noah,Shem,Ham,Japheth,Elam,Asshur,Arphaxad,Lud,Aram,Salah,Eber,Peleg,Joktan,Reu,Serug,Nahor,Terah,Abram,Haran,Lot,Huz,Buz,Kemuel male;
   class Milcah,Iscah female;
   class union1 union;
   class Nahor2 focus;
 ```
-Based on {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`32<GENESIS_5_32>`, {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`22<GENESIS_10_22>`, {ref}`24<GENESIS_10_24>`–{ref}`25<GENESIS_10_25>`, and {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`18<GENESIS_11_18>`, {ref}`20<GENESIS_11_20>`, {ref}`22<GENESIS_11_22>`, {ref}`24<GENESIS_11_24>`, {ref}`26<GENESIS_11_26>`–{ref}`27<GENESIS_11_27>`, {ref}`29<GENESIS_11_29>`.
+Based on {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`32<GENESIS_5_32>`, {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`22<GENESIS_10_22>`, {ref}`24<GENESIS_10_24>`–{ref}`25<GENESIS_10_25>`, {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`18<GENESIS_11_18>`, {ref}`20<GENESIS_11_20>`, {ref}`22<GENESIS_11_22>`, {ref}`24<GENESIS_11_24>`, {ref}`26<GENESIS_11_26>`–{ref}`27<GENESIS_11_27>`, {ref}`29<GENESIS_11_29>`, and {ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`20<GENESIS_22_20>`–{ref}`21<GENESIS_22_21>`.

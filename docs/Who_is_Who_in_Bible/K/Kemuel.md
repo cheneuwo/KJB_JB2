@@ -5,6 +5,8 @@
 
 (The name *Kem'uel* first appeared in {ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`21<GENESIS_22_21>`, referring to Kem'uel, a son of {ref}`Nahor<WHO_Nahor2>` and {ref}`Milcah<WHO_Milcah>`, a younger brother of {ref}`Huz<WHO_Huz>`, a brother of {ref}`Buz<WHO_Buz>`, a nephew of {ref}`Abraham<WHO_Abraham>`, and a descendant of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`.)
 
+Kem'uel was the father of {ref}`Aram<WHO_Aram2>` ({ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`21<GENESIS_22_21>`).
+
 :::{div}
 :class: lineage-title
 
@@ -52,35 +54,39 @@ flowchart TB
   union1 --> Buz[Buz]
   union1 --> Kemuel[Kem'uel]
 
+  Kemuel --> Aram2[Aram]
+
   click Noah href "../noah" "about Noah" _self
   click Shem href "../shem" "about Shem" _self
   click Ham href "../ham" "about Ham" _self
-  click Japheth href "../japheth" "about Japheth" _self
+  click Japheth href="../japheth" "about Japheth" _self
 
   click Elam href "../elam" "about Elam" _self
   click Asshur href "../asshur" "about Asshur" _self
   click Arphaxad href "../arphaxad" "about Arphax'ad" _self
-  click Lud href "../lud" "about Lud" _self
-  click Aram href "../aram" "about Aram" _self
+  click Lud href="../lud" "about Lud" _self
+  click Aram href="../aram" "about Aram, son of Shem" _self
 
-  click Salah href "../salah" "about Salah" _self
-  click Eber href "../eber" "about Eber" _self
-  click Peleg href "../peleg" "about Peleg" _self
-  click Joktan href "../joktan" "about Joktan" _self
-  click Reu href "../reu" "about Re'u" _self
-  click Serug href "../serug" "about Serug" _self
-  click Nahor href "../nahor" "about Nahor, son of Serug" _self
-  click Terah href "../terah" "about Terah" _self
+  click Salah href="../salah" "about Salah" _self
+  click Eber href="../eber" "about Eber" _self
+  click Peleg href="../peleg" "about Peleg" _self
+  click Joktan href="../joktan" "about Joktan" _self
+  click Reu href="../reu" "about Re'u" _self
+  click Serug href="../serug" "about Serug" _self
+  click Nahor href="../nahor" "about Nahor, son of Serug" _self
+  click Terah href="../terah" "about Terah" _self
 
-  click Abram href "../abram" "about Abram" _self
-  click Nahor2 href "../nahor2" "about Nahor, son of Terah" _self
-  click Haran href "../haran" "about Haran, son of Terah" _self
-  click Lot href "../lot" "about Lot" _self
-  click Milcah href "../milcah" "about Milcah, daughter of Haran" _self
-  click Iscah href "../iscah" "about Iscah, daughter of Haran" _self
+  click Abram href="../abram" "about Abram" _self
+  click Nahor2 href="../nahor2" "about Nahor, son of Terah" _self
+  click Haran href="../haran" "about Haran, son of Terah" _self
+  click Lot href="../lot" "about Lot" _self
+  click Milcah href="../milcah" "about Milcah, daughter of Haran" _self
+  click Iscah href="../iscah" "about Iscah, daughter of Haran" _self
 
-  click Huz href "../huz" "about Huz" _self
-  click Buz href "../buz" "about Buz" _self
+  click Huz href="../huz" "about Huz" _self
+  click Buz href="../buz" "about Buz" _self
+
+  click Aram2 href="../aram2" "about Aram, son of Kem'uel" _self
 
   classDef male fill:#DCE8F2,stroke:#4D6F8A,stroke-width:2px,color:#1F2933;
   classDef female fill:#F2E1DF,stroke:#98615D,stroke-width:2px,color:#1F2933;
@@ -88,7 +94,7 @@ flowchart TB
   classDef focus fill:#D9EAD3,stroke:#38761D,stroke-width:3px,color:#1F2933;
   classDef union fill:none,stroke:none;
 
-  class Noah,Shem,Ham,Japheth,Elam,Asshur,Arphaxad,Lud,Aram,Salah,Eber,Peleg,Joktan,Reu,Serug,Nahor,Terah,Abram,Nahor2,Haran,Lot,Huz,Buz male;
+  class Noah,Shem,Ham,Japheth,Elam,Asshur,Arphaxad,Lud,Aram,Salah,Eber,Peleg,Joktan,Reu,Serug,Nahor,Terah,Abram,Nahor2,Haran,Lot,Huz,Buz,Aram2 male;
   class Milcah,Iscah female;
   class union1 union;
   class Kemuel focus;

@@ -7,6 +7,10 @@
 
 (The name *Aram* first appeared in {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`22<GENESIS_10_22>`, referring to Aram, son of {ref}`Shem<WHO_Shem>` and grandson of {ref}`Noah<WHO_Noah>`.)
 
+(A second {ref}`Aram<WHO_Aram2>` first appeared in {ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`21<GENESIS_22_21>`, referring to the son of {ref}`Kem'uel<WHO_Kemuel>` and grandson of {ref}`Nahor<WHO_Nahor2>` and {ref}`Milcah<WHO_Milcah>`.)
+
+The sons of **this** *Aram* were {ref}`Uz<WHO_Uz>`, {ref}`Hul<WHO_Hul>`, {ref}`Gether<WHO_Gether>`, and {ref}`Mash<WHO_Mash>` ({ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`23<GENESIS_10_23>`).
+
 :::{div}
 :class: lineage-title
 
