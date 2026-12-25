@@ -2,6 +2,7 @@
 # T
 
 - {ref}`Tarshish<WHO_Tarshish>`
+- {ref}`Tebah<WHO_Tebah>`
 - {ref}`Terah<WHO_Terah>`
 - {ref}`Tidal<WHO_Tidal>`
 - {ref}`Tiras<WHO_Tiras>`
