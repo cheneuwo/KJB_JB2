@@ -1,5 +1,5 @@
 (GENESIS_17)=
-# CHAPTER SEVENTEEN
+# CHAPTER SEVENTEEN, GENESIS
 
 :::{div}
 :class: paragraph-title
