@@ -533,6 +533,7 @@ project:
             - file: docs/Who_is_Who_in_Bible/B/Benammi.md
             - file: docs/Who_is_Who_in_Bible/B/Bera.md
             - file: docs/Who_is_Who_in_Bible/B/Birsha.md
+            - file: docs/Who_is_Who_in_Bible/B/Buz.md
         - file: docs/Who_is_Who_in_Bible/C/C.md
           children:
             - file: docs/Who_is_Who_in_Bible/C/Cain.md

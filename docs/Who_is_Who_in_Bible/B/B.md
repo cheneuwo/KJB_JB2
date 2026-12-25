@@ -4,3 +4,4 @@
 - {ref}`Ben-am'mi<WHO_Benammi>`
 - {ref}`Bera<WHO_Bera>`
 - {ref}`Birsha<WHO_Birsha>`
+- {ref}`Buz<WHO_Buz>`

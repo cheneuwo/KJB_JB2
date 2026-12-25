@@ -3,7 +3,7 @@
 
 (huz) HEBREW: UZ (עוּץ) CHINESE: 烏斯 (ㄨ ㄙ)
 
-(The name *Huz* first appeared in {ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`21<GENESIS_22_21>`, referring to Huz, the firstborn son of {ref}`Nahor<WHO_Nahor2>` and {ref}`Milcah<WHO_Milcah>`, a nephew of {ref}`Abraham<WHO_Abraham>`, and a descendant of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`.)
+(The name *Huz* first appeared in {ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`21<GENESIS_22_21>`, referring to Huz, the firstborn son of {ref}`Nahor<WHO_Nahor2>` and {ref}`Milcah<WHO_Milcah>`, the elder brother of {ref}`Buz<WHO_Buz>`, a nephew of {ref}`Abraham<WHO_Abraham>`, and a descendant of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`.)
 
 :::{div}
 :class: lineage-title
@@ -49,6 +49,7 @@ flowchart TB
   Milcah --- union1
 
   union1 --> Huz[Huz]
+  union1 --> Buz[Buz]
 
   click Noah href "../noah" "about Noah" _self
   click Shem href "../shem" "about Shem" _self
@@ -77,13 +78,15 @@ flowchart TB
   click Milcah href "../milcah" "about Milcah, daughter of Haran" _self
   click Iscah href "../iscah" "about Iscah, daughter of Haran" _self
 
+  click Buz href "../buz" "about Buz" _self
+
   classDef male fill:#DCE8F2,stroke:#4D6F8A,stroke-width:2px,color:#1F2933;
   classDef female fill:#F2E1DF,stroke:#98615D,stroke-width:2px,color:#1F2933;
   classDef people fill:#E8DFF5,stroke:#7A5A9E,stroke-width:2px,color:#1F2933;
   classDef focus fill:#D9EAD3,stroke:#38761D,stroke-width:3px,color:#1F2933;
   classDef union fill:none,stroke:none;
 
-  class Noah,Shem,Ham,Japheth,Elam,Asshur,Arphaxad,Lud,Aram,Salah,Eber,Peleg,Joktan,Reu,Serug,Nahor,Terah,Abram,Nahor2,Haran,Lot male;
+  class Noah,Shem,Ham,Japheth,Elam,Asshur,Arphaxad,Lud,Aram,Salah,Eber,Peleg,Joktan,Reu,Serug,Nahor,Terah,Abram,Nahor2,Haran,Lot,Buz male;
   class Milcah,Iscah female;
   class union1 union;
   class Huz focus;
