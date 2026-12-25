@@ -1,22 +1,22 @@
-(WHO_Gaham)=
-# Gaham
+(WHO_Thahash)=
+# Thahash
 
-(gay' ham) HEBREW: GAḤAM (גַּחַם) CHINESE: 迦含 (ㄐㄧㄚ ㄏㄢˊ)
+(tay' hash) HEBREW: TAḤASH (תַּחַשׁ) CHINESE: 他轄 (ㄊㄚ ㄒㄧㄚˊ)
 
-(The name *Gaham* first appeared in {ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`24<GENESIS_22_24>`, referring to Gaham, a son of {ref}`Nahor<WHO_Nahor2>` and {ref}`Reu'-mah<WHO_Reumah>`, a nephew of {ref}`Abraham<WHO_Abraham>`, and a descendant of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`.)
+(The name *Thahash* first appeared in {ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`24<GENESIS_22_24>`, referring to Thahash, a son of {ref}`Nahor<WHO_Nahor2>` and {ref}`Reu'-mah<WHO_Reumah>`, a nephew of {ref}`Abraham<WHO_Abraham>`, and a descendant of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`.)
 
-His brothers were {ref}`Tebah<WHO_Tebah>`, {ref}`Thahash<WHO_Thahash>`, and {ref}`Ma'achah<WHO_Maachah>` ({ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`24<GENESIS_22_24>`).
+His brothers were {ref}`Tebah<WHO_Tebah>`, {ref}`Gaham<WHO_Gaham>`, and {ref}`Ma'achah<WHO_Maachah>` ({ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`24<GENESIS_22_24>`).
 
 His paternal half-brothers were {ref}`Huz<WHO_Huz>`, {ref}`Buz<WHO_Buz>`, {ref}`Kem'uel<WHO_Kemuel>`, {ref}`Chesed<WHO_Chesed>`, {ref}`Hazo<WHO_Hazo>`, {ref}`Pildash<WHO_Pildash>`, {ref}`Jidlaph<WHO_Jidlaph>`, and {ref}`Bethu'el<WHO_Bethuel>`, the eight sons of {ref}`Nahor<WHO_Nahor2>` and {ref}`Milcah<WHO_Milcah>` ({ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`20<GENESIS_22_20>`–{ref}`24<GENESIS_22_24>`).
 
 :::{div}
 :class: lineage-title
 
-The Genealogy of Gaham
+The Genealogy of Thahash
 :::
 
 ```{mermaid}
-:label: fig:gaham-lineage
+:label: fig:thahash-lineage
 :class: centered-mermaid
 
 flowchart TB
@@ -114,7 +114,7 @@ flowchart TB
   click Rebekah href "../rebekah" "about Rebekah" _self
 
   click Tebah href "../tebah" "about Tebah" _self
-  click Thahash href "../thahash" "about Thahash" _self
+  click Gaham href "../gaham" "about Gaham" _self
   click Maachah href "../maachah" "about Ma'achah" _self
 
   classDef male fill:#DCE8F2,stroke:#4D6F8A,stroke-width:2px,color:#1F2933;
@@ -123,9 +123,9 @@ flowchart TB
   classDef focus fill:#D9EAD3,stroke:#38761D,stroke-width:3px,color:#1F2933;
   classDef union fill:none,stroke:none;
 
-  class Noah,Shem,Ham,Japheth,Elam,Asshur,Arphaxad,Lud,Aram,Salah,Eber,Peleg,Joktan,Reu,Serug,Nahor,Terah,Abram,Nahor2,Haran,Lot,Huz,Buz,Kemuel,Chesed,Hazo,Pildash,Jidlaph,Bethuel,Aram2,Tebah,Thahash,Maachah male;
+  class Noah,Shem,Ham,Japheth,Elam,Asshur,Arphaxad,Lud,Aram,Salah,Eber,Peleg,Joktan,Reu,Serug,Nahor,Terah,Abram,Nahor2,Haran,Lot,Huz,Buz,Kemuel,Chesed,Hazo,Pildash,Jidlaph,Bethuel,Aram2,Tebah,Gaham,Maachah male;
   class Milcah,Iscah,Rebekah,Reumah female;
   class union1,union2 union;
-  class Gaham focus;
+  class Thahash focus;
 ```
 Based on {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`32<GENESIS_5_32>`, {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`22<GENESIS_10_22>`, {ref}`24<GENESIS_10_24>`–{ref}`25<GENESIS_10_25>`, {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`18<GENESIS_11_18>`, {ref}`20<GENESIS_11_20>`, {ref}`22<GENESIS_11_22>`, {ref}`24<GENESIS_11_24>`, {ref}`26<GENESIS_11_26>`–{ref}`27<GENESIS_11_27>`, {ref}`29<GENESIS_11_29>`, and {ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`20<GENESIS_22_20>`–{ref}`24<GENESIS_22_24>`.
