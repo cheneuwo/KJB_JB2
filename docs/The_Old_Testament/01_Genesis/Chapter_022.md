@@ -11,7 +11,7 @@ ABRAHAM COMMANDED TO OFFER ISAAC
 1. And {ref}`Abraham<WHO_Abraham>` rose up early in the morning, and saddled his ass, and took two of his young men with him, and {ref}`Isaac<WHO_Isaac>` his son, and clave the wood for the burnt offering and rose up, and went unto the place of which God had told him.
 1. Then on the third day {ref}`Abraham<WHO_Abraham>` lifted up his eyes, and saw the place afar off.
 1. And {ref}`Abraham<WHO_Abraham>` said unto his young men, Abide ye here with the ass; and I and the lad will go yonder and worship, and come again to you.
-1.
+1. and {ref}`Abraham<WHO_Abraham>` took the wood of the burnt offering, and laid *it* upon {ref}`Isaac<WHO_Isaac>` his son; and he took the fire in his hand, and a knife; and they went both of them together.
 1.
 1.
 1.
