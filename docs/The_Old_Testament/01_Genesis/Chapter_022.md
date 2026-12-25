@@ -1,12 +1,12 @@
 (GENESIS_22)=
-# CHAPTER TWENTY-TWO
+# CHAPTER TWENTY-TWO, GENESIS
 
 :::{div}
 :class: paragraph-title
 ABRAHAM COMMANDED TO OFFER ISAAC
 :::
 
-1.
+1. And it came to pass after these things, that God did temp {ref}`Abraham<WHO_Abraham>`, and said unto him, {ref}`Abraham<WHO_Abraham>`: and he said, Behold, *here* I am.
 1.
 1.
 1.
