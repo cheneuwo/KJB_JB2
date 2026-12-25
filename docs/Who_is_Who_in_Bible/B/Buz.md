@@ -9,6 +9,8 @@ His brothers were {ref}`Huz<WHO_Huz>` (the firstborn), {ref}`Kem'uel<WHO_Kemuel>
 
 Buz was the paternal uncle of {ref}`Aram<WHO_Aram2>`, son of {ref}`Kem'uel<WHO_Kemuel>` ({ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`21<GENESIS_22_21>`).
 
+Buz was the paternal uncle of {ref}`Rebekah<WHO_Rebekah>`, daughter of {ref}`Bethu'el<WHO_Bethuel>` ({ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`20<GENESIS_22_20>`–{ref}`23<GENESIS_22_23>`).
+
 :::{div}
 :class: lineage-title
 
@@ -62,6 +64,7 @@ flowchart TB
   union1 --> Bethuel[Bethu'el]
 
   Kemuel --> Aram2[Aram]
+  Bethuel --> Rebekah[Rebekah]
 
   click Noah href "../noah" "about Noah" _self
   click Shem href "../shem" "about Shem" _self
@@ -100,6 +103,8 @@ flowchart TB
 
   click Aram2 href "../aram2" "about Aram, son of Kem'uel" _self
 
+  click Rebekah href "../rebekah" "about Rebekah" _self
+
   classDef male fill:#DCE8F2,stroke:#4D6F8A,stroke-width:2px,color:#1F2933;
   classDef female fill:#F2E1DF,stroke:#98615D,stroke-width:2px,color:#1F2933;
   classDef people fill:#E8DFF5,stroke:#7A5A9E,stroke-width:2px,color:#1F2933;
@@ -107,8 +112,8 @@ flowchart TB
   classDef union fill:none,stroke:none;
 
   class Noah,Shem,Ham,Japheth,Elam,Asshur,Arphaxad,Lud,Aram,Salah,Eber,Peleg,Joktan,Reu,Serug,Nahor,Terah,Abram,Nahor2,Haran,Lot,Huz,Kemuel,Chesed,Hazo,Pildash,Jidlaph,Bethuel,Aram2 male;
-  class Milcah,Iscah female;
+  class Milcah,Iscah,Rebekah female;
   class union1 union;
   class Buz focus;
 ```
-Based on {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`32<GENESIS_5_32>`, {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`22<GENESIS_10_22>`, {ref}`24<GENESIS_10_24>`–{ref}`25<GENESIS_10_25>`, {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`18<GENESIS_11_18>`, {ref}`20<GENESIS_11_20>`, {ref}`22<GENESIS_11_22>`, {ref}`24<GENESIS_11_24>`, {ref}`26<GENESIS_11_26>`–{ref}`27<GENESIS_11_27>`, {ref}`29<GENESIS_11_29>`, and {ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`20<GENESIS_22_20>`–{ref}`22<GENESIS_22_22>`.
+Based on {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`32<GENESIS_5_32>`, {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`22<GENESIS_10_22>`, {ref}`24<GENESIS_10_24>`–{ref}`25<GENESIS_10_25>`, {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`18<GENESIS_11_18>`, {ref}`20<GENESIS_11_20>`, {ref}`22<GENESIS_11_22>`, {ref}`24<GENESIS_11_24>`, {ref}`26<GENESIS_11_26>`–{ref}`27<GENESIS_11_27>`, {ref}`29<GENESIS_11_29>`, and {ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`20<GENESIS_22_20>`–{ref}`23<GENESIS_22_23>`.
