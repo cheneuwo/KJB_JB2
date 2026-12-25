@@ -7,6 +7,8 @@
 
 His brothers were {ref}`Huz<WHO_Huz>` (the firstborn), {ref}`Buz<WHO_Buz>`, {ref}`Kem'uel<WHO_Kemuel>`, {ref}`Chesed<WHO_Chesed>`, {ref}`Hazo<WHO_Hazo>`, {ref}`Jidlaph<WHO_Jidlaph>`, and {ref}`Bethu'el<WHO_Bethuel>` ({ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`20<GENESIS_22_20>`–{ref}`22<GENESIS_22_22>`).
 
+His paternal half-brothers were {ref}`Tebah<WHO_Tebah>`, {ref}`Gaham<WHO_Gaham>`, {ref}`Thahash<WHO_Thahash>`, and {ref}`Ma'achah<WHO_Maachah>`, the four sons of {ref}`Nahor<WHO_Nahor2>` and {ref}`Reu'-mah<WHO_Reumah>` ({ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`20<GENESIS_22_20>`–{ref}`24<GENESIS_22_24>`).
+
 Pildash was the paternal uncle of {ref}`Aram<WHO_Aram2>`, son of {ref}`Kem'uel<WHO_Kemuel>` ({ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`21<GENESIS_22_21>`).
 
 Pildash was the paternal uncle of {ref}`Rebekah<WHO_Rebekah>`, daughter of {ref}`Bethu'el<WHO_Bethuel>` ({ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`20<GENESIS_22_20>`–{ref}`23<GENESIS_22_23>`).
@@ -63,6 +65,14 @@ flowchart TB
   union1 --> Jidlaph[Jidlaph]
   union1 --> Bethuel[Bethu'el]
 
+  Nahor2 --- union2(( ))
+  Reumah[Reu'-mah] --- union2
+
+  union2 --> Tebah[Tebah]
+  union2 --> Gaham[Gaham]
+  union2 --> Thahash[Thahash]
+  union2 --> Maachah[Ma'achah]
+
   Kemuel --> Aram2[Aram]
   Bethuel --> Rebekah[Rebekah]
 
@@ -93,6 +103,8 @@ flowchart TB
   click Milcah href "../milcah" "about Milcah, daughter of Haran" _self
   click Iscah href "../iscah" "about Iscah, daughter of Haran" _self
 
+  click Reumah href "../reumah" "about Reu'-mah" _self
+
   click Huz href "../huz" "about Huz" _self
   click Buz href "../buz" "about Buz" _self
   click Kemuel href "../kemuel" "about Kem'uel" _self
@@ -102,8 +114,12 @@ flowchart TB
   click Bethuel href "../bethuel" "about Bethu'el" _self
 
   click Aram2 href "../aram2" "about Aram, son of Kem'uel" _self
-
   click Rebekah href "../rebekah" "about Rebekah" _self
+
+  click Tebah href "../tebah" "about Tebah" _self
+  click Gaham href "../gaham" "about Gaham" _self
+  click Thahash href "../thahash" "about Thahash" _self
+  click Maachah href "../maachah" "about Ma'achah" _self
 
   classDef male fill:#DCE8F2,stroke:#4D6F8A,stroke-width:2px,color:#1F2933;
   classDef female fill:#F2E1DF,stroke:#98615D,stroke-width:2px,color:#1F2933;
@@ -111,9 +127,9 @@ flowchart TB
   classDef focus fill:#D9EAD3,stroke:#38761D,stroke-width:3px,color:#1F2933;
   classDef union fill:none,stroke:none;
 
-  class Noah,Shem,Ham,Japheth,Elam,Asshur,Arphaxad,Lud,Aram,Salah,Eber,Peleg,Joktan,Reu,Serug,Nahor,Terah,Abram,Nahor2,Haran,Lot,Huz,Buz,Kemuel,Chesed,Hazo,Jidlaph,Bethuel,Aram2 male;
-  class Milcah,Iscah,Rebekah female;
-  class union1 union;
+  class Noah,Shem,Ham,Japheth,Elam,Asshur,Arphaxad,Lud,Aram,Salah,Eber,Peleg,Joktan,Reu,Serug,Nahor,Terah,Abram,Nahor2,Haran,Lot,Huz,Buz,Kemuel,Chesed,Hazo,Jidlaph,Bethuel,Aram2,Tebah,Gaham,Thahash,Maachah male;
+  class Milcah,Iscah,Rebekah,Reumah female;
+  class union1,union2 union;
   class Pildash focus;
 ```
-Based on {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`32<GENESIS_5_32>`, {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`22<GENESIS_10_22>`, {ref}`24<GENESIS_10_24>`–{ref}`25<GENESIS_10_25>`, {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`18<GENESIS_11_18>`, {ref}`20<GENESIS_11_20>`, {ref}`22<GENESIS_11_22>`, {ref}`24<GENESIS_11_24>`, {ref}`26<GENESIS_11_26>`–{ref}`27<GENESIS_11_27>`, {ref}`29<GENESIS_11_29>`, and {ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`20<GENESIS_22_20>`–{ref}`23<GENESIS_22_23>`.
+Based on {ref}`Genesis<GENESIS>` {ref}`5<GENESIS_5>`:{ref}`32<GENESIS_5_32>`, {ref}`Genesis<GENESIS>` {ref}`10<GENESIS_10>`:{ref}`22<GENESIS_10_22>`, {ref}`24<GENESIS_10_24>`–{ref}`25<GENESIS_10_25>`, {ref}`Genesis<GENESIS>` {ref}`11<GENESIS_11>`:{ref}`18<GENESIS_11_18>`, {ref}`20<GENESIS_11_20>`, {ref}`22<GENESIS_11_22>`, {ref}`24<GENESIS_11_24>`, {ref}`26<GENESIS_11_26>`–{ref}`27<GENESIS_11_27>`, {ref}`29<GENESIS_11_29>`, and {ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`20<GENESIS_22_20>`–{ref}`24<GENESIS_22_24>`.

@@ -5,9 +5,9 @@
 
 (The name *Reu'-mah* first appeared in {ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`24<GENESIS_22_24>`, referring to Reu'-mah, the concubine of {ref}`Nahor<WHO_Nahor2>`, brother of {ref}`Abraham<WHO_Abraham>`.)
 
-Reu'-mah bore {ref}`Nahor<WHO_Nahor2>` four children, {ref}`Tebah<WHO_Tebah>`, {ref}`Gaham<WHO_Gaham>`, {ref}`Thahash<WHO_Thahash>`, and {ref}`Maachah<WHO_Maachah>` ({ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`24<GENESIS_22_24>`).
+Reu'-mah bore {ref}`Nahor<WHO_Nahor2>` four sons, {ref}`Tebah<WHO_Tebah>`, {ref}`Gaham<WHO_Gaham>`, {ref}`Thahash<WHO_Thahash>`, and {ref}`Ma'achah<WHO_Maachah>` ({ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`24<GENESIS_22_24>`).
 
-Her four children were paternal half-siblings of the eight sons of {ref}`Nahor<WHO_Nahor2>` and {ref}`Milcah<WHO_Milcah>` ({ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`20<GENESIS_22_20>`–{ref}`24<GENESIS_22_24>`).
+Her four sons were paternal half-brothers of the eight sons of {ref}`Nahor<WHO_Nahor2>` and {ref}`Milcah<WHO_Milcah>` ({ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`20<GENESIS_22_20>`–{ref}`24<GENESIS_22_24>`).
 
 :::{div}
 :class: lineage-title
@@ -67,7 +67,7 @@ flowchart TB
   union2 --> Tebah[Tebah]
   union2 --> Gaham[Gaham]
   union2 --> Thahash[Thahash]
-  union2 --> Maachah[Maachah]
+  union2 --> Maachah[Ma'achah]
 
   Kemuel --> Aram2[Aram]
   Bethuel --> Rebekah[Rebekah]
@@ -114,7 +114,7 @@ flowchart TB
   click Tebah href "../tebah" "about Tebah" _self
   click Gaham href "../gaham" "about Gaham" _self
   click Thahash href "../thahash" "about Thahash" _self
-  click Maachah href "../maachah" "about Maachah" _self
+  click Maachah href "../maachah" "about Ma'achah" _self
 
   classDef male fill:#DCE8F2,stroke:#4D6F8A,stroke-width:2px,color:#1F2933;
   classDef female fill:#F2E1DF,stroke:#98615D,stroke-width:2px,color:#1F2933;
