@@ -10,7 +10,7 @@ ABRAHAM COMMANDED TO OFFER ISAAC
 1. And he said, Take now thy son, thine only *son* {ref}`Isaac<WHO_Isaac>`, whom thou lovest, and get thee into the [land of Mori'ah](wiki:Moriah); and offer him there for a burnt offering upon one of the mountains which I will tell thee of.
 1. And {ref}`Abraham<WHO_Abraham>` rose up early in the morning, and saddled his ass, and took two of his young men with him, and {ref}`Isaac<WHO_Isaac>` his son, and clave the wood for the burnt offering and rose up, and went unto the place of which God had told him.
 1. Then on the third day {ref}`Abraham<WHO_Abraham>` lifted up his eyes, and saw the place afar off.
-1.
+1. And {ref}`Abraham<WHO_Abraham>` said unto his young men, Abide ye here with the ass; and I and the lad will go yonder and worship, and come again to you.
 1.
 1.
 1.
