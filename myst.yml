@@ -582,6 +582,7 @@ project:
             - file: docs/Who_is_Who_in_Bible/H/Heth.md
             - file: docs/Who_is_Who_in_Bible/H/Hivite.md
             - file: docs/Who_is_Who_in_Bible/H/Hul.md
+            - file: docs/Who_is_Who_in_Bible/H/Huz.md
         - file: docs/Who_is_Who_in_Bible/I/I.md
           children:
             - file: docs/Who_is_Who_in_Bible/I/Irad.md

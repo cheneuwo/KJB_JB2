@@ -27,7 +27,8 @@ ABRAHAM COMMANDED TO OFFER ISAAC
 1. and in thy seed shall all the nations of the earth be blessed; because thou hast obeyed my voice.
 1. So {ref}`Abraham<WHO_Abraham>` returned unto his young men, and they rose up and went together to [Beer-sheba](wiki:Beersheba); and {ref}`Abraham<WHO_Abraham>` dwelt at [Beer-sheba](wiki:Beersheba).
 1. And it came to pass after these things, that it was told {ref}`Abraham<WHO_Abraham>`, saying, Behold, {ref}`Milcah<WHO_Milcah>`, she hath also borne children unto thy brother {ref}`Nahor<WHO_Nahor2>`;
-1.
+(GENESIS_22_21)=
+21. {ref}`Huz<WHO_Huz>`
 1.
 1.
 1.

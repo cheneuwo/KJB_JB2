@@ -12,3 +12,4 @@
 - {ref}`Heth<WHO_Heth>`
 - {ref}`Hivite<WHO_Hivite>`
 - {ref}`Hul<WHO_Hul>`
+- {ref}`Huz<WHO_Huz>`
