@@ -26,9 +26,10 @@ ABRAHAM COMMANDED TO OFFER ISAAC
 1. that in blessing I will bless thee, and in multiplying I will multiply thy seed as the stars of the heaven, and as the sand which *is* upon the seashore; and thy seed shall possess the gate of his enemies;
 1. and in thy seed shall all the nations of the earth be blessed; because thou hast obeyed my voice.
 1. So {ref}`Abraham<WHO_Abraham>` returned unto his young men, and they rose up and went together to [Beer-sheba](wiki:Beersheba); and {ref}`Abraham<WHO_Abraham>` dwelt at [Beer-sheba](wiki:Beersheba).
-1. And it came to pass after these things, that it was told {ref}`Abraham<WHO_Abraham>`, saying, Behold, {ref}`Milcah<WHO_Milcah>`, she hath also borne children unto thy brother {ref}`Nahor<WHO_Nahor2>`;
+(GENESIS_22_20)=
+20. And it came to pass after these things, that it was told {ref}`Abraham<WHO_Abraham>`, saying, Behold, {ref}`Milcah<WHO_Milcah>`, she hath also borne children unto thy brother {ref}`Nahor<WHO_Nahor2>`;
 (GENESIS_22_21)=
-21. {ref}`Huz<WHO_Huz>`
+21. {ref}`Huz<WHO_Huz>` his firstborn, and {ref}`Buz<WHO_Buz>` his brother, and {ref}`Kem'uel<WHO_Kemuel>`
 1.
 1.
 1.

@@ -3,7 +3,7 @@
 
 (buz) HEBREW: BUZ (בּוּז) CHINESE: 布斯 (ㄅㄨˋ ㄙ)
 
-(The name *Buz* first appeared in {ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`21<GENESIS_22_21>`, referring to Buz, a son of {ref}`Nahor<WHO_Nahor2>` and {ref}`Milcah<WHO_Milcah>`, a younger brother of {ref}`Huz<WHO_Huz>`, a nephew of {ref}`Abraham<WHO_Abraham>`, and a descendant of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`.)
+(The name *Buz* first appeared in {ref}`Genesis<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`21<GENESIS_22_21>`, referring to Buz, a son of {ref}`Nahor<WHO_Nahor2>` and {ref}`Milcah<WHO_Milcah>`, a younger brother of {ref}`Huz<WHO_Huz>`, a brother of {ref}`Kem'uel<WHO_Kemuel>`, a nephew of {ref}`Abraham<WHO_Abraham>`, and a descendant of {ref}`Noah<WHO_Noah>` via {ref}`Shem<WHO_Shem>`.)
 
 :::{div}
 :class: lineage-title
@@ -50,6 +50,7 @@ flowchart TB
 
   union1 --> Huz[Huz]
   union1 --> Buz[Buz]
+  union1 --> Kemuel[Kem'uel]
 
   click Noah href "../noah" "about Noah" _self
   click Shem href "../shem" "about Shem" _self
@@ -79,6 +80,7 @@ flowchart TB
   click Iscah href "../iscah" "about Iscah, daughter of Haran" _self
 
   click Huz href "../huz" "about Huz" _self
+  click Kemuel href "../kemuel" "about Kem'uel" _self
 
   classDef male fill:#DCE8F2,stroke:#4D6F8A,stroke-width:2px,color:#1F2933;
   classDef female fill:#F2E1DF,stroke:#98615D,stroke-width:2px,color:#1F2933;
@@ -86,7 +88,7 @@ flowchart TB
   classDef focus fill:#D9EAD3,stroke:#38761D,stroke-width:3px,color:#1F2933;
   classDef union fill:none,stroke:none;
 
-  class Noah,Shem,Ham,Japheth,Elam,Asshur,Arphaxad,Lud,Aram,Salah,Eber,Peleg,Joktan,Reu,Serug,Nahor,Terah,Abram,Nahor2,Haran,Lot,Huz male;
+  class Noah,Shem,Ham,Japheth,Elam,Asshur,Arphaxad,Lud,Aram,Salah,Eber,Peleg,Joktan,Reu,Serug,Nahor,Terah,Abram,Nahor2,Haran,Lot,Huz,Kemuel male;
   class Milcah,Iscah female;
   class union1 union;
   class Buz focus;

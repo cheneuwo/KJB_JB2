@@ -613,6 +613,7 @@ project:
             - file: docs/Who_is_Who_in_Bible/J/Jude.md
         - file: docs/Who_is_Who_in_Bible/K/K.md
           children:
+            - file: docs/Who_is_Who_in_Bible/K/Kemuel.md
             - file: docs/Who_is_Who_in_Bible/K/Kittim.md
         - file: docs/Who_is_Who_in_Bible/L/L.md
           children:
