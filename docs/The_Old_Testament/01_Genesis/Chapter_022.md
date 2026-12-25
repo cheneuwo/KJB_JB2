@@ -32,7 +32,8 @@ ABRAHAM COMMANDED TO OFFER ISAAC
 21. {ref}`Huz<WHO_Huz>` his firstborn, and {ref}`Buz<WHO_Buz>` his brother, and {ref}`Kem'uel<WHO_Kemuel>` the father of {ref}`Aram<WHO_Aram2>`.
 (GENESIS_22_22)=
 22. and {ref}`Chesed<WHO_Chesed>`, and {ref}`Hazo<WHO_Hazo>`, and {ref}`Pildash<WHO_Pildash>`, and {ref}`Jidlaph<WHO_Jidlaph>`, and {ref}`Bethu'el<WHO_Bethuel>`.
-1.
+(GENESIS_22_23)=
+23. And {ref}`Bethu'el<WHO_Bethuel>` begat {ref}`Rebekah<WHO_Rebekah>`: these eight {ref}`Milcah<WHO_Milcah>` did bear to {ref}`Nahor<WHO_Nahor2>`, {ref}`Abraham<WHO_Abraham>`'s brother.
 1.
 
 {ref}`And Abraham lifted up his eyes, and looked, and behold behind him a ram caught in a thicket by his horns ... <GENESIS_22_13>` -- {ref}`GENESIS<GENESIS>` {ref}`22<GENESIS_22>`:{ref}`13<GENESIS_22_13>`
