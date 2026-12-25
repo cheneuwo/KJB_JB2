@@ -1,2 +1,8 @@
 (GENESIS_23)=
-# CHAPTER 23
+# CHAPTER 23, GENESIS
+
+
+:::{div}
+:class: paragraph-title
+ABRAHAM BUYS A BURIAL GROUND FOR SARAH
+:::
