@@ -7,5 +7,6 @@
 - {ref}`Caph'torim<WHO_Caphtorim>`
 - {ref}`Cas'luhim<WHO_Casluhim>`
 - {ref}`Chedorla-o'mer<WHO_Chedorlaomer>`
+- {ref}`Chesed<WHO_Chesed>`
 - {ref}`Claudius<WHO_Claudius>`
 - {ref}`Cush<WHO_Cush>`

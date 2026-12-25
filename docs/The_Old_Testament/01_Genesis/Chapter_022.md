@@ -30,7 +30,8 @@ ABRAHAM COMMANDED TO OFFER ISAAC
 20. And it came to pass after these things, that it was told {ref}`Abraham<WHO_Abraham>`, saying, Behold, {ref}`Milcah<WHO_Milcah>`, she hath also borne children unto thy brother {ref}`Nahor<WHO_Nahor2>`;
 (GENESIS_22_21)=
 21. {ref}`Huz<WHO_Huz>` his firstborn, and {ref}`Buz<WHO_Buz>` his brother, and {ref}`Kem'uel<WHO_Kemuel>` the father of {ref}`Aram<WHO_Aram2>`.
-1.
+(GENESIS_22_22)=
+22. and {ref}`Chesed<WHO_Chesed>`, and {ref}`Hazo<WHO_Hazo>`, and {ref}`Pildash<WHO_Pildash>`, and {ref}`Jidlaph<WHO_Jidlaph>`, and {ref}`Bethu'el<WHO_Bethuel>`.
 1.
 1.
 

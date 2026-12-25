@@ -11,6 +11,7 @@
 - {ref}`Jerah<WHO_Jerah>`
 - {ref}`Jerobo'am<WHO_Jeroboam>`
 - {ref}`Jesus<WHO_Jesus>`
+- {ref}`Jidlaph<WHO_Jidlaph>`
 - {ref}`Joab<WHO_Joab>`
 - {ref}`Job<WHO_Job>`
 - {ref}`Jobab<WHO_Jobab>`

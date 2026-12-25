@@ -522,6 +522,7 @@ project:
             - file: docs/Who_is_Who_in_Bible/A/Anamim.md
             - file: docs/Who_is_Who_in_Bible/A/Aner.md
             - file: docs/Who_is_Who_in_Bible/A/Aram.md
+            - file: docs/Who_is_Who_in_Bible/A/Aram2.md
             - file: docs/Who_is_Who_in_Bible/A/Arioch.md
             - file: docs/Who_is_Who_in_Bible/A/Arkite.md
             - file: docs/Who_is_Who_in_Bible/A/Arphaxad.md
@@ -532,6 +533,7 @@ project:
           children:
             - file: docs/Who_is_Who_in_Bible/B/Benammi.md
             - file: docs/Who_is_Who_in_Bible/B/Bera.md
+            - file: docs/Who_is_Who_in_Bible/B/Bethuel.md
             - file: docs/Who_is_Who_in_Bible/B/Birsha.md
             - file: docs/Who_is_Who_in_Bible/B/Buz.md
         - file: docs/Who_is_Who_in_Bible/C/C.md
@@ -542,6 +544,7 @@ project:
             - file: docs/Who_is_Who_in_Bible/C/Caphtorim.md
             - file: docs/Who_is_Who_in_Bible/C/Casluhim.md
             - file: docs/Who_is_Who_in_Bible/C/Chedorlaomer.md
+            - file: docs/Who_is_Who_in_Bible/C/Chesed.md
             - file: docs/Who_is_Who_in_Bible/C/Claudius.md
             - file: docs/Who_is_Who_in_Bible/C/Cush.md
         - file: docs/Who_is_Who_in_Bible/D/D.md
@@ -580,6 +583,7 @@ project:
             - file: docs/Who_is_Who_in_Bible/H/Havilah.md
             - file: docs/Who_is_Who_in_Bible/H/Havilah2.md
             - file: docs/Who_is_Who_in_Bible/H/Hazarmaveth.md
+            - file: docs/Who_is_Who_in_Bible/H/Hazo.md
             - file: docs/Who_is_Who_in_Bible/H/Heth.md
             - file: docs/Who_is_Who_in_Bible/H/Hivite.md
             - file: docs/Who_is_Who_in_Bible/H/Hul.md
@@ -603,6 +607,7 @@ project:
             - file: docs/Who_is_Who_in_Bible/J/Jerah.md
             - file: docs/Who_is_Who_in_Bible/J/Jeroboam.md
             - file: docs/Who_is_Who_in_Bible/J/Jesus.md
+            - file: docs/Who_is_Who_in_Bible/J/Jidlaph.md
             - file: docs/Who_is_Who_in_Bible/J/Joab.md
             - file: docs/Who_is_Who_in_Bible/J/Job.md
             - file: docs/Who_is_Who_in_Bible/J/Jobab.md
@@ -664,6 +669,7 @@ project:
             - file: docs/Who_is_Who_in_Bible/P/Philip.md
             - file: docs/Who_is_Who_in_Bible/P/Philistim.md
             - file: docs/Who_is_Who_in_Bible/P/Phut.md
+            - file: docs/Who_is_Who_in_Bible/P/Pildash.md
             - file: docs/Who_is_Who_in_Bible/P/Pul.md
         - file: docs/Who_is_Who_in_Bible/Q/Q.md
         - file: docs/Who_is_Who_in_Bible/R/R.md

@@ -9,4 +9,5 @@
 - {ref}`Philip<WHO_Philip>`
 - {ref}`Phil'istim<WHO_Philistim>`
 - {ref}`Phut<WHO_Phut>`
+- {ref}`Pildash<WHO_Pildash>`
 - {ref}`Pul<WHO_Pul>`

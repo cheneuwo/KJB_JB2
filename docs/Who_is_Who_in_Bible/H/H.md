@@ -10,6 +10,7 @@
 - {ref}`Hav'ilah, son of Joktan<WHO_Havilah_son_of_Joktan>`
 - {ref}`Ha'zar-ma'veth<WHO_Hazarmaveth>`
 - {ref}`Heth<WHO_Heth>`
+- {ref}`Hazo<WHO_Hazo>`
 - {ref}`Hivite<WHO_Hivite>`
 - {ref}`Hul<WHO_Hul>`
 - {ref}`Huz<WHO_Huz>`
