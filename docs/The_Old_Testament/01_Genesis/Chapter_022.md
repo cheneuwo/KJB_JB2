@@ -23,7 +23,7 @@ ABRAHAM COMMANDED TO OFFER ISAAC
 1. And {ref}`Abraham<WHO_Abraham>` called the name of that place [Jehovah-ji'reh](wiki:Jehovah-jireh): as it is said *to* this day, In the mount of the {span .divine-name}`LORD` it shall be seen.
 1. And the angel of the {span .divine}`LORD` called unto {ref}`Abraham<WHO_Abraham>` out of heaven the second time,
 1. and said, By myself have I sworn, saith the {span .divine-name}`LORD`, for because thou hast done this thing, and hast not withheld thy son, thine only *son*,
-1.
+1. that in blessing I will bless thee, and in multiplying I will multiply thy seed as the stars of the heaven, and as the sand which *is* upon the seashore; and thy seed shall possess the gate of his enemies;
 1.
 1.
 1.
