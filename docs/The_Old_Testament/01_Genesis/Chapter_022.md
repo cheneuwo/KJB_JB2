@@ -24,8 +24,8 @@ ABRAHAM COMMANDED TO OFFER ISAAC
 1. And the angel of the {span .divine}`LORD` called unto {ref}`Abraham<WHO_Abraham>` out of heaven the second time,
 1. and said, By myself have I sworn, saith the {span .divine-name}`LORD`, for because thou hast done this thing, and hast not withheld thy son, thine only *son*,
 1. that in blessing I will bless thee, and in multiplying I will multiply thy seed as the stars of the heaven, and as the sand which *is* upon the seashore; and thy seed shall possess the gate of his enemies;
-1.
-1.
+1. and in thy seed shall all the nations of the earth be blessed; because thou hast obeyed my voice.
+1. So {ref}`Abraham<WHO_Abraham>` returned unto his young men, and they rose up and went together to [Beer-sheba](wiki:Beersheba); and {ref}`Abraham<WHO_Abraham>` dwelt at [Beer-sheba](wiki:Beersheba).
 1.
 1.
 1.
